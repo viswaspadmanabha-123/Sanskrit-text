@@ -797,3 +797,140 @@ body,button,input,select,textarea { font-family:var(--ui) !important; }
 .classical-grammar-card p{margin:0 0 10px;line-height:1.55}
 .classical-grammar-card small{display:block;color:var(--accent, #a54f20);line-height:1.45}
 #verbLakaraWrap[hidden]{display:none}
+
+/* =========================================================
+   DARK MODE CONTRAST REPAIR — global legacy learning sections
+   Keep light mode untouched. Use explicit theme tokens for older
+   components that still carry hard-coded white/pale backgrounds.
+   ========================================================= */
+:root.dark {
+  --paper:#121214; --background:#121214; --surface:#1c1c1e;
+  --surface-soft:#262629; --card-bg:#1c1c1e; --border:rgba(255,255,255,.14);
+  --text:#ececee; --ink:#ececee; --muted:#b7b7bd; --accent:#f0a46b;
+}
+:root.dark body,
+:root.dark .study-workspace,
+:root.dark .workspace-stage,
+:root.dark .workspace-tab-panel { background-color:var(--bg) !important; color:var(--fg) !important; }
+:root.dark .declension-reference,
+:root.dark .pronoun-reference,
+:root.dark .word-formation-lab,
+:root.dark .declension-focus,
+:root.dark .declension-full,
+:root.dark .pronoun-card,
+:root.dark .verb-paradigm,
+:root.dark .grammar-ref-card,
+:root.dark .classical-grammar-card,
+:root.dark .paradigm-table-wrap,
+:root.dark .grammar-reference-section,
+:root.dark .lab-card,
+:root.dark .exercise-card,
+:root.dark .quiz-card,
+:root.dark .lesson-content,
+:root.dark .l2-lesson-card,
+:root.dark .l3-lesson-card,
+:root.dark .l4-lesson-card,
+:root.dark .l5-lesson-card,
+:root.dark .l6-lesson-card,
+:root.dark .l7-lesson-card {
+  background:var(--surface) !important;
+  color:var(--fg) !important;
+  border-color:var(--line) !important;
+  box-shadow:none !important;
+}
+:root.dark .declension-reference :is(h1,h2,h3,h4,h5,h6,p,span,label,small,b,strong,th,td,li),
+:root.dark .pronoun-reference :is(h1,h2,h3,h4,h5,h6,p,span,label,small,b,strong,th,td,li),
+:root.dark .word-formation-lab :is(h1,h2,h3,h4,h5,h6,p,span,label,small,b,strong,th,td,li),
+:root.dark .grammar-reference-section :is(h1,h2,h3,h4,h5,h6,p,span,label,small,b,strong,th,td,li),
+:root.dark .classical-grammar-card :is(h1,h2,h3,h4,h5,h6,p,span,label,small,b,strong,li) {
+  color:var(--fg2) !important;
+  -webkit-text-fill-color:var(--fg2) !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+:root.dark .declension-reference h2,
+:root.dark .declension-reference h3,
+:root.dark .pronoun-reference h2,
+:root.dark .pronoun-reference h3,
+:root.dark .word-formation-lab h2,
+:root.dark .grammar-reference-section h2,
+:root.dark .grammar-ref-card h3,
+:root.dark .classical-grammar-card b,
+:root.dark .verb-paradigm h3 {
+  color:var(--fg) !important;
+  -webkit-text-fill-color:var(--fg) !important;
+}
+:root.dark .declension-controls label,
+:root.dark .formation-controls label,
+:root.dark .declension-table th small,
+:root.dark .verb-paradigm-head small,
+:root.dark .focus-forms small,
+:root.dark .paradigm-meta,
+:root.dark .paradigm-notes,
+:root.dark .grammar-ref-card small { color:var(--mut) !important; -webkit-text-fill-color:var(--mut) !important; }
+:root.dark .declension-controls select,
+:root.dark .formation-controls select,
+:root.dark .declension-reference input,
+:root.dark .declension-reference textarea,
+:root.dark .word-formation-lab select,
+:root.dark .word-formation-lab input,
+:root.dark .word-formation-lab textarea {
+  background:#242427 !important; color:#f1f1f3 !important;
+  border-color:rgba(255,255,255,.18) !important; color-scheme:dark;
+}
+:root.dark .focus-forms>div,
+:root.dark .declension-reference .table-wrap,
+:root.dark .declension-table tbody th,
+:root.dark .pronoun-card,
+:root.dark .grammar-ref-card .l2-example,
+:root.dark .classical-grammar-card span {
+  background:var(--surface2) !important; color:var(--fg2) !important;
+}
+:root.dark .focus-forms .dev,
+:root.dark .declension-table td.dev,
+:root.dark .pronoun-card td.dev,
+:root.dark .verb-paradigm .dev,
+:root.dark .grammar-ref-card .dev {
+  color:var(--acc) !important; -webkit-text-fill-color:var(--acc) !important;
+  opacity:1 !important;
+}
+:root.dark .declension-table tr.selected-case { background:rgba(240,164,107,.13) !important; }
+:root.dark .declension-table th,
+:root.dark .declension-table td,
+:root.dark .paradigm-table th,
+:root.dark .paradigm-table td { border-color:var(--line) !important; }
+:root.dark .grammar-reference-section a,
+:root.dark .classical-grammar-card small { color:var(--acc) !important; -webkit-text-fill-color:var(--acc) !important; }
+
+@media(prefers-color-scheme:dark) {
+  :root:not(.light) {
+    --background:#121214; --surface-soft:#262629; --card-bg:#1c1c1e;
+    --border:rgba(255,255,255,.14); --text:#ececee; --ink:#ececee;
+  }
+  :root:not(.light) .declension-reference,
+  :root:not(.light) .pronoun-reference,
+  :root:not(.light) .word-formation-lab,
+  :root:not(.light) .declension-focus,
+  :root:not(.light) .declension-full,
+  :root:not(.light) .pronoun-card,
+  :root:not(.light) .verb-paradigm,
+  :root:not(.light) .grammar-ref-card,
+  :root:not(.light) .classical-grammar-card,
+  :root:not(.light) .paradigm-table-wrap {
+    background:#1c1c1e !important; color:#ececee !important; border-color:rgba(255,255,255,.14) !important;
+  }
+  :root:not(.light) .declension-reference :is(h2,h3,p,span,label,small,b,strong,th,td),
+  :root:not(.light) .pronoun-reference :is(h2,h3,p,span,label,small,b,strong,th,td),
+  :root:not(.light) .word-formation-lab :is(h2,h3,p,span,label,small,b,strong,th,td),
+  :root:not(.light) .grammar-reference-section :is(h2,h3,p,span,label,small,b,strong,th,td) {
+    color:#c7c7cc !important; -webkit-text-fill-color:#c7c7cc !important; opacity:1 !important;
+  }
+  :root:not(.light) .declension-reference h2,
+  :root:not(.light) .declension-reference h3,
+  :root:not(.light) .word-formation-lab h2,
+  :root:not(.light) .grammar-reference-section h2 { color:#ececee !important; -webkit-text-fill-color:#ececee !important; }
+  :root:not(.light) .focus-forms>div,
+  :root:not(.light) .declension-table tbody th { background:#262629 !important; }
+  :root:not(.light) .focus-forms .dev,
+  :root:not(.light) .declension-table td.dev { color:#f0a46b !important; -webkit-text-fill-color:#f0a46b !important; }
+}

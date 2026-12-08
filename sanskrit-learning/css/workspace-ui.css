@@ -358,3 +358,63 @@ body,button,input,select,textarea { font-family:var(--ui) !important; }
 .learning-recommendations,.learning-level-results{grid-column:1/-1;padding:16px;border:1px solid var(--line,#e4e4e7);border-radius:14px}.learning-recommendations h3,.learning-level-results h3{margin-top:0}.learning-recommendations p{margin:9px 0}.learning-recommendations a,.learning-level-grid a{color:var(--accent,#bf5a1f);font-weight:650}.learning-level-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:9px}.learning-level-grid a{display:grid;gap:4px;padding:12px;border-radius:10px;background:var(--surface-2,#f5f5f7);text-decoration:none}.learning-level-grid span{font-size:.85rem;color:var(--muted,#666);font-weight:400}.learning-level-grid strong{color:var(--text,#222)}
 .grammar-practice-controls{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:18px 0}.grammar-practice-controls label{display:grid;gap:7px;flex:1;min-width:220px;font-weight:650}.grammar-practice-controls select{padding:11px 12px;border:1px solid var(--line,#ddd);border-radius:10px;background:var(--surface,#fff);color:inherit;font:inherit}.grammar-practice-card{padding:clamp(16px,3vw,24px);border:1px solid var(--line,#e4e4e7);border-radius:16px;background:var(--surface-2,#f8f8fa);min-height:180px}.grammar-practice-progress{font-size:.78rem;font-weight:750;letter-spacing:.06em;color:var(--muted,#666)}.grammar-practice-card h3{line-height:1.5;margin:14px 0}.grammar-practice-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:9px}.grammar-practice-option{padding:12px 14px;text-align:left;border:1px solid var(--line,#ddd);border-radius:11px;background:var(--surface,#fff);color:inherit;font:inherit;cursor:pointer}.grammar-practice-option:disabled{cursor:default;opacity:1}.grammar-practice-option.is-correct{border-color:#26834a;background:#eaf6ee;color:#155d32}.grammar-practice-option.is-wrong{border-color:#b64b42;background:#fff0ef;color:#812b25}.grammar-practice-feedback{margin-top:14px;padding:12px;border-radius:10px;background:var(--surface,#fff);line-height:1.55}.grammar-practice-next{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}.grammar-practice-next a{color:var(--accent,#bf5a1f);font-weight:650}.grammar-practice-note{font-size:.88rem;color:var(--muted,#666);margin-top:12px}
 @media(max-width:620px){.learning-dashboard-section,.grammar-practice-section{padding:15px}.grammar-practice-controls{align-items:stretch}.grammar-practice-controls button{width:100%}.grammar-practice-next{align-items:stretch;flex-direction:column}}
+
+/* Final theme override: all legacy labs, including Level 3 Declension Lab. */
+:root.dark #declensionReference,
+:root.dark #declensionReference .section-heading,
+:root.dark #declensionReference .declension-focus,
+:root.dark #declensionReference .declension-full,
+:root.dark #declensionReference .pronoun-card,
+:root.dark #declensionReference .table-wrap,
+:root.dark #declensionReference .focus-forms>div,
+:root.dark .declension-reference,
+:root.dark .pronoun-reference,
+:root.dark .word-formation-lab,
+:root.dark .verb-paradigm,
+:root.dark .grammar-ref-card,
+:root.dark .classical-grammar-card {
+  background:#1c1c1e !important;
+  color:#ececee !important;
+  border-color:rgba(255,255,255,.14) !important;
+  box-shadow:none !important;
+}
+:root.dark #declensionReference :is(h1,h2,h3,h4,h5,h6,p,label,b,strong,span,small,th,td),
+:root.dark .declension-reference :is(h1,h2,h3,h4,h5,h6,p,label,b,strong,span,small,th,td),
+:root.dark .pronoun-reference :is(h1,h2,h3,h4,h5,h6,p,label,b,strong,span,small,th,td),
+:root.dark .word-formation-lab :is(h1,h2,h3,h4,h5,h6,p,label,b,strong,span,small,th,td) {
+  color:#c7c7cc !important;
+  -webkit-text-fill-color:#c7c7cc !important;
+  opacity:1 !important;
+  text-shadow:none !important;
+}
+:root.dark #declensionReference h2,
+:root.dark #declensionReference h3,
+:root.dark .declension-reference h2,
+:root.dark .declension-reference h3,
+:root.dark .word-formation-lab h2,
+:root.dark .grammar-reference-section h2 {
+  color:#ececee !important;
+  -webkit-text-fill-color:#ececee !important;
+}
+:root.dark #declensionReference .focus-forms .dev,
+:root.dark #declensionReference td.dev,
+:root.dark .declension-reference .dev,
+:root.dark .word-formation-lab .dev {
+  color:#f0a46b !important;
+  -webkit-text-fill-color:#f0a46b !important;
+}
+:root.dark #declensionReference select,
+:root.dark .declension-reference select,
+:root.dark .word-formation-lab select {
+  background:#242427 !important;
+  color:#f1f1f3 !important;
+  border-color:rgba(255,255,255,.2) !important;
+  color-scheme:dark;
+}
+:root.dark #declensionReference .focus-forms>div,
+:root.dark #declensionReference .declension-table tbody th,
+:root.dark #declensionReference .declension-table tr.selected-case {
+  background:#29292d !important;
+}
+:root.dark #declensionReference a,
+:root.dark .declension-reference a { color:#f0a46b !important; }
