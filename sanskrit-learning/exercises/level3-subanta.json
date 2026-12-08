@@ -1,0 +1,542 @@
+[
+  {
+    "id": "l3q01",
+    "question": "What does subanta refer to?",
+    "options": [
+      "A finite verb form",
+      "A nominal form with case/number ending",
+      "A compound only",
+      "A sandhi rule"
+    ],
+    "answer": 1,
+    "explanation": "Subanta is a noun/pronoun/adjective form carrying nominal inflection."
+  },
+  {
+    "id": "l3q02",
+    "question": "What is a prātipadika?",
+    "options": [
+      "A nominal stem",
+      "A verb tense",
+      "A sentence",
+      "A punctuation mark"
+    ],
+    "answer": 0,
+    "explanation": "Prātipadika is the nominal stem/base."
+  },
+  {
+    "id": "l3q03",
+    "question": "How many vibhaktis are traditionally taught?",
+    "options": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "answer": 3,
+    "explanation": "The traditional case system has eight, including the vocative."
+  },
+  {
+    "id": "l3q04",
+    "question": "Which case commonly marks the subject?",
+    "options": [
+      "Accusative",
+      "Nominative",
+      "Instrumental",
+      "Locative"
+    ],
+    "answer": 1,
+    "explanation": "Prathamā (nominative) commonly marks the subject."
+  },
+  {
+    "id": "l3q05",
+    "question": "Which case commonly marks a direct object?",
+    "options": [
+      "Dative",
+      "Genitive",
+      "Accusative",
+      "Ablative"
+    ],
+    "answer": 2,
+    "explanation": "Dvitīyā (accusative) commonly marks a direct object."
+  },
+  {
+    "id": "l3q06",
+    "question": "Which case often means 'with/by means of'?",
+    "options": [
+      "Instrumental",
+      "Genitive",
+      "Locative",
+      "Vocative"
+    ],
+    "answer": 0,
+    "explanation": "Tṛtīyā is the instrumental case."
+  },
+  {
+    "id": "l3q07",
+    "question": "Which case often marks a recipient, 'to/for'?",
+    "options": [
+      "Ablative",
+      "Dative",
+      "Nominative",
+      "Locative"
+    ],
+    "answer": 1,
+    "explanation": "Caturthī is the dative case."
+  },
+  {
+    "id": "l3q08",
+    "question": "Which case often means 'from'?",
+    "options": [
+      "Genitive",
+      "Accusative",
+      "Ablative",
+      "Vocative"
+    ],
+    "answer": 2,
+    "explanation": "Pañcamī often marks source or separation."
+  },
+  {
+    "id": "l3q09",
+    "question": "Which case often means 'of'?",
+    "options": [
+      "Genitive",
+      "Instrumental",
+      "Nominative",
+      "Dative"
+    ],
+    "answer": 0,
+    "explanation": "Ṣaṣṭhī commonly expresses relation or possession."
+  },
+  {
+    "id": "l3q10",
+    "question": "Which case often expresses location, 'in/on/at'?",
+    "options": [
+      "Locative",
+      "Ablative",
+      "Accusative",
+      "Vocative"
+    ],
+    "answer": 0,
+    "explanation": "Saptamī is the locative case."
+  },
+  {
+    "id": "l3q11",
+    "question": "Which case is used for direct address?",
+    "options": [
+      "Genitive",
+      "Vocative",
+      "Instrumental",
+      "Dative"
+    ],
+    "answer": 1,
+    "explanation": "Sambodhana is the vocative."
+  },
+  {
+    "id": "l3q12",
+    "question": "How many grammatical numbers are there?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "answer": 2,
+    "explanation": "Singular, dual and plural."
+  },
+  {
+    "id": "l3q13",
+    "question": "Which form is masculine a-stem nominative singular?",
+    "options": [
+      "रामम्",
+      "रामः",
+      "रामेण",
+      "रामस्य"
+    ],
+    "answer": 1,
+    "explanation": "रामः is nominative singular."
+  },
+  {
+    "id": "l3q14",
+    "question": "Which is the masculine a-stem accusative singular?",
+    "options": [
+      "रामः",
+      "रामस्य",
+      "रामम्",
+      "रामे"
+    ],
+    "answer": 2,
+    "explanation": "रामम् is accusative singular."
+  },
+  {
+    "id": "l3q15",
+    "question": "Which is the masculine a-stem instrumental singular?",
+    "options": [
+      "रामेण",
+      "रामाय",
+      "रामात्",
+      "रामस्य"
+    ],
+    "answer": 0,
+    "explanation": "रामेण means by/with Rāma."
+  },
+  {
+    "id": "l3q16",
+    "question": "Which is the masculine a-stem dative singular?",
+    "options": [
+      "रामात्",
+      "रामाय",
+      "रामस्य",
+      "रामे"
+    ],
+    "answer": 1,
+    "explanation": "रामाय is dative singular."
+  },
+  {
+    "id": "l3q17",
+    "question": "Which is the masculine a-stem ablative singular?",
+    "options": [
+      "रामस्य",
+      "रामे",
+      "रामात्",
+      "रामम्"
+    ],
+    "answer": 2,
+    "explanation": "रामात् is ablative singular."
+  },
+  {
+    "id": "l3q18",
+    "question": "Which is the masculine a-stem genitive singular?",
+    "options": [
+      "रामस्य",
+      "रामाय",
+      "रामेण",
+      "रामः"
+    ],
+    "answer": 0,
+    "explanation": "रामस्य means of Rāma."
+  },
+  {
+    "id": "l3q19",
+    "question": "Which is the masculine a-stem locative singular?",
+    "options": [
+      "रामम्",
+      "रामे",
+      "रामात्",
+      "रामस्य"
+    ],
+    "answer": 1,
+    "explanation": "रामे is locative singular."
+  },
+  {
+    "id": "l3q20",
+    "question": "Which form is the vocative singular of राम?",
+    "options": [
+      "हे राम",
+      "रामः",
+      "रामम्",
+      "रामेण"
+    ],
+    "answer": 0,
+    "explanation": "हे राम is the direct-address form."
+  },
+  {
+    "id": "l3q21",
+    "question": "Which form is neuter a-stem nominative plural?",
+    "options": [
+      "फलाः",
+      "फलानि",
+      "फलान्",
+      "फले"
+    ],
+    "answer": 1,
+    "explanation": "Neuter a-stem nominative plural is फलानि."
+  },
+  {
+    "id": "l3q22",
+    "question": "In neuter a-stems, nominative and accusative forms are generally…",
+    "options": [
+      "Always different",
+      "Identical",
+      "Only identical in dual",
+      "Not declined"
+    ],
+    "answer": 1,
+    "explanation": "For फल, the nominative and accusative forms are the same in all three numbers."
+  },
+  {
+    "id": "l3q23",
+    "question": "Which is feminine ā-stem nominative singular?",
+    "options": [
+      "लताम्",
+      "लतया",
+      "लता",
+      "लतायाः"
+    ],
+    "answer": 2,
+    "explanation": "लता is nominative singular."
+  },
+  {
+    "id": "l3q24",
+    "question": "Which is feminine ā-stem instrumental singular?",
+    "options": [
+      "लतायै",
+      "लतया",
+      "लतायाम्",
+      "लतायाः"
+    ],
+    "answer": 1,
+    "explanation": "लतया means by/with the creeper."
+  },
+  {
+    "id": "l3q25",
+    "question": "Which is feminine ā-stem dative singular?",
+    "options": [
+      "लतायै",
+      "लतया",
+      "लतायाः",
+      "लतायाम्"
+    ],
+    "answer": 0,
+    "explanation": "लतायै is dative singular."
+  },
+  {
+    "id": "l3q26",
+    "question": "Which is feminine ī-stem nominative dual?",
+    "options": [
+      "नदीः",
+      "नद्यौ",
+      "नद्यः",
+      "नदीम्"
+    ],
+    "answer": 1,
+    "explanation": "नद्यौ is the dual nominative."
+  },
+  {
+    "id": "l3q27",
+    "question": "Which is feminine ī-stem genitive plural?",
+    "options": [
+      "नदीनाम्",
+      "नदीषु",
+      "नदीभिः",
+      "नद्यै"
+    ],
+    "answer": 0,
+    "explanation": "नदीनाम् means of the rivers."
+  },
+  {
+    "id": "l3q28",
+    "question": "Which is masculine i-stem nominative plural?",
+    "options": [
+      "हरयः",
+      "हरीन्",
+      "हरिभिः",
+      "हरिणा"
+    ],
+    "answer": 0,
+    "explanation": "हरयः is nominative plural."
+  },
+  {
+    "id": "l3q29",
+    "question": "Which is masculine u-stem instrumental singular?",
+    "options": [
+      "गुरवे",
+      "गुरुणा",
+      "गुरोः",
+      "गुरौ"
+    ],
+    "answer": 1,
+    "explanation": "गुरुणा is instrumental singular."
+  },
+  {
+    "id": "l3q30",
+    "question": "Which pronoun means 'I'?",
+    "options": [
+      "त्वम्",
+      "अहम्",
+      "सः",
+      "तत्"
+    ],
+    "answer": 1,
+    "explanation": "अहम् means I."
+  },
+  {
+    "id": "l3q31",
+    "question": "Which pronoun means 'you' singular?",
+    "options": [
+      "अहम्",
+      "त्वम्",
+      "वयम्",
+      "सा"
+    ],
+    "answer": 1,
+    "explanation": "त्वम् means you."
+  },
+  {
+    "id": "l3q32",
+    "question": "Which is a common short genitive form meaning 'my'?",
+    "options": [
+      "मे",
+      "नः",
+      "वः",
+      "ते"
+    ],
+    "answer": 0,
+    "explanation": "मे can function as a short enclitic form meaning my/to me depending on context; here it is the genitive short form."
+  },
+  {
+    "id": "l3q33",
+    "question": "Which is third-person neuter singular nominative of tad?",
+    "options": [
+      "सः",
+      "सा",
+      "तत्",
+      "ते"
+    ],
+    "answer": 2,
+    "explanation": "तत् is the neuter singular form."
+  },
+  {
+    "id": "l3q34",
+    "question": "An adjective agrees with its noun in…",
+    "options": [
+      "Only gender",
+      "Gender and number only",
+      "Gender, number and case",
+      "Only case"
+    ],
+    "answer": 2,
+    "explanation": "Adjectives agree in gender, number and case."
+  },
+  {
+    "id": "l3q35",
+    "question": "Which adjective form agrees with masculine singular nominative बालकः?",
+    "options": [
+      "सुन्दरी",
+      "सुन्दरः",
+      "सुन्दरम्",
+      "सुन्दराणि"
+    ],
+    "answer": 1,
+    "explanation": "सुन्दरः बालकः: masculine singular nominative."
+  },
+  {
+    "id": "l3q36",
+    "question": "Which adjective form agrees with feminine singular nominative बालिका?",
+    "options": [
+      "सुन्दरः",
+      "सुन्दरम्",
+      "सुन्दरी",
+      "सुन्दराः"
+    ],
+    "answer": 2,
+    "explanation": "सुन्दरी agrees with बालिका."
+  },
+  {
+    "id": "l3q37",
+    "question": "Which adjective form agrees with neuter singular nominative फलम्?",
+    "options": [
+      "सुन्दरः",
+      "सुन्दरी",
+      "सुन्दरं",
+      "सुन्दराः"
+    ],
+    "answer": 2,
+    "explanation": "सुन्दरं agrees with फलम्."
+  },
+  {
+    "id": "l3q38",
+    "question": "In बालकः गुरवे पुस्तकम् ददाति, गुरवे is…",
+    "options": [
+      "Nominative",
+      "Accusative",
+      "Dative",
+      "Locative"
+    ],
+    "answer": 2,
+    "explanation": "गुरवे is dative singular: to the teacher."
+  },
+  {
+    "id": "l3q39",
+    "question": "In रामः लेखन्या लिखति, लेखन्या is…",
+    "options": [
+      "Instrumental",
+      "Genitive",
+      "Ablative",
+      "Vocative"
+    ],
+    "answer": 0,
+    "explanation": "लेखन्या is instrumental: with/by means of a pen."
+  },
+  {
+    "id": "l3q40",
+    "question": "In रामस्य पुस्तकम्, रामस्य expresses…",
+    "options": [
+      "Location",
+      "Possession/relation",
+      "Direct address",
+      "Instrument"
+    ],
+    "answer": 1,
+    "explanation": "षष्ठी/genitive expresses relation or possession."
+  },
+  {
+    "id": "l3-extra-q1",
+    "question": "रामेण in सीता रामेण सह गच्छति is which case?",
+    "options": [
+      "Instrumental",
+      "Accusative",
+      "Dative",
+      "Locative"
+    ],
+    "answer": 0,
+    "explanation": "रामेण is instrumental singular; सह takes the instrumental."
+  },
+  {
+    "id": "l3-extra-q2",
+    "question": "बालकाय most naturally marks which role?",
+    "options": [
+      "Recipient",
+      "Agent",
+      "Location",
+      "Possessor"
+    ],
+    "answer": 0,
+    "explanation": "The dative marks the recipient here."
+  },
+  {
+    "id": "l3-extra-q3",
+    "question": "Which is the feminine pronoun “she”?",
+    "options": [
+      "सा",
+      "सः",
+      "तत्",
+      "अहम्"
+    ],
+    "answer": 0,
+    "explanation": "सा is feminine nominative singular."
+  },
+  {
+    "id": "l3-extra-q4",
+    "question": "Which form means “I read”?",
+    "options": [
+      "पठामि",
+      "पठसि",
+      "पठति",
+      "पठन्ति"
+    ],
+    "answer": 0,
+    "explanation": "पठामि is first-person singular."
+  },
+  {
+    "id": "l3-extra-q5",
+    "question": "Why inspect noun endings?",
+    "options": [
+      "They show grammatical relationships",
+      "They always show tense",
+      "They replace verbs",
+      "They show punctuation only"
+    ],
+    "answer": 0,
+    "explanation": "Case endings help identify grammatical relationships."
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "devalaya": {
+    "word": "देवालयः",
+    "iast": "devālayaḥ",
+    "split": "देव + आलयः",
+    "type": "Vowel sandhi + तत्पुरुष compound",
+    "meaning": "the abode or temple of a deity",
+    "note": "अ + आ combines to आ. The compound expresses an abode associated with a deity."
+  },
+  "maheshvara": {
+    "word": "महेश्वरः",
+    "iast": "maheśvaraḥ",
+    "split": "महा + ईश्वरः (traditional derivational analysis)",
+    "type": "Vowel sandhi / lexicalised formation",
+    "meaning": "the great Lord",
+    "note": "A familiar lexical form. Learn it as a whole word as well as recognising its traditional derivation."
+  },
+  "narendra": {
+    "word": "नरेन्द्रः",
+    "iast": "narendraḥ",
+    "split": "नर + इन्द्रः",
+    "type": "Vowel sandhi + compound",
+    "meaning": "lord among men / king",
+    "note": "अ + इ gives ए in this common guṇa sandhi example."
+  },
+  "rajaputra": {
+    "word": "राजपुत्रः",
+    "iast": "rājaputraḥ",
+    "split": "राज्ञः पुत्रः",
+    "type": "तत्पुरुष समास",
+    "meaning": "the king's son",
+    "note": "The vigraha makes the genitive relationship explicit."
+  },
+  "vidyalaya": {
+    "word": "विद्यालयः",
+    "iast": "vidyālayaḥ",
+    "split": "विद्या + आलयः",
+    "type": "Compound + vowel sandhi",
+    "meaning": "school; a place of learning",
+    "note": "आ + आ remains आ as a long vowel in the joined form."
+  },
+  "pathaka": {
+    "word": "पाठकः",
+    "iast": "pāṭhakaḥ",
+    "split": "पठ् + अक (with stem/grade change)",
+    "type": "कृदन्त",
+    "meaning": "reader",
+    "note": "A primary derivative from the verbal root पठ्. The form shows a derived stem, not a simple unmodified concatenation."
+  },
+  "gamana": {
+    "word": "गमनम्",
+    "iast": "gamanam",
+    "split": "गम् + अन",
+    "type": "कृदन्त",
+    "meaning": "going; movement",
+    "note": "A verbal noun derived from गम्."
+  },
+  "vaidika": {
+    "word": "वैदिकः",
+    "iast": "vaidikaḥ",
+    "split": "वेद + इक (with vṛddhi in the derivative)",
+    "type": "तद्धित",
+    "meaning": "Vedic; related to the Veda",
+    "note": "A secondary derivative from वेद. The vowel change is part of the derivational formation."
+  }
+}
