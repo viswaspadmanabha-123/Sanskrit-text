@@ -70,3 +70,67 @@
 .workspace-tab-panel .level7-hero .level7-symbol {
   color:#245b49;
 }
+
+
+/* Navigation hierarchy refresh:
+   1) course level, 2) lesson within that level, 3) workspace view. */
+.sidebar-section-label:first-of-type { color:var(--accent); }
+.sidebar-lesson-nav {
+  margin:7px 4px 14px;
+  padding:10px 8px 8px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  background:var(--surface2);
+}
+.sidebar-lesson-nav .sidebar-section-label {
+  padding:3px 7px 8px;
+  color:var(--accent);
+  font-size:9px;
+}
+.sidebar-lesson-items { display:grid; gap:3px; max-height:min(42vh,390px); overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; }
+.sidebar-lesson-items > div { display:grid; gap:3px; }
+.sidebar-lesson-items button {
+  display:flex; align-items:center; gap:8px; width:100%; min-width:0;
+  border:1px solid transparent; border-radius:8px; padding:7px 8px;
+  background:transparent; color:var(--ink); text-align:left;
+  font:500 10px/1.35 var(--ui); cursor:pointer;
+}
+.sidebar-lesson-items button > span:first-child {
+  flex:0 0 23px; width:23px; height:23px; display:grid; place-items:center;
+  border-radius:7px; background:var(--surface); color:var(--muted);
+  font-size:9px; font-weight:800;
+}
+.sidebar-lesson-items button.active,
+.sidebar-lesson-items button[aria-current="step"] {
+  background:var(--accent-soft); border-color:color-mix(in srgb,var(--accent) 30%,transparent);
+  color:var(--accent); font-weight:700;
+}
+.sidebar-lesson-items button.active > span:first-child,
+.sidebar-lesson-items button[aria-current="step"] > span:first-child {
+  background:var(--accent); color:#fff;
+}
+.sidebar-lesson-items button:hover { background:var(--surface); }
+.lesson-nav-relocated { display:none !important; }
+.workspace-tabs-label {
+  display:block; margin:0 0 5px 3px; color:var(--muted);
+  font-size:9px; font-weight:800; letter-spacing:.13em;
+}
+.workspace-tabs { width:fit-content; }
+.workspace-tab { min-width:82px; }
+.workspace-tab-panel .lesson-layout,
+.workspace-tab-panel .l2-layout,
+.workspace-tab-panel .l3-layout,
+.workspace-tab-panel .l4-layout,
+.workspace-tab-panel .l5-layout,
+.workspace-tab-panel .l6-layout,
+.workspace-tab-panel .l7-layout {
+  grid-template-columns:minmax(0,1fr) !important;
+}
+@media(max-width:760px) {
+  .study-shell { display:block; }
+  .study-sidebar { width:min(320px,88vw); }
+  .sidebar-lesson-items { max-height:34vh; }
+  .workspace-tabs { width:100%; }
+  .workspace-tab { flex:1 0 auto; min-width:74px; padding:8px 10px; }
+  .workspace-tabs-label { margin-top:2px; }
+}

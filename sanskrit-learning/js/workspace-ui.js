@@ -34,6 +34,7 @@
   const addTabBar = stage => {
     const bar = document.createElement('div');
     bar.className = 'workspace-tabs';
+    const label = document.createElement('span'); label.className='workspace-tabs-label'; label.textContent='WORKSPACE'; stage.insertBefore(label, stage.firstChild);
     bar.setAttribute('role', 'tablist');
     bar.setAttribute('aria-label', `${stage._title} workspace sections`);
     stage._tabs.forEach(tab => {
@@ -49,7 +50,7 @@
       tab.button = button;
     });
     stage._bar = bar;
-    stage.insertBefore(bar, stage.firstChild);
+    stage.insertBefore(bar, label.nextSibling);
   };
 
   const activateTab = (stage, key) => {
@@ -75,10 +76,10 @@
   const stages = new Map();
 
   const l1 = createStage('1', 'Level 1 · Complete beginner', 'Build confidence with Devanāgarī, sounds, syllables and your first sentences.', [
-    {key:'lesson',label:'Lesson'}, {key:'overview',label:'Overview'}, {key:'practice',label:'Practice'}, {key:'reader',label:'Reader'}
+    {key:'lesson',label:'Study'}, {key:'overview',label:'Overview'}, {key:'practice',label:'Practice'}, {key:'reader',label:'Read'}
   ]);
   appendNodes(l1._tabs[0].panel, take(main, ['#lesson']));
-  appendNodes(l1._tabs[1].panel, take(main, ['.hero','.progress-section','#curriculum','.method-section','#completion']));
+  appendNodes(l1._tabs[1].panel, take(main, ['.hero','.progress-section','.method-section','#completion']));
   appendNodes(l1._tabs[2].panel, take(main, ['.lab-section','#vocabulary','#practice']));
   appendNodes(l1._tabs[3].panel, take(main, ['#reading']));
   stages.set('1', l1); addTabBar(l1); activateTab(l1, 'lesson');
@@ -100,7 +101,7 @@
     const cfg = configs[n];
     if (!root || !cfg) continue;
     const tabKeys = ['lesson', ...(cfg.reference?.length?['reference']:[]), ...(cfg.reader?.length?['reader']:[]), 'practice'];
-    const labels = {lesson:'Lesson',reference:'Reference',reader:'Reader',practice:'Practice'};
+    const labels = {lesson:'Study',reference:'Reference',reader:'Read',practice:'Practice'};
     const accordion = root.closest('.course-accordion');
     const stage = createStage(String(n), cfg.title, cfg.desc, tabKeys.map(key=>({key,label:labels[key]})), root);
     cfg.lesson.forEach(sel=>appendNodes(stage._tabs[0].panel, take(root,[sel])));
@@ -147,7 +148,18 @@
 
   // Build a compact navigation rail. It is the course outline, not another long page.
   const sidebar = $('#studySidebar');
+  const lessonNavHost = document.createElement('div');
+  lessonNavHost.id = 'sidebarLessonNav';
+  lessonNavHost.className = 'sidebar-lesson-nav';
+  lessonNavHost.hidden = true;
+  lessonNavHost.innerHTML = '<div class="sidebar-section-label">LESSONS IN THIS LEVEL</div><div class="sidebar-lesson-items"></div>';
+  const lessonNavItems = $('.sidebar-lesson-items', lessonNavHost);
+  const levelNavIds = {1:'lessonNav',2:'l2Nav',3:'l3Nav',4:'l4Nav',5:'l5Nav',6:'l6Nav',7:'l7Nav',8:'l8Nav',9:'l9Nav',10:'l10Nav'};
   if (sidebar) {
+    const divider = $('.sidebar-divider', sidebar);
+    sidebar.insertBefore(lessonNavHost, divider || null);
+    // Remove the third, duplicated navigation column from each lesson layout.
+    $$('.lesson-sidebar,.l2-sidebar,.l3-sidebar,.l4-sidebar,.l5-sidebar,.l6-sidebar,.l7-sidebar').forEach(el => el.classList.add('lesson-nav-relocated'));
     const buttons = $$('.sidebar-stage',sidebar);
     buttons.forEach(button=>button.addEventListener('click',()=>showStage(button.dataset.stage)));
   }
@@ -161,6 +173,18 @@
       button.classList.toggle('active',active);
       button.setAttribute('aria-current',active?'page':'false');
     });
+    // One navigation hierarchy: course level -> lesson within that level -> workspace tab.
+    const navId = levelNavIds[String(id)];
+    const navNode = navId ? document.getElementById(navId) : null;
+    if (lessonNavItems) lessonNavItems.replaceChildren();
+    if (navNode && lessonNavItems) {
+      lessonNavItems.appendChild(navNode);
+      lessonNavHost.hidden = false;
+      lessonNavHost.dataset.level = String(id);
+    } else {
+      lessonNavHost.hidden = true;
+      lessonNavHost.dataset.level = '';
+    }
     const title=$('#workspaceTitle'), subtitle=$('#workspaceSubtitle'), crumb=$('#workspaceCrumb');
     if(title)title.textContent=stage._title;
     if(subtitle)subtitle.textContent=stage._subtitle;
