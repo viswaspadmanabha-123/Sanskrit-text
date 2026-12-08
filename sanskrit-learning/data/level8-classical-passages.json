@@ -1,0 +1,318 @@
+{
+  "hermit": {
+    "title": "The sage and the visitor",
+    "level": "Classical reading · guided",
+    "text": "वनस्य मध्ये प्राचीनः आश्रमः आसीत्। तत्र तपः कुर्वन् एकः वृद्धः मुनिः निवसति स्म। एकदा दूरदेशात् आगतः कश्चित् युवकः ज्ञानं प्राप्तुम् आश्रमम् अगच्छत्। मुनिना सः सत्कृतः। विनयेन उपविष्टः युवकः अवदत्— “भगवन्, कथं मनुष्यः शान्तिम् अवाप्नोति?” इति। मुनिः स्मितपूर्वकम् अवदत्— “यदा मनः संयम्यते, तदा शान्तिः जायते।” गुरोः वचनं श्रुत्वा सः युवकः कृतज्ञतया प्रणनाम।",
+    "iast": "vanasya madhye prācīnaḥ āśramaḥ āsīt. tatra tapaḥ kurvan ekaḥ vṛddhaḥ muniḥ nivasati sma. ekadā dūradeśāt āgataḥ kaścit yuvakaḥ jñānaṃ prāptum āśramam agacchat. muninā saḥ satkṛtaḥ. vinayena upaviṣṭaḥ yuvakaḥ avadat— “bhagavan, kathaṃ manuṣyaḥ śāntim avāpnoti?” iti. muniḥ smitapūrvakam avadat— “yadā manaḥ saṃyamyate, tadā śāntiḥ jāyate.” guroḥ vacanaṃ śrutvā saḥ yuvakaḥ kṛtajñatayā praṇanāma.",
+    "translation": "In the middle of a forest there was an ancient hermitage. There lived an old sage who was practising austerities. Once, a young man who had come from a distant country went to the hermitage in order to obtain knowledge. The sage welcomed him. The young man, seated respectfully, said, “Revered sir, how does a person attain peace?” The sage said with a smile, “When the mind is restrained, then peace arises.” Having heard the teacher’s words, the young man bowed with gratitude.",
+    "vocabulary": [
+      [
+        "आश्रमः",
+        "hermitage"
+      ],
+      [
+        "तपः कुर्वन्",
+        "practising austerities"
+      ],
+      [
+        "दूरदेशात्",
+        "from a distant country"
+      ],
+      [
+        "प्राप्तुम्",
+        "in order to obtain"
+      ],
+      [
+        "सत्कृतः",
+        "honoured; welcomed"
+      ],
+      [
+        "विनयेन",
+        "with humility"
+      ],
+      [
+        "संयम्यते",
+        "is restrained"
+      ],
+      [
+        "कृतज्ञतया",
+        "with gratitude"
+      ]
+    ],
+    "grammar": [
+      [
+        "तपः कुर्वन्",
+        "present active participle qualifying मुनिः"
+      ],
+      [
+        "आगतः",
+        "past passive participle qualifying युवकः"
+      ],
+      [
+        "प्राप्तुम्",
+        "infinitive expressing purpose"
+      ],
+      [
+        "मुनिना",
+        "instrumental agent in a passive construction"
+      ],
+      [
+        "इति",
+        "marks the reported question"
+      ],
+      [
+        "यदा…तदा",
+        "time-correlative construction"
+      ],
+      [
+        "श्रुत्वा",
+        "absolutive: having heard"
+      ]
+    ],
+    "questions": [
+      "Where was the hermitage situated?",
+      "Why did the young man visit the sage?",
+      "What question did the young man ask?",
+      "According to the sage, when does peace arise?"
+    ]
+  },
+  "king": {
+    "title": "The king who listened",
+    "level": "Classical reading · guided",
+    "text": "एकस्मिन् नगरे न्यायप्रियः राजा राज्यं पालयति स्म। प्रजाः सुखेन वसन्ति स्म, तथापि राजा प्रतिदिनं तासां स्थितिं ज्ञातुम् इच्छति स्म। एकदा वेशं परिवर्त्य सः नगरस्य मार्गेषु अटितवान्। तत्र कृषकं दुःखितं दृष्ट्वा तस्य कारणम् अपृच्छत्। कृषकः अवदत्— “वृष्ट्यभावेन क्षेत्राणि शुष्काणि जातानि।” इति। तद् वचनं श्रुत्वा राजा मन्त्रिभिः सह मन्त्रणां कृत्वा जलाशयान् निर्मापयितुं निश्चितवान्। किञ्चित्कालानन्तरं ग्रामेषु जलं सुलभम् अभवत्। प्रजाहिते रतः राजा सर्वैः प्रशंसितः।",
+    "iast": "ekasmin nagare nyāyapriyaḥ rājā rājyaṃ pālayati sma. prajāḥ sukhena vasanti sma, tathāpi rājā pratidinaṃ tāsāṃ sthitiṃ jñātum icchati sma. ekadā veśaṃ parivartya saḥ nagarasya mārgeṣu aṭitavān. tatra kṛṣakaṃ duḥkhitaṃ dṛṣṭvā tasya kāraṇam apṛcchat. kṛṣakaḥ avadat— “vṛṣṭyabhāvena kṣetrāṇi śuṣkāṇi jātāni.” iti. tad vacanaṃ śrutvā rājā mantribhiḥ saha mantraṇāṃ kṛtvā jalāśayān nirmāpayituṃ niścitavān. kiñcitkālānantaraṃ grāmeṣu jalaṃ sulabham abhavat. prajāhite rataḥ rājā sarvaiḥ praśaṃsitaḥ.",
+    "translation": "In a certain city a justice-loving king ruled the kingdom. The people lived happily, yet the king wished every day to know their condition. Once, having changed his appearance, he wandered through the city streets. Seeing a distressed farmer there, he asked the reason. The farmer said, “Because of the lack of rain, the fields have become dry.” Having heard those words and having consulted with his ministers, the king decided to have reservoirs built. After some time water became readily available in the villages. The king, devoted to the welfare of the people, was praised by all.",
+    "vocabulary": [
+      [
+        "न्यायप्रियः",
+        "fond of justice"
+      ],
+      [
+        "प्रजाः",
+        "subjects; people"
+      ],
+      [
+        "वेशं परिवर्त्य",
+        "having changed his appearance"
+      ],
+      [
+        "अटितवान्",
+        "wandered"
+      ],
+      [
+        "वृष्ट्यभावेन",
+        "because of lack of rain"
+      ],
+      [
+        "जलाशयान्",
+        "reservoirs"
+      ],
+      [
+        "निर्मापयितुम्",
+        "to cause to be built"
+      ],
+      [
+        "प्रजाहिते रतः",
+        "devoted to people’s welfare"
+      ]
+    ],
+    "grammar": [
+      [
+        "ज्ञातुम्",
+        "infinitive expressing desire/purpose"
+      ],
+      [
+        "परिवर्त्य",
+        "absolutive, prior action"
+      ],
+      [
+        "दृष्ट्वा",
+        "absolutive, prior action"
+      ],
+      [
+        "वृष्ट्यभावेन",
+        "instrumental of cause"
+      ],
+      [
+        "मन्त्रिभिः सह",
+        "instrumental plural with सह"
+      ],
+      [
+        "निर्मापयितुम्",
+        "causative infinitive"
+      ],
+      [
+        "प्रजाहिते रतः",
+        "locative phrase with participial adjective"
+      ]
+    ],
+    "questions": [
+      "What kind of king ruled the city?",
+      "Why did the farmer suffer?",
+      "What did the king decide to build?",
+      "How did the people benefit?"
+    ]
+  },
+  "library": {
+    "title": "The manuscript in the library",
+    "level": "Classical reading · independent",
+    "text": "नगरस्य पुरातनायां पुस्तकशालायां बहूनि हस्तलिखितानि ग्रन्थानि सुरक्षितानि आसन्। तेषु एकः ग्रन्थः अत्यन्तं दुर्लभः आसीत्। ग्रन्थपालः प्रतिदिनं तस्य रक्षणं करोति स्म। एकदा अध्ययनार्थम् आगताः छात्राः तं ग्रन्थं द्रष्टुम् ऐच्छन्। ग्रन्थपालः अवदत्— “यः सावधानतया पठति, स एव ज्ञानस्य वास्तविकं मूल्यं जानाति।” इति। ततः सः स्वच्छहस्तेन पत्राणि उद्घाट्य छात्रेभ्यः दर्शितवान्। अक्षराणि अस्पष्टानि आसन्, तथापि अनुभवी आचार्यः तानि पठित्वा अर्थम् अवगच्छत्। छात्राः विस्मयेन तस्य व्याख्यानम् अशृण्वन्।",
+    "iast": "nagarasya purātanāyāṃ pustakaśālāyāṃ bahūni hastilikhitāni granthāni surakṣitāni āsan. teṣu ekaḥ granthaḥ atyantaṃ durlabhaḥ āsīt. granthapālaḥ pratidinaṃ tasya rakṣaṇaṃ karoti sma. ekadā adhyayanārtham āgatāḥ chātrāḥ taṃ granthaṃ draṣṭum aiṣan. granthapālaḥ avadat— “yaḥ sāvadhānatayā paṭhati, sa eva jñānasya vāstavikaṃ mūlyaṃ jānāti.” iti. tataḥ saḥ svacchahastena patrāṇi udghāṭya chātrebhyaḥ darśitavān. akṣarāṇi aspaṣṭāni āsan, tathāpi anubhavī ācāryaḥ tāni paṭhitvā artham avagacchat. chātrāḥ vismayena tasya vyākhyānam aśṛṇvan.",
+    "translation": "In the city’s old library many handwritten books were preserved. Among them one manuscript was extremely rare. The librarian protected it every day. Once students who had come to study wished to see that book. The librarian said, “Only the person who reads attentively knows the true value of knowledge.” Then, with clean hands, he opened the leaves and showed them to the students. The letters were unclear; nevertheless, an experienced teacher read them and understood the meaning. The students listened to his explanation with wonder.",
+    "vocabulary": [
+      [
+        "पुस्तकशाला",
+        "library"
+      ],
+      [
+        "हस्तलिखितानि",
+        "handwritten"
+      ],
+      [
+        "ग्रन्थपालः",
+        "librarian"
+      ],
+      [
+        "अध्ययनार्थम्",
+        "for the purpose of study"
+      ],
+      [
+        "द्रष्टुम्",
+        "to see"
+      ],
+      [
+        "सावधानतया",
+        "attentively"
+      ],
+      [
+        "पत्राणि",
+        "leaves; pages"
+      ],
+      [
+        "विस्मयेन",
+        "with wonder"
+      ]
+    ],
+    "grammar": [
+      [
+        "पुरातनायां पुस्तकशालायाम्",
+        "locative singular phrase"
+      ],
+      [
+        "हस्तलिखितानि",
+        "past passive participle agreeing with नपुंसकलिङ्ग plural ग्रन्थानि"
+      ],
+      [
+        "अध्ययनार्थम्",
+        "purpose expression"
+      ],
+      [
+        "यः…सः",
+        "relative-correlative construction"
+      ],
+      [
+        "उद्घाट्य",
+        "absolutive: having opened"
+      ],
+      [
+        "छात्रेभ्यः",
+        "dative plural: to the students"
+      ],
+      [
+        "पठित्वा",
+        "absolutive: having read"
+      ]
+    ],
+    "questions": [
+      "Where were the manuscripts kept?",
+      "Who protected the rare manuscript?",
+      "What condition were the letters in?",
+      "How did the students respond to the teacher’s explanation?"
+    ]
+  },
+  "journey": {
+    "title": "A journey through the mountains",
+    "level": "Classical reading · challenge",
+    "text": "वसन्तकाले यात्रिकाः पर्वतान् द्रष्टुं ग्रामात् निर्गतवन्तः। मार्गे घनैः वृक्षैः आच्छादितं वनं दृष्ट्वा ते विश्रान्तिम् अकुर्वन्। तदा मेघाः आकाशे समागताः, शनैः वर्षा च आरब्धा। मार्गः पङ्किलः जातः इति ज्ञात्वा मार्गदर्शकः अन्यं पन्थानम् उपादिशत्। तेन दर्शितेन मार्गेण गच्छन्तः यात्रिकाः सुरक्षितं स्थानम् अप्राप्नुवन्, अपितु समीपस्थं ग्रामम् अपि प्राप्तवन्तः। ग्रामवासिभिः आतिथ्येन सत्कृताः ते रात्रौ तत्र अवसन्। प्रातःकाले वर्षा निवृत्ता इति दृष्ट्वा पुनः यात्राम् आरभन्त।",
+    "iast": "vasantakāle yātrikāḥ parvatān draṣṭuṃ grāmāt nirgatavantaḥ. mārge ghanaiḥ vṛkṣaiḥ ācchāditaṃ vanaṃ dṛṣṭvā te viśrāntim akurvan. tadā meghāḥ ākāśe samāgatāḥ, śanaiḥ varṣā ca ārabdhā. mārgaḥ paṅkilaḥ jātaḥ iti jñātvā mārgadarśakaḥ anyaṃ panthānam upādiśat. tena darśitena mārgeṇa gacchantaḥ yātrikāḥ surakṣitaṃ sthānam aprāpnuvan, api tu samīpasthaṃ grāmam api prāptavantaḥ. grāmavāsibhiḥ ātithyena satkṛtāḥ te rātrau tatra avasan. prātaḥkāle varṣā nivṛttā iti dṛṣṭvā punaḥ yātrām ārabhanta.",
+    "translation": "In spring the travellers set out from the village to see the mountains. On the way, having seen a forest covered with dense trees, they rested. Then clouds gathered in the sky and rain slowly began. Knowing that the road had become muddy, the guide recommended another path. Travelling along the path shown by him, the travellers reached a safe place and also arrived at a nearby village. Welcomed hospitably by the villagers, they stayed there at night. In the morning, seeing that the rain had stopped, they began their journey again.",
+    "vocabulary": [
+      [
+        "यात्रिकाः",
+        "travellers"
+      ],
+      [
+        "निर्गतवन्तः",
+        "set out"
+      ],
+      [
+        "आच्छादितम्",
+        "covered"
+      ],
+      [
+        "विश्रान्तिम्",
+        "rest"
+      ],
+      [
+        "पङ्किलः",
+        "muddy"
+      ],
+      [
+        "मार्गदर्शकः",
+        "guide"
+      ],
+      [
+        "उपादिशत्",
+        "recommended; instructed"
+      ],
+      [
+        "ग्रामवासिभिः",
+        "by the villagers"
+      ],
+      [
+        "निवृत्ता",
+        "ceased; stopped"
+      ]
+    ],
+    "grammar": [
+      [
+        "द्रष्टुम्",
+        "infinitive of purpose"
+      ],
+      [
+        "दृष्ट्वा",
+        "absolutive"
+      ],
+      [
+        "आच्छादितम्",
+        "past passive participle qualifying वनम्"
+      ],
+      [
+        "इति ज्ञात्वा",
+        "having understood that…"
+      ],
+      [
+        "तेन दर्शितेन मार्गेण",
+        "instrumental phrase: by the path shown by him"
+      ],
+      [
+        "गच्छन्तः",
+        "present active participle qualifying यात्रिकाः"
+      ],
+      [
+        "सत्कृताः",
+        "past passive participle qualifying ते"
+      ],
+      [
+        "दृष्ट्वा",
+        "absolutive before the main action"
+      ]
+    ],
+    "questions": [
+      "Why did the travellers leave the village?",
+      "Why did the guide recommend another path?",
+      "Who welcomed the travellers?",
+      "What did they do after the rain stopped?"
+    ]
+  }
+}

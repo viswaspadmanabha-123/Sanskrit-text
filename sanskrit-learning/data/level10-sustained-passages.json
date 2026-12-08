@@ -1,0 +1,386 @@
+{
+  "village": {
+    "title": "The village assembly and the common well",
+    "level": "Original teaching composition · sustained narrative 1",
+    "text": "एकस्मिन् ग्रामे बहवः कृषकाः निवसन्ति स्म। ग्रामस्य मध्ये पुरातनः कूपः आसीत्। ग्रीष्मकाले तस्मिन् कूपे जलं शनैः शनैः न्यूनम् अभवत्। ग्रामवासिनः चिन्तिताः सन्तः सभायां समागताः।\nएकः वृद्धः कृषकः अवदत्—‘यदि वयं सर्वे मिलित्वा कार्यं कुर्मः, तर्हि कूपः पुनः उपयोगी भविष्यति।’ अन्यः जनः अकथयत्—‘प्रथमं कूपस्य दोषः ज्ञातव्यः।’ ततः युवानः कूपस्य समीपं गत्वा तस्य भित्तिं परीक्षितवन्तः।\nतेषां मध्ये एकः शिल्पकर्मणि कुशलः आसीत्। सः भग्नाः शिलाः अपसार्य नूतनाः शिलाः स्थापयितुं शक्नोति स्म। ग्रामस्य स्त्रियः भोजनं जलं च आनयन्; बालकाः लघूनि उपकरणानि अनयन्। सर्वे स्वशक्त्यानुसारं साहाय्यं कृतवन्तः।\nकतिपयेषु दिनेṣu कूपः स्वच्छः अभवत्। जलं पुनः प्राप्तम्। ग्रामप्रमुखः अवदत्—‘अस्माकं कार्यस्य फलम् एकस्य पुरुषस्य न, अपि तु सर्वेषां सहयोगस्य फलम्।’ तदा सर्वे प्रसन्नाः अभवन्।",
+    "iast": "ekasmin grāme bahavaḥ kṛṣakāḥ nivasanti sma. grāmasya madhye purātanaḥ kūpaḥ āsīt. grīṣmakāle tasmin kūpe jalaṃ śanaiḥ śanaiḥ nyūnam abhavat. grāmavāsinaḥ cintitāḥ santaḥ sabhāyāṃ samāgatāḥ.\neko vṛddhaḥ kṛṣakaḥ avadat—‘yadi vayaṃ sarve militvā kāryaṃ kurmaḥ, tarhi kūpaḥ punaḥ upayogī bhaviṣyati.’ anyaḥ janaḥ akathayat—‘prathamaṃ kūpasya doṣaḥ jñātavyaḥ.’ tataḥ yuvānaḥ kūpasya samīpaṃ gatvā tasya bhittiṃ parīkṣitavantaḥ.\nteṣāṃ madhye ekaḥ śilpakarmaṇi kuśalaḥ āsīt. saḥ bhagnāḥ śilāḥ apasārya nūtanāḥ śilāḥ sthāpayituṃ śaknoti sma. grāmasya striyaḥ bhojanaṃ jalaṃ ca ānayan; bālakāḥ laghūni upakaraṇāni anayan. sarve svaśaktyanusāraṃ sāhāyyaṃ kṛtavantaḥ.\nkatipayeṣu dineṣu kūpaḥ svacchaḥ abhavat. jalaṃ punaḥ prāptam. grāmapramukhaḥ avadat—‘asmākaṃ kāryasya phalam ekasya puruṣasya na, api tu sarveṣāṃ sahayogasya phalam.’ tadā sarve prasannāḥ abhavan.",
+    "translation": "In a certain village many farmers lived. In the middle of the village there was an old well. During summer, the water in it gradually became less. The villagers, being concerned, gathered in an assembly.\nAn elderly farmer said, ‘If we all work together, the well will become useful again.’ Another person said, ‘First the defect in the well must be identified.’ Then the young men went near the well and examined its wall.\nAmong them was someone skilled in masonry. He could remove the broken stones and set new stones in place. The village women brought food and water; the children brought small tools. Everyone helped according to their ability.\nAfter a few days the well was clean. Water was available again. The village head said, ‘The result of our work is not the achievement of one person, but the result of everyone’s cooperation.’ Then all were pleased.",
+    "vocabulary": [
+      [
+        "निवसन्ति स्म",
+        "used to live; imperfective past expression"
+      ],
+      [
+        "कूपः",
+        "well; masculine nominative singular"
+      ],
+      [
+        "न्यूनम् अभवत्",
+        "became less"
+      ],
+      [
+        "चिन्तिताः सन्तः",
+        "being concerned; participial phrase"
+      ],
+      [
+        "मिलित्वा",
+        "having joined together; absolutive"
+      ],
+      [
+        "ज्ञातव्यः",
+        "to be known / must be identified; gerundive"
+      ],
+      [
+        "परीक्षितवन्तः",
+        "examined; masculine nominative plural perfect active participle"
+      ],
+      [
+        "शिल्पकर्मणि कुशलः",
+        "skilled in craft/masonry; locative relation"
+      ],
+      [
+        "अपसार्य",
+        "having removed; absolutive"
+      ],
+      [
+        "स्वशक्त्यनुसारम्",
+        "according to one's own ability"
+      ],
+      [
+        "सहयोगस्य",
+        "of cooperation; genitive singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "एकस्मिन् ग्रामे",
+        "Locative singular sets the scene: ‘in a certain village’."
+      ],
+      [
+        "निवसन्ति स्म",
+        "Present form with स्म expresses habitual past in this teaching passage."
+      ],
+      [
+        "चिन्तिताः सन्तः",
+        "सन्तः agrees with the masculine plural subject; the phrase gives circumstance."
+      ],
+      [
+        "यदि…तर्हि",
+        "Conditional-correlative construction: if…then."
+      ],
+      [
+        "कूपस्य दोषः ज्ञातव्यः",
+        "Genitive relation plus gerundive: ‘the well’s defect must be identified’."
+      ],
+      [
+        "गत्वा / अपसार्य",
+        "Absolutives indicate prior actions by the understood agent."
+      ],
+      [
+        "एकस्य पुरुषस्य न, अपि तु…",
+        "Contrast: not one person's, but rather…"
+      ],
+      [
+        "सर्वेषां सहयोगस्य फलम्",
+        "Genitive phrase dependent on फलम्."
+      ]
+    ],
+    "questions": [
+      "Why did the villagers assemble?",
+      "What did the second speaker recommend doing first?",
+      "Identify two absolutives and explain their sequence.",
+      "Who contributed to the repair?",
+      "Explain the contrast in the village head’s final statement."
+    ]
+  },
+  "teacher": {
+    "title": "The teacher, the student and the difficult question",
+    "level": "Original teaching composition · sustained dialogue 2",
+    "text": "विद्यालये एकः आचार्यः विद्यार्थिभ्यः संस्कृतं पाठयति स्म। एकदा सः कक्षायां लघुं गद्यांशं पठित्वा तस्य अर्थं पृच्छति स्म। सर्वे छात्राः मौनेन अतिष्ठन्, किन्तु एकः छात्रः हस्तम् उत्थाप्य प्रश्नम् अपृच्छत्।\n‘आचार्य, अस्मिन् वाक्ये कर्ता कः इति कथं जानीयाम?’ इति सः अपृच्छत्। आचार्यः अवदत्—‘केवलं शब्दक्रमं मा पश्य। क्रियापदं पश्य, तस्य पुरुषं वचनं च अवगच्छ, ततः विभक्तिरूपाणि परीक्षस्व।’\nछात्रः पुनः वाक्यं अपठत्। तेन कर्ता ज्ञातः, कर्म अपि निश्चितम्। तथापि एकः समासः तस्य बोधं न अवरुन्धत्; सः तस्य विग्रहं कर्तुं प्रयत्नम् अकरोत्। आचार्यः तं प्रशंस्य अवदत्—‘शीघ्रं उत्तरं दातुं अपेक्षया युक्त्या विचारः श्रेष्ठः।’\nततः अन्ये छात्राः अपि प्रश्नान् पृष्टवन्तः। कक्षा संवादेन समृद्धा अभवत्। अन्ते आचार्यः सर्वेभ्यः एकं कार्यम् अदात्—गृहं गत्वा स्वयम् एकं वाक्यं विश्लेष्य आगच्छत।",
+    "iast": "vidyālaye ekaḥ ācāryaḥ vidyārthibhyaḥ saṃskṛtaṃ pāṭhayati sma. ekadā saḥ kakṣāyāṃ laghuṃ gadyāṃśaṃ paṭhitvā tasya arthaṃ pṛcchati sma. sarve chātrāḥ maunena atiṣṭhan, kintu ekaḥ chātraḥ hastam utthāpya praśnam apṛcchat.\n‘ācārya, asmin vākye kartā kaḥ iti kathaṃ jānīyāma?’ iti saḥ apṛcchat. ācāryaḥ avadat—‘kevalaṃ śabdakramam mā paśya. kriyāpadam paśya, tasya puruṣaṃ vacanaṃ ca avagaccha, tataḥ vibhaktirūpāṇi parīkṣasva.’\nchātraḥ punaḥ vākyaṃ apaṭhat. tena kartā jñātaḥ, karma api niścitam. tathāpi ekaḥ samāsaḥ tasya bodhaṃ na avarundhat; saḥ tasya vigrahaṃ kartuṃ prayatnam akarot. ācāryaḥ taṃ praśaṃsya avadat—‘śīghraṃ uttaraṃ dātuṃ apekṣayā yuktyā vicāraḥ śreṣṭhaḥ.’\ntataḥ anye chātrāḥ api praśnān pṛṣṭavantaḥ. kakṣā saṃvādena samṛddhā abhavat. ante ācāryaḥ sarvebhyaḥ ekaṃ kāryam adāt—gṛhaṃ gatvā svayam ekaṃ vākyaṃ viśleṣya āgacchata.",
+    "translation": "At a school a teacher used to teach Sanskrit to students. One day he read a short prose passage in class and asked its meaning. All the students remained silent, but one student raised his hand and asked a question.\n‘Teacher, how can we know who the subject is in this sentence?’ he asked. The teacher said, ‘Do not look only at word order. Look at the verb, understand its person and number, and then examine the case forms.’\nThe student read the sentence again. By that means the subject was identified and the object too was determined. Yet one compound did not obstruct his understanding; he attempted to analyse its expansion. Praising him, the teacher said, ‘Reasoned thought is better than giving a quick answer.’\nThen the other students also asked questions. The class became enriched through dialogue. At the end the teacher gave everyone one task: ‘Go home, analyse one sentence by yourselves, and come back.’",
+    "vocabulary": [
+      [
+        "पाठयति स्म",
+        "used to teach"
+      ],
+      [
+        "गद्यांशम्",
+        "prose passage; accusative singular"
+      ],
+      [
+        "मौनेन",
+        "in silence; instrumental singular"
+      ],
+      [
+        "उत्थाप्य",
+        "having raised; absolutive"
+      ],
+      [
+        "कर्तृ",
+        "agent/subject (technical grammar term)"
+      ],
+      [
+        "विभक्तिरूपाणि",
+        "case forms; neuter plural"
+      ],
+      [
+        "अवगच्छ",
+        "understand; imperative, 2nd singular"
+      ],
+      [
+        "विग्रहम्",
+        "analytical expansion of a compound"
+      ],
+      [
+        "प्रशंस्य",
+        "having praised; absolutive"
+      ],
+      [
+        "युक्त्या",
+        "by reasoning; instrumental singular"
+      ],
+      [
+        "समृद्धा अभवत्",
+        "became enriched"
+      ]
+    ],
+    "grammar": [
+      [
+        "विद्यार्थिभ्यः",
+        "Dative plural: the persons to whom Sanskrit is taught."
+      ],
+      [
+        "पठित्वा",
+        "Absolutive: after reading, he asked."
+      ],
+      [
+        "मौनेन अतिष्ठन्",
+        "Instrumental of manner with a plural imperfect verb."
+      ],
+      [
+        "कथं जानीयाम",
+        "Optative form in a question expressing ‘how might we know?’"
+      ],
+      [
+        "मा पश्य",
+        "Prohibitive instruction: do not look."
+      ],
+      [
+        "तेन कर्ता ज्ञातः",
+        "Instrumental तेन can mean ‘by that/by him’; ज्ञातः is a past passive participle."
+      ],
+      [
+        "प्रशंस्य अवदत्",
+        "Absolutive marks the prior action of praising."
+      ],
+      [
+        "गत्वा…विश्लेष्य आगच्छत",
+        "Two absolutives precede the plural imperative ‘come’."
+      ]
+    ],
+    "questions": [
+      "What question did the student ask?",
+      "What three-step method did the teacher give?",
+      "Identify the absolutive in the teacher’s first instruction and in the final homework instruction.",
+      "Why did the teacher praise the student?",
+      "What does the story suggest about learning grammar?"
+    ]
+  },
+  "traveller": {
+    "title": "The traveller and the forest path",
+    "level": "Original teaching composition · sustained narrative 3",
+    "text": "एकः पथिकः दूरात् नगरं गन्तुम् इच्छन् प्रातःकाले ग्रामात् निर्गतः। मार्गे घनः वनप्रदेशः आसीत्। तत्र बहवः वृक्षाः, लताः, पक्षिणः च आसन्। पथिकः शीघ्रं गच्छन् मार्गं विस्मृतवान्।\nकिञ्चित् दूरं गत्वा सः द्वौ मार्गौ अपश्यत्। एकः मार्गः नदीतीरं प्रति गच्छति स्म, अपरः पर्वतस्य पादं प्रति। सः कस्य मार्गस्य ग्रहणं करणीयम् इति चिन्तयन् तत्र स्थितम् एकं वनपालम् अपृच्छत्।\nवनपालः अवदत्—‘यदि त्वं नगरं गन्तुम् इच्छसि, नदीतीरमार्गं गृहाण। पर्वतमार्गः दीर्घः अस्ति, वर्षाकाले च दुर्गमः भवति।’ पथिकः तस्य वचनं श्रुत्वा धन्यवादं दत्त्वा नदीमार्गेण अगच्छत्।\nमार्गे सः श्रान्तान् यात्रिकान् अपि अपश्यत्। तान् जलं दत्त्वा सः स्वयम् अपि विश्रामम् अकरोत्। सायंकाले सः नगरं प्राप्तवान्। सः अवगच्छत् यत् शीघ्रगमनात् अधिकं उचितमार्गस्य ज्ञानम् आवश्यकम्।",
+    "iast": "ekaḥ pathikaḥ dūrāt nagaraṃ gantum icchan prātaḥkāle grāmāt nirgataḥ. mārge ghanaḥ vanapradeśaḥ āsīt. tatra bahavaḥ vṛkṣāḥ, latāḥ, pakṣiṇaḥ ca āsan. pathikaḥ śīghraṃ gacchan mārgaṃ vismṛtavān.\nkiñcit dūraṃ gatvā saḥ dvau mārgau apaśyat. ekaḥ mārgaḥ nadītīraṃ prati gacchati sma, aparaḥ parvatasya pādaṃ prati. saḥ kasya mārgasya grahaṇaṃ karaṇīyam iti cintayan tatra sthitam ekaṃ vanapālam apṛcchat.\nvanapālaḥ avadat—‘yadi tvaṃ nagaraṃ gantum icchasi, nadītīramārgaṃ gṛhāṇa. parvatamārgaḥ dīrghaḥ asti, varṣākāle ca durgamaḥ bhavati.’ pathikaḥ tasya vacanaṃ śrutvā dhanyavādaṃ dattvā nadīmārgeṇa agacchat.\nmārge saḥ śrāntān yātrikān api apaśyat. tān jalaṃ dattvā saḥ svayam api viśrāmam akarot. sāyaṃkāle saḥ nagaraṃ prāptavān. saḥ avagacchat yat śīghragamanāt adhikaṃ ucitamārgasya jñānam āvaśyakam.",
+    "translation": "A traveller, wishing to go to a distant city, left the village in the morning. On the way there was a dense forest region. There were many trees, creepers and birds there. Walking quickly, the traveller forgot the path.\nAfter going a little distance he saw two roads. One road went towards the riverbank, the other towards the foot of the mountain. Wondering which road should be taken, he asked a forest guard who was standing there.\nThe guard said, ‘If you wish to go to the city, take the riverbank road. The mountain road is long and becomes difficult during the rainy season.’ Having heard his words and offered thanks, the traveller went by the river road.\nOn the way he also saw tired travellers. Having given them water, he himself rested too. In the evening he reached the city. He understood that knowledge of the proper route is more necessary than merely moving quickly.",
+    "vocabulary": [
+      [
+        "पथिकः",
+        "traveller; masculine nominative singular"
+      ],
+      [
+        "गन्तुम् इच्छन्",
+        "wishing to go; infinitive plus present participle"
+      ],
+      [
+        "निर्गतः",
+        "departed; past passive participle used adjectivally"
+      ],
+      [
+        "वनप्रदेशः",
+        "forest region"
+      ],
+      [
+        "विस्मृतवान्",
+        "forgot; masculine nominative singular perfect active participle"
+      ],
+      [
+        "द्वौ मार्गौ",
+        "two roads; dual"
+      ],
+      [
+        "ग्रहणं करणीयम्",
+        "must be taken; gerundive construction"
+      ],
+      [
+        "वनपालम्",
+        "forest guard; accusative singular"
+      ],
+      [
+        "दुर्गमः",
+        "difficult to traverse"
+      ],
+      [
+        "श्रान्तान् यात्रिकान्",
+        "tired travellers; accusative plural"
+      ],
+      [
+        "प्राप्तवान्",
+        "reached; masculine nominative singular perfect active participle"
+      ]
+    ],
+    "grammar": [
+      [
+        "गन्तुम् इच्छन्",
+        "Infinitive governed by इच्छन्; the participle agrees with पथिकः."
+      ],
+      [
+        "गच्छन् मार्गं विस्मृतवान्",
+        "Present participle gives accompanying circumstance; finite narrative predicate is विस्मृतवान्."
+      ],
+      [
+        "द्वौ मार्गौ",
+        "Dual number: exactly two roads."
+      ],
+      [
+        "कस्य मार्गस्य…इति",
+        "Genitive interrogative phrase within an indirect question."
+      ],
+      [
+        "ग्रहणं करणीयम्",
+        "Neuter action noun plus gerundive: ‘the taking is to be done’."
+      ],
+      [
+        "यदि…गृहाण",
+        "Conditional clause followed by imperative advice."
+      ],
+      [
+        "श्रुत्वा / दत्त्वा",
+        "Absolutives for prior actions by the traveller."
+      ],
+      [
+        "यत्…",
+        "Introduces the content of what he understood."
+      ]
+    ],
+    "questions": [
+      "Why did the traveller lose the path?",
+      "What were the two possible routes?",
+      "What advice did the forest guard give, and why?",
+      "Identify two participles and one absolutive.",
+      "What lesson does the traveller learn at the end?"
+    ]
+  },
+  "archive": {
+    "title": "The careful keeper of manuscripts",
+    "level": "Original teaching composition · sustained narrative 4",
+    "text": "राजकीयग्रन्थालये अनेकानि प्राचीनानि पुस्तकानि पाण्डुलिपयः च रक्षितानि आसन्। तेषां मध्ये केचन ग्रन्थाः जीर्णाः, केचन तु सम्यक् स्थिताः आसन्। ग्रन्थपालः प्रतिदिनं तानि निरीक्षते स्म।\nएकदा नवः सहायकः आगत्य अवदत्—‘एतानि पुरातनानि पत्राणि शीघ्रं पठितुं शक्यन्ते वा?’ ग्रन्थपालः उत्तरम् अदात्—‘प्रथमं तेषां अवस्था ज्ञातव्या। स्पर्शात् पूर्वं हस्तौ स्वच्छौ कर्तव्यौ, पत्राणि च सावधानतया उद्घाटनीयानि।’\nततः सः सहायकाय एकां पाण्डुलिपिम् अदर्शयत्। तस्याः पत्रेषु अक्षराणि केषुचित् स्थलेषु अस्पष्टानि आसन्। ग्रन्थपालः दीपस्य प्रकाशं परिवर्त्य अक्षराणि दर्शितवान्। सः अपि अवदत्—‘यत्र पाठः स्पष्टः नास्ति, तत्र अनुमानं निश्चयवत् न लिखेत्। अन्यप्रतिः अथवा विद्वद्भिः सह तुलना करणीया।’\nसहायकः सर्वं लिखित्वा नियमाः स्मृतवान्। सः अवगच्छत् यत् ग्रन्थरक्षणं केवलं वस्तूनां संरक्षणं न, अपि तु ज्ञानस्य उत्तरदायित्वपूर्णं संरक्षणम् अस्ति।",
+    "iast": "rājakīyagranthālaye anekāni prācīnāni pustakāni pāṇḍulipayaḥ ca rakṣitāni āsan. teṣāṃ madhye kecana granthāḥ jīrṇāḥ, kecana tu samyak sthitāḥ āsan. granthapālaḥ pratidinaṃ tāni nirīkṣate sma.\nekadā navaḥ sahāyakaḥ āgatya avadat—‘etāni purātanāni patrāṇi śīghraṃ paṭhituṃ śakyante vā?’ granthapālaḥ uttaram adāt—‘prathamaṃ teṣāṃ avasthā jñātavyā. sparśāt pūrvam hastau svacchau kartavyau, patrāṇi ca sāvadhānatayā udghāṭanīyāni.’\ntataḥ saḥ sahāyakāya ekāṃ pāṇḍulipim adarśayat. tasyāḥ patreṣu akṣarāṇi keṣucit sthaleṣu aspasṭāni āsan. granthapālaḥ dīpasya prakāśaṃ parivartya akṣarāṇi darśitavān. saḥ api avadat—‘yatra pāṭhaḥ spaṣṭaḥ na asti, tatra anumānaṃ niścayavat na likhet. anyapratiḥ athavā vidvadbhiḥ saha tulanā karaṇīyā.’\nsahāyakaḥ sarvaṃ likhitvā niyamāḥ smṛtavān. saḥ avagacchat yat grantharakṣaṇaṃ kevalaṃ vastūnāṃ saṃrakṣaṇaṃ na, api tu jñānasya uttaradāyitvapūrṇaṃ saṃrakṣaṇam asti.",
+    "translation": "In the royal library many old books and manuscripts were preserved. Among them some works were worn, while others were in good condition. The keeper inspected them every day.\nOnce a new assistant came and asked, ‘Can these old leaves be read quickly?’ The keeper replied, ‘First their condition must be known. Before touching them, the hands must be clean, and the leaves must be opened carefully.’\nThen he showed the assistant a manuscript. In some places on its leaves the letters were unclear. The keeper changed the lamp’s light and showed the letters. He also said, ‘Where the reading is not clear, one should not write a guess as though it were certain. Another copy should be consulted, or a comparison should be made with learned people.’\nThe assistant wrote everything down and remembered the rules. He understood that preservation of manuscripts is not merely preservation of objects, but the responsible preservation of knowledge.",
+    "vocabulary": [
+      [
+        "ग्रन्थालये",
+        "in the library; locative singular"
+      ],
+      [
+        "पाण्डुलिपयः",
+        "manuscripts; feminine nominative plural"
+      ],
+      [
+        "रक्षितानि आसन्",
+        "had been preserved; neuter plural passive construction"
+      ],
+      [
+        "ग्रन्थपालः",
+        "keeper/librarian"
+      ],
+      [
+        "निरीक्षते स्म",
+        "used to inspect"
+      ],
+      [
+        "अवस्था",
+        "condition; feminine nominative singular"
+      ],
+      [
+        "कर्तव्यौ",
+        "to be done; masculine dual gerundive"
+      ],
+      [
+        "उद्घाटनीयानि",
+        "to be opened; neuter plural gerundive"
+      ],
+      [
+        "अस्पष्टानि",
+        "unclear; neuter plural"
+      ],
+      [
+        "अनुमानम्",
+        "inference/guess"
+      ],
+      [
+        "तुलना करणीया",
+        "comparison should be made"
+      ],
+      [
+        "उत्तरदायित्वपूर्णम्",
+        "responsible; compound adjective"
+      ]
+    ],
+    "grammar": [
+      [
+        "रक्षितानि आसन्",
+        "Past passive participle agrees with neuter plural objects; auxiliary gives past sense."
+      ],
+      [
+        "निरीक्षते स्म",
+        "Present ātmanepada form with स्म expresses habitual past."
+      ],
+      [
+        "आगत्य",
+        "Absolutive: having come, he spoke."
+      ],
+      [
+        "तेषां अवस्था ज्ञातव्या",
+        "Genitive plus feminine gerundive: their condition must be known."
+      ],
+      [
+        "हस्तौ…कर्तव्यौ",
+        "Dual agreement: two hands, hence masculine dual form."
+      ],
+      [
+        "यत्र…तत्र",
+        "Correlative locative adverbs: where…there."
+      ],
+      [
+        "न लिखेत्",
+        "Optative used for advice/prohibition: one should not write."
+      ],
+      [
+        "तुलना करणीया",
+        "Feminine gerundive agrees with तुलना."
+      ],
+      [
+        "न केवलम्…अपि तु",
+        "Contrastive construction: not merely…but rather."
+      ]
+    ],
+    "questions": [
+      "What kinds of material were kept in the library?",
+      "What precautions did the keeper explain?",
+      "How did he handle unclear letters?",
+      "Explain the use of यत्र…तत्र.",
+      "What broader meaning of preservation does the passage teach?"
+    ]
+  }
+}

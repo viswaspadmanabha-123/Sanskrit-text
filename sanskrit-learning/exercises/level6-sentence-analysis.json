@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l6q01",
+    "question": "What does kāraka describe?",
+    "options": [
+      "A noun's gender",
+      "A participant's relation to the verbal action",
+      "A verb tense",
+      "A metre"
+    ],
+    "answer": 1,
+    "explanation": "Kāraka describes the relation of a participant to the action."
+  },
+  {
+    "id": "l6q02",
+    "question": "What does vibhakti refer to?",
+    "options": [
+      "An inflectional case form",
+      "A compound type",
+      "A verbal root",
+      "A conjunction"
+    ],
+    "answer": 0,
+    "explanation": "Vibhakti is the case inflection of a nominal form."
+  },
+  {
+    "id": "l6q03",
+    "question": "Are kāraka and vibhakti exactly the same?",
+    "options": [
+      "Yes, always",
+      "No; one is a role relation and the other an inflectional form",
+      "Only in the plural",
+      "Only in poetry"
+    ],
+    "answer": 1,
+    "explanation": "They are related but conceptually distinct."
+  },
+  {
+    "id": "l6q04",
+    "question": "In रामः फलम् खादति, which word is the finite verb?",
+    "options": [
+      "रामः",
+      "फलम्",
+      "खादति",
+      "None"
+    ],
+    "answer": 2,
+    "explanation": "खादति is the finite verb 'eats'."
+  },
+  {
+    "id": "l6q05",
+    "question": "In रामः फलम् खादति, फलम् is commonly:",
+    "options": [
+      "कर्ता",
+      "कर्म",
+      "करण",
+      "अपादान"
+    ],
+    "answer": 1,
+    "explanation": "फलम् is what is eaten, the object."
+  },
+  {
+    "id": "l6q06",
+    "question": "Which kāraka asks 'by/with what means'?",
+    "options": [
+      "सम्प्रदान",
+      "करण",
+      "अधिकरण",
+      "अपादान"
+    ],
+    "answer": 1,
+    "explanation": "Karaṇa is the instrument or means."
+  },
+  {
+    "id": "l6q07",
+    "question": "Which kāraka asks 'to/for whom'?",
+    "options": [
+      "सम्प्रदान",
+      "कर्म",
+      "कर्ता",
+      "अधिकरण"
+    ],
+    "answer": 0,
+    "explanation": "Sampradāna identifies the recipient or beneficiary."
+  },
+  {
+    "id": "l6q08",
+    "question": "Which kāraka commonly expresses source or separation?",
+    "options": [
+      "करण",
+      "कर्ता",
+      "अपादान",
+      "कर्म"
+    ],
+    "answer": 2,
+    "explanation": "Apādāna expresses source, separation or point of departure."
+  },
+  {
+    "id": "l6q09",
+    "question": "Which kāraka commonly expresses location?",
+    "options": [
+      "अधिकरण",
+      "कर्म",
+      "सम्प्रदान",
+      "करण"
+    ],
+    "answer": 0,
+    "explanation": "Adhikaraṇa expresses locus or location."
+  },
+  {
+    "id": "l6q10",
+    "question": "In गृहे वसति, गृहे commonly indicates:",
+    "options": [
+      "Instrument",
+      "Location",
+      "Recipient",
+      "Agent"
+    ],
+    "answer": 1,
+    "explanation": "गृहे is locative and indicates where one lives."
+  },
+  {
+    "id": "l6q11",
+    "question": "Which case often marks the agent/subject in a simple active sentence?",
+    "options": [
+      "प्रथमा",
+      "द्वितीया",
+      "तृतीया",
+      "पञ्चमी"
+    ],
+    "answer": 0,
+    "explanation": "The nominative commonly marks the subject/agent."
+  },
+  {
+    "id": "l6q12",
+    "question": "Which case commonly marks a direct object?",
+    "options": [
+      "प्रथमा",
+      "द्वितीया",
+      "चतुर्थी",
+      "सप्तमी"
+    ],
+    "answer": 1,
+    "explanation": "The accusative commonly marks the object."
+  },
+  {
+    "id": "l6q13",
+    "question": "Which case commonly marks an instrument?",
+    "options": [
+      "द्वितीया",
+      "तृतीया",
+      "षष्ठी",
+      "सप्तमी"
+    ],
+    "answer": 1,
+    "explanation": "The instrumental often marks the means."
+  },
+  {
+    "id": "l6q14",
+    "question": "Which case commonly marks a recipient?",
+    "options": [
+      "चतुर्थी",
+      "पञ्चमी",
+      "षष्ठी",
+      "प्रथमा"
+    ],
+    "answer": 0,
+    "explanation": "The dative commonly marks the recipient or beneficiary."
+  },
+  {
+    "id": "l6q15",
+    "question": "Which case commonly marks a source?",
+    "options": [
+      "प्रथमा",
+      "द्वितीया",
+      "पञ्चमी",
+      "सप्तमी"
+    ],
+    "answer": 2,
+    "explanation": "The ablative commonly marks source or separation."
+  },
+  {
+    "id": "l6q16",
+    "question": "Which case commonly marks location?",
+    "options": [
+      "तृतीया",
+      "चतुर्थी",
+      "षष्ठी",
+      "सप्तमी"
+    ],
+    "answer": 3,
+    "explanation": "The locative commonly marks location."
+  },
+  {
+    "id": "l6q17",
+    "question": "Finite verbs agree with their subject in:",
+    "options": [
+      "Person and number",
+      "Gender only",
+      "Case only",
+      "Accent only"
+    ],
+    "answer": 0,
+    "explanation": "Finite verbs agree in person and number."
+  },
+  {
+    "id": "l6q18",
+    "question": "Adjectives commonly agree with nouns in:",
+    "options": [
+      "Person only",
+      "Gender, number and case",
+      "Tense and voice",
+      "Only number"
+    ],
+    "answer": 1,
+    "explanation": "Adjectives agree with the nouns they qualify in gender, number and case."
+  },
+  {
+    "id": "l6q19",
+    "question": "बालकः पठति; बालकौ पठतः; बालकाः पठन्ति illustrates:",
+    "options": [
+      "Tense change",
+      "Number agreement",
+      "Sandhi",
+      "Compound formation"
+    ],
+    "answer": 1,
+    "explanation": "The verb endings change for singular, dual and plural."
+  },
+  {
+    "id": "l6q20",
+    "question": "सुन्दरं पुष्पम्: सुन्दरं agrees with:",
+    "options": [
+      "बालकः",
+      "पुष्पम्",
+      "पश्यति",
+      "रामः"
+    ],
+    "answer": 1,
+    "explanation": "सुन्दरं is neuter accusative singular, matching पुष्पम्."
+  },
+  {
+    "id": "l6q21",
+    "question": "Which statement about Sanskrit word order is best?",
+    "options": [
+      "It is always English SVO",
+      "It is flexible; endings and agreement are key clues",
+      "The verb must always be first",
+      "Case endings are unimportant"
+    ],
+    "answer": 1,
+    "explanation": "Sanskrit word order can vary; morphology helps show relationships."
+  },
+  {
+    "id": "l6q22",
+    "question": "In रामः सीतां पश्यति, सीताम् is:",
+    "options": [
+      "Nominative",
+      "Accusative",
+      "Instrumental",
+      "Locative"
+    ],
+    "answer": 1,
+    "explanation": "सीताम् is accusative and marks the object."
+  },
+  {
+    "id": "l6q23",
+    "question": "What does anvaya mean in study practice?",
+    "options": [
+      "A verb conjugation chart",
+      "Syntactic connection and prose-order arrangement",
+      "A sandhi rule",
+      "A noun gender"
+    ],
+    "answer": 1,
+    "explanation": "Anvaya connects words and often rearranges verse into prose order."
+  },
+  {
+    "id": "l6q24",
+    "question": "What is the best first step in sentence analysis?",
+    "options": [
+      "Translate each word immediately",
+      "Locate the finite verb",
+      "Find the longest noun",
+      "Count syllables"
+    ],
+    "answer": 1,
+    "explanation": "The finite verb is a useful anchor for the sentence."
+  },
+  {
+    "id": "l6q25",
+    "question": "After finding the finite verb, what helps identify its subject?",
+    "options": [
+      "Only word order",
+      "Verb agreement and case form",
+      "Only the English translation",
+      "The first word"
+    ],
+    "answer": 1,
+    "explanation": "Person/number agreement and case endings provide clues."
+  },
+  {
+    "id": "l6q26",
+    "question": "Why are modifiers matched to nouns?",
+    "options": [
+      "To identify which noun they describe",
+      "To find the sentence tense",
+      "To remove case endings",
+      "To identify a conjunction"
+    ],
+    "answer": 0,
+    "explanation": "Agreement helps connect a modifier with its noun."
+  },
+  {
+    "id": "l6q27",
+    "question": "What is a finite verb?",
+    "options": [
+      "A form marked for person/number and tense/mood",
+      "Any noun ending in -a",
+      "A compound",
+      "An indeclinable"
+    ],
+    "answer": 0,
+    "explanation": "Finite verbs show person and number and are inflected for tense/mood."
+  },
+  {
+    "id": "l6q28",
+    "question": "A sentence with two finite verbs may contain:",
+    "options": [
+      "Two clauses",
+      "No subject",
+      "Only one noun",
+      "A single compound only"
+    ],
+    "answer": 0,
+    "explanation": "Multiple finite verbs often indicate multiple clauses."
+  },
+  {
+    "id": "l6q29",
+    "question": "यदा … तदा commonly means:",
+    "options": [
+      "although … because",
+      "when … then",
+      "either … or",
+      "neither … nor"
+    ],
+    "answer": 1,
+    "explanation": "Yadā-tadā forms a when-then relation."
+  },
+  {
+    "id": "l6q30",
+    "question": "च commonly functions as:",
+    "options": [
+      "A conjunction/particle meaning and",
+      "A case ending",
+      "A verb root",
+      "A feminine suffix"
+    ],
+    "answer": 0,
+    "explanation": "च is a coordinating particle commonly meaning 'and'."
+  },
+  {
+    "id": "l6q31",
+    "question": "What is the best way to analyse a multi-clause sentence?",
+    "options": [
+      "Translate it as one block without parsing",
+      "Analyse each clause, then the connector",
+      "Ignore all verbs except the last",
+      "Remove conjunctions"
+    ],
+    "answer": 1,
+    "explanation": "First analyse clauses separately, then their relationship."
+  },
+  {
+    "id": "l6q32",
+    "question": "In ग्रामे, the ending commonly indicates:",
+    "options": [
+      "Locative singular",
+      "Accusative plural",
+      "Instrumental dual",
+      "Nominative singular"
+    ],
+    "answer": 0,
+    "explanation": "ग्रामे is a locative singular form."
+  },
+  {
+    "id": "l6q33",
+    "question": "विद्यालयं गच्छति: विद्यालयम् commonly expresses:",
+    "options": [
+      "The destination of motion",
+      "The instrument",
+      "The agent",
+      "The source"
+    ],
+    "answer": 0,
+    "explanation": "The accusative can mark a goal or destination of motion."
+  },
+  {
+    "id": "l6q34",
+    "question": "तस्य commonly means:",
+    "options": [
+      "to him",
+      "from him",
+      "his/of him",
+      "by him"
+    ],
+    "answer": 2,
+    "explanation": "तस्य is a genitive singular form meaning 'his/of him'."
+  },
+  {
+    "id": "l6q35",
+    "question": "तानि in तानि वाक्यानि agrees with:",
+    "options": [
+      "गुरुः",
+      "वाक्यानि",
+      "रामः",
+      "विद्यालयम्"
+    ],
+    "answer": 1,
+    "explanation": "तानि is neuter plural and agrees with वाक्यानि."
+  },
+  {
+    "id": "l6q36",
+    "question": "पठित्वा commonly means:",
+    "options": [
+      "while reading",
+      "having read",
+      "will read",
+      "reader"
+    ],
+    "answer": 1,
+    "explanation": "पठित्वा is an absolutive/gerund meaning 'having read'."
+  },
+  {
+    "id": "l6q37",
+    "question": "Which sequence best describes an anvaya workflow?",
+    "options": [
+      "Verb → subject → complements → modifiers → prose order",
+      "Translation → guess → stop",
+      "Noun → metre → rhyme → translation",
+      "Adjective → alphabet → tense"
+    ],
+    "answer": 0,
+    "explanation": "This sequence builds a reliable syntactic analysis."
+  },
+  {
+    "id": "l6q38",
+    "question": "Which statement is correct about case meanings?",
+    "options": [
+      "Each case has exactly one meaning",
+      "A case can express several functions depending on context",
+      "Case endings never matter",
+      "All cases are interchangeable"
+    ],
+    "answer": 1,
+    "explanation": "Case forms have multiple uses; context is essential."
+  },
+  {
+    "id": "l6q39",
+    "question": "What does the sentence बालकः लेखन्या पत्रं लिखति mean?",
+    "options": [
+      "The letter writes the boy",
+      "The boy writes a letter with a pen",
+      "The boy reads a letter",
+      "The pen gives a letter"
+    ],
+    "answer": 1,
+    "explanation": "बालकः is agent, पत्रम् object, लेखन्या instrument."
+  },
+  {
+    "id": "l6q40",
+    "question": "What is a good final check after proposing a sentence analysis?",
+    "options": [
+      "Check case, agreement, verb form and context",
+      "Check only the first noun",
+      "Ignore number agreement",
+      "Assume English word order"
+    ],
+    "answer": 0,
+    "explanation": "A valid analysis should fit all the grammatical clues and context."
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "p1",
+    "title": "A student reads",
+    "level": "Very gentle",
+    "dev": "बालकः पठति।",
+    "iast": "bālakaḥ paṭhati.",
+    "words": [
+      [
+        "बालकः",
+        "boy; masculine nominative singular"
+      ],
+      [
+        "पठति",
+        "reads; present, third person singular"
+      ]
+    ],
+    "anvaya": "बालकः पठति।",
+    "literal": "The boy reads.",
+    "translation": "A boy is reading.",
+    "question": "Who is reading?",
+    "answer": "बालकः (the boy)",
+    "note": "A short constructed practice sentence. The nominative form बालकः is the subject."
+  },
+  {
+    "id": "p2",
+    "title": "Two simple actions",
+    "level": "Very gentle",
+    "dev": "रामः पठति। सीता लिखति।",
+    "iast": "rāmaḥ paṭhati. sītā likhati.",
+    "words": [
+      [
+        "रामः",
+        "Rāma; masculine nominative singular"
+      ],
+      [
+        "पठति",
+        "reads"
+      ],
+      [
+        "सीता",
+        "Sītā; feminine nominative singular"
+      ],
+      [
+        "लिखति",
+        "writes"
+      ]
+    ],
+    "anvaya": "रामः पठति। सीता लिखति।",
+    "literal": "Rāma reads. Sītā writes.",
+    "translation": "Rāma is reading. Sītā is writing.",
+    "question": "What does Sītā do?",
+    "answer": "लिखति — she writes",
+    "note": "Two independent clauses. The verb is third-person singular in both."
+  },
+  {
+    "id": "p3",
+    "title": "A fruit and water",
+    "level": "Beginner",
+    "dev": "बालकः फलम् खादति। बालिका जलम् पिबति।",
+    "iast": "bālakaḥ phalam khādati. bālikā jalam pibati.",
+    "words": [
+      [
+        "बालकः",
+        "boy; nominative singular"
+      ],
+      [
+        "फलम्",
+        "fruit; neuter accusative singular"
+      ],
+      [
+        "खादति",
+        "eats"
+      ],
+      [
+        "बालिका",
+        "girl; nominative singular"
+      ],
+      [
+        "जलम्",
+        "water; neuter accusative singular"
+      ],
+      [
+        "पिबति",
+        "drinks"
+      ]
+    ],
+    "anvaya": "बालकः फलम् खादति। बालिका जलम् पिबति।",
+    "literal": "The boy eats fruit. The girl drinks water.",
+    "translation": "A boy eats a fruit. A girl drinks water.",
+    "question": "Which word is the object of खादति?",
+    "answer": "फलम्",
+    "note": "The neuter form फलम् is the object (karman) of the action खादति."
+  },
+  {
+    "id": "p4",
+    "title": "I read; you write",
+    "level": "Beginner",
+    "dev": "अहं पठामि। त्वं लिखसि।",
+    "iast": "ahaṃ paṭhāmi. tvaṃ likhasi.",
+    "words": [
+      [
+        "अहम्",
+        "I; first person singular"
+      ],
+      [
+        "पठामि",
+        "I read; first person singular present"
+      ],
+      [
+        "त्वम्",
+        "you; second person singular"
+      ],
+      [
+        "लिखसि",
+        "you write; second person singular present"
+      ]
+    ],
+    "anvaya": "अहम् पठामि। त्वम् लिखसि।",
+    "literal": "I read. You write.",
+    "translation": "I am reading. You are writing.",
+    "question": "Which verb form means “you write”?",
+    "answer": "लिखसि",
+    "note": "The verb ending changes with person: पठामि is first person singular; लिखसि is second person singular."
+  },
+  {
+    "id": "p5",
+    "title": "A teacher and a student",
+    "level": "Beginner",
+    "dev": "गुरुः आगच्छति। शिष्यः नमति।",
+    "iast": "guruḥ āgacchati. śiṣyaḥ namati.",
+    "words": [
+      [
+        "गुरुः",
+        "teacher; masculine nominative singular"
+      ],
+      [
+        "आगच्छति",
+        "comes; present third person singular"
+      ],
+      [
+        "शिष्यः",
+        "student; masculine nominative singular"
+      ],
+      [
+        "नमति",
+        "bows; present third person singular"
+      ]
+    ],
+    "anvaya": "गुरुः आगच्छति। शिष्यः नमति।",
+    "literal": "The teacher comes. The student bows.",
+    "translation": "The teacher arrives. The student offers a respectful greeting.",
+    "question": "Who bows?",
+    "answer": "शिष्यः (the student)",
+    "note": "Two short clauses. The subjects are in the nominative singular."
+  }
+]

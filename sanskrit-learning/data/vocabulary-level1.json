@@ -1,0 +1,177 @@
+[
+  {
+    "dev": "रामः",
+    "iast": "rāmaḥ",
+    "meaning": "Rāma (masculine name)",
+    "type": "noun",
+    "note": "Masculine, nominative singular; subject form in the example रामः पठति।"
+  },
+  {
+    "dev": "सीता",
+    "iast": "sītā",
+    "meaning": "Sītā (feminine name)",
+    "type": "noun",
+    "note": "Feminine, nominative singular; subject form in सीता लिखति।"
+  },
+  {
+    "dev": "बालकः",
+    "iast": "bālakaḥ",
+    "meaning": "boy",
+    "type": "noun",
+    "note": "Masculine, nominative singular."
+  },
+  {
+    "dev": "बालिका",
+    "iast": "bālikā",
+    "meaning": "girl",
+    "type": "noun",
+    "note": "Feminine, nominative singular."
+  },
+  {
+    "dev": "गुरुः",
+    "iast": "guruḥ",
+    "meaning": "teacher; revered person",
+    "type": "noun",
+    "note": "Masculine, nominative singular."
+  },
+  {
+    "dev": "शिष्यः",
+    "iast": "śiṣyaḥ",
+    "meaning": "student; pupil",
+    "type": "noun",
+    "note": "Masculine, nominative singular."
+  },
+  {
+    "dev": "फलम्",
+    "iast": "phalam",
+    "meaning": "fruit",
+    "type": "noun",
+    "note": "Neuter, nominative/accusative singular; फलम् is the object in बालकः फलम् खादति।"
+  },
+  {
+    "dev": "पुस्तकम्",
+    "iast": "pustakam",
+    "meaning": "book",
+    "type": "noun",
+    "note": "Neuter, nominative/accusative singular."
+  },
+  {
+    "dev": "जलम्",
+    "iast": "jalam",
+    "meaning": "water",
+    "type": "noun",
+    "note": "Neuter, nominative/accusative singular."
+  },
+  {
+    "dev": "पठति",
+    "iast": "paṭhati",
+    "meaning": "reads; studies",
+    "type": "verb",
+    "note": "√पठ्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "लिखति",
+    "iast": "likhati",
+    "meaning": "writes",
+    "type": "verb",
+    "note": "√लिख्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "खादति",
+    "iast": "khādati",
+    "meaning": "eats",
+    "type": "verb",
+    "note": "√खाद्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "पिबति",
+    "iast": "pibati",
+    "meaning": "drinks",
+    "type": "verb",
+    "note": "√पा, present tense, third person singular, parasmaipada; present stem पिब-."
+  },
+  {
+    "dev": "गच्छति",
+    "iast": "gacchati",
+    "meaning": "goes",
+    "type": "verb",
+    "note": "√गम्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "आगच्छति",
+    "iast": "āgacchati",
+    "meaning": "comes; approaches",
+    "type": "verb",
+    "note": "आ + √गम्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "क्रीडति",
+    "iast": "krīḍati",
+    "meaning": "plays",
+    "type": "verb",
+    "note": "√क्रीड्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "नमति",
+    "iast": "namati",
+    "meaning": "bows; salutes",
+    "type": "verb",
+    "note": "√नम्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "अहम्",
+    "iast": "aham",
+    "meaning": "I",
+    "type": "pronoun",
+    "note": "First-person pronoun, nominative singular."
+  },
+  {
+    "dev": "त्वम्",
+    "iast": "tvam",
+    "meaning": "you (singular)",
+    "type": "pronoun",
+    "note": "Second-person pronoun, nominative singular."
+  },
+  {
+    "dev": "एषः",
+    "iast": "eṣaḥ",
+    "meaning": "this (masculine)",
+    "type": "pronoun",
+    "note": "Demonstrative pronoun, masculine nominative singular."
+  },
+  {
+    "dev": "सा",
+    "iast": "sā",
+    "meaning": "that / she (feminine)",
+    "type": "pronoun",
+    "note": "Demonstrative pronoun, feminine nominative singular."
+  },
+  {
+    "dev": "अस्ति",
+    "iast": "asti",
+    "meaning": "is; exists",
+    "type": "verb",
+    "note": "√अस्, present tense, third person singular, parasmaipada."
+  },
+  {
+    "dev": "च",
+    "iast": "ca",
+    "meaning": "and",
+    "type": "indeclinable",
+    "note": "Indeclinable conjunction; usually follows the word or phrase it connects."
+  },
+  {
+    "dev": "अत्र",
+    "iast": "atra",
+    "meaning": "here",
+    "type": "indeclinable",
+    "note": "Adverb of place."
+  },
+  {
+    "dev": "इति",
+    "iast": "iti",
+    "meaning": "thus; quotation marker",
+    "type": "indeclinable",
+    "note": "Often marks the end of quoted or reported words."
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "id": "level-09-authentic-texts",
+  "title": "Level 9 — Authentic Sanskrit Texts and Independent Reading",
+  "level": 9,
+  "lessons": [
+    {
+      "id": "l9-01",
+      "title": "Reading an authentic text",
+      "intro": "Move from learner-created prose to carefully selected passages from the Sanskrit tradition.",
+      "html": "<p>An authentic text was composed for its own literary, philosophical or devotional purpose, not written as a language exercise. It may contain compressed syntax, poetic word order, compounds and meanings shaped by its wider context.</p><div class='l7-callout'><b>Read in layers:</b> (1) establish the text and source, (2) read the whole passage, (3) identify finite verbs, (4) resolve sandhi, (5) prepare padapāṭha and anvaya, (6) translate, (7) interpret in context.</div><h4>Keep three things separate</h4><ul><li><b>Text:</b> the words actually present in the source.</li><li><b>Grammar:</b> what the forms and syntax permit.</li><li><b>Interpretation:</b> what the passage means in its literary or philosophical setting.</li></ul><p>Do not silently insert a word into the Sanskrit. If English needs an understood subject or verb, mark it as supplied by context.</p>"
+    },
+    {
+      "id": "l9-02",
+      "title": "Establishing the source and context",
+      "intro": "Identify the work, speaker, audience and immediate context before interpreting a difficult line.",
+      "html": "<p>A short quotation can be misunderstood when detached from its surrounding dialogue. Record the work, chapter or mantra, speaker, addressee and the question being answered.</p><div class='l7-example'><div class='dev'>श्रीमद्भगवद्गीता — द्वितीयोऽध्यायः</div><p><b>Bhagavad Gītā, Chapter 2.</b> The dialogue is between Kṛṣṇa and Arjuna; the immediate context is Arjuna's grief and confusion.</p></div><h4>Context checklist</h4><ol><li>Who speaks?</li><li>To whom?</li><li>What prompted the statement?</li><li>Does the passage continue an earlier sentence or argument?</li><li>Which words are technical terms in this work?</li></ol><div class='l7-callout'>Context guides interpretation; it does not override the actual grammar.</div>"
+    },
+    {
+      "id": "l9-03",
+      "title": "Sandhi resolution in continuous text",
+      "intro": "Separate joined forms carefully and preserve the original reading alongside your analysis.",
+      "html": "<p>Printed Sanskrit commonly joins words by external sandhi. A reader should be able to move between the continuous text and a separated word sequence (पदच्छेद / पदपाठ).</p><div class='l7-compare'><div><b>Continuous text</b><div class='dev'>अशोच्यानन्वशोचस्त्वम्</div></div><div><b>Separated reading</b><div class='dev'>अशोच्यान् अन्वशोचः त्वम्</div></div></div><p>In a careful analysis, identify each boundary and then check the resulting form against morphology and syntax. Sandhi resolution can have more than one theoretical possibility; the sentence determines the viable reading.</p><h4>Method</h4><ol><li>Mark likely word boundaries.</li><li>Reverse vowel, consonant and visarga changes.</li><li>Check each proposed word in a dictionary or paradigm.</li><li>Confirm agreement and case relations.</li><li>Keep the source text unchanged in your notes.</li></ol>"
+    },
+    {
+      "id": "l9-04",
+      "title": "Padapāṭha and word-level morphology",
+      "intro": "Analyse each separated word by stem, inflection, person, number, tense or voice as appropriate.",
+      "html": "<p>Padapāṭha is not merely a translation list. It makes the individual lexical units visible. For every inflected form, record the lemma or stem, grammatical category and syntactic role.</p><div class='l7-example'><div class='dev'>पण्डिताः</div><p><b>पण्डित</b> — masculine nominative plural; “the wise”. In the sentence it is the subject of न अनुशोचन्ति.</p></div><h4>Useful analysis columns</h4><ul><li>Text form and separated form</li><li>Dictionary form / verbal root</li><li>Gender, case, number or verbal features</li><li>Literal gloss</li><li>Function in the sentence</li></ul><p>Do not assign a case only from the English translation. Establish it from the Sanskrit form and its construction.</p>"
+    },
+    {
+      "id": "l9-05",
+      "title": "Anvaya: reconstructing prose order",
+      "intro": "Use anvaya to expose the grammatical relationships hidden by poetic word order.",
+      "html": "<p>Sanskrit verse often places words in an order chosen for metre, emphasis or style. Anvaya rearranges them into a transparent syntactic sequence without changing their forms or meaning.</p><div class='l7-callout'><b>Rule:</b> connect each adjective with its noun, each case form with its governing word, and each verb with its subject and complements. Preserve particles, negation and contrast.</div><h4>Anvaya workflow</h4><ol><li>Find the finite verb or verbs.</li><li>Find the subject by agreement and meaning.</li><li>Attach objects and oblique cases.</li><li>Move modifiers beside the words they qualify.</li><li>Resolve ellipsis only where context requires it.</li></ol><p>Write a literal gloss before producing fluent English. This helps prevent a polished translation from concealing a mistaken parse.</p>"
+    },
+    {
+      "id": "l9-06",
+      "title": "Compounds and compressed expressions",
+      "intro": "Expand compounds only as far as the syntax and context justify.",
+      "html": "<p>Authentic texts use compounds to compress descriptions and relations. A compound may function as a noun, adjective or adverb. Its final member often indicates its external inflection, but the internal relation must be interpreted.</p><div class='l7-example'><div class='dev'>देहिनः</div><p>“of the embodied one” — a genitive singular form of देहिन्, not a compound in this example.</p></div><p>When a compound occurs, identify its members, possible samāsa type, vigraha and role in the larger sentence. Do not force every long expression into a familiar compound category if the evidence is insufficient.</p><h4>Translation principle</h4><p>Expand the compound in your working notes; in the final translation, choose a natural phrase that preserves the relation.</p>"
+    },
+    {
+      "id": "l9-07",
+      "title": "Particles, emphasis and discourse",
+      "intro": "Notice small words that organise argument, contrast, emphasis and comparison.",
+      "html": "<p>Particles are easy to overlook because they may not have a single English equivalent. Yet they can change the force of a statement.</p><ul><li><b>तु</b> — but, however; often marks contrast.</li><li><b>च</b> — and, also.</li><li><b>हि</b> — indeed, for; often gives emphasis or explanation.</li><li><b>एव</b> — indeed, only, precisely; focus depends on position.</li><li><b>यथा…तथा</b> — as…so.</li><li><b>न</b> — not; determine its scope carefully.</li></ul><div class='l7-callout'>Ask what a particle connects or contrasts. Avoid translating it mechanically without checking its scope.</div>"
+    },
+    {
+      "id": "l9-08",
+      "title": "Interpreting words in context",
+      "intro": "Distinguish dictionary meaning from the sense required by the passage.",
+      "html": "<p>A Sanskrit word may have several senses. Choose the sense that fits its grammar, collocations, genre and immediate argument. A dictionary gives possibilities, not an automatic translation.</p><h4>Evidence hierarchy</h4><ol><li>Inflection and syntax</li><li>Meaning of the whole sentence</li><li>Usage elsewhere in the same work</li><li>Genre and historical usage</li><li>Commentarial interpretation, clearly identified as such</li></ol><p>For philosophical terms such as आत्मन्, धर्म, योग or बुद्धि, note when a simple English equivalent is inadequate. Retain the Sanskrit term where needed and explain its contextual sense.</p>"
+    },
+    {
+      "id": "l9-09",
+      "title": "Using commentaries responsibly",
+      "intro": "Use a commentary to test and deepen your reading, not as a substitute for parsing the base text.",
+      "html": "<p>Traditional commentaries may explain a difficult construction, identify an implied word, distinguish competing meanings or place a passage in a larger argument.</p><div class='l7-callout'><b>Two-column practice:</b> first write your own grammatical analysis; then record the commentator's explanation separately. Mark agreement, disagreement and unresolved questions.</div><h4>When consulting a commentary</h4><ul><li>Check which exact word or construction is being explained.</li><li>Distinguish grammatical explanation from philosophical interpretation.</li><li>Note whether the commentator supplies an implied word.</li><li>Do not present one commentary's interpretation as the only possible translation.</li></ul>"
+    },
+    {
+      "id": "l9-10",
+      "title": "Independent text study and translation",
+      "intro": "Produce a defensible reading with evidence, not merely a fluent paraphrase.",
+      "html": "<p>Your final reading record should allow another student to see how you reached the translation.</p><h4>Independent reading sheet</h4><ol><li>Source and passage reference</li><li>Original text, copied accurately</li><li>Sandhi split / padapāṭha</li><li>Word-by-word morphology and gloss</li><li>Anvaya</li><li>Literal translation</li><li>Fluent translation</li><li>Contextual or interpretive notes</li><li>Questions and alternative readings</li></ol><div class='l7-callout'>A good translation is both readable and accountable to the Sanskrit. Every important choice should be traceable to a form, construction or contextual clue.</div><p>For the passages below, attempt your own analysis before revealing the supplied translation and notes.</p>"
+    }
+  ]
+}

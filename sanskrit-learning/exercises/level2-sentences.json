@@ -1,0 +1,362 @@
+[
+  {
+    "id": "l2q01",
+    "question": "Which part of a sentence tells what is happening?",
+    "options": [
+      "Subject",
+      "Verb",
+      "Adjective",
+      "Pronoun"
+    ],
+    "answer": 1,
+    "explanation": "The verb expresses the action or state."
+  },
+  {
+    "id": "l2q02",
+    "question": "In रामः पठति।, which word is the subject?",
+    "options": [
+      "रामः",
+      "पठति",
+      "Both",
+      "Neither"
+    ],
+    "answer": 0,
+    "explanation": "रामः names the person doing the action."
+  },
+  {
+    "id": "l2q03",
+    "question": "In रामः पठति।, what does पठति mean?",
+    "options": [
+      "Rāma",
+      "reads / studies",
+      "book",
+      "fruit"
+    ],
+    "answer": 1,
+    "explanation": "पठति is the verb 'reads / studies'."
+  },
+  {
+    "id": "l2q04",
+    "question": "Which is a common beginner word order for Sanskrit?",
+    "options": [
+      "Verb–subject–object",
+      "Object–verb–subject",
+      "Subject–object–verb",
+      "Adjective–verb–subject"
+    ],
+    "answer": 2,
+    "explanation": "Subject–object–verb is a useful starting pattern."
+  },
+  {
+    "id": "l2q05",
+    "question": "Is Sanskrit word order completely fixed?",
+    "options": [
+      "Yes, always SOV",
+      "No, it can vary",
+      "Only questions vary",
+      "Only poetry varies"
+    ],
+    "answer": 1,
+    "explanation": "Case endings and context allow word order variation."
+  },
+  {
+    "id": "l2q06",
+    "question": "Which is a masculine noun in the examples?",
+    "options": [
+      "फलम्",
+      "बालकः",
+      "बालिका",
+      "पुस्तकम्"
+    ],
+    "answer": 1,
+    "explanation": "बालकः (boy) is masculine."
+  },
+  {
+    "id": "l2q07",
+    "question": "Which is a feminine noun in the examples?",
+    "options": [
+      "बालिका",
+      "फलम्",
+      "जलम्",
+      "पुस्तकम्"
+    ],
+    "answer": 0,
+    "explanation": "बालिका (girl) is feminine."
+  },
+  {
+    "id": "l2q08",
+    "question": "Which is a neuter noun in the examples?",
+    "options": [
+      "रामः",
+      "सीता",
+      "फलम्",
+      "बालकः"
+    ],
+    "answer": 2,
+    "explanation": "फलम् (fruit) is neuter."
+  },
+  {
+    "id": "l2q09",
+    "question": "How many grammatical genders does Sanskrit have?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "One"
+    ],
+    "answer": 1,
+    "explanation": "Sanskrit has masculine, feminine and neuter genders."
+  },
+  {
+    "id": "l2q10",
+    "question": "Does grammatical gender always match biological sex?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for objects",
+      "Only in plural"
+    ],
+    "answer": 1,
+    "explanation": "Gender is a grammatical category; inanimate nouns also have gender."
+  },
+  {
+    "id": "l2q11",
+    "question": "How many grammatical numbers does Sanskrit have?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "answer": 1,
+    "explanation": "Sanskrit has singular, dual and plural."
+  },
+  {
+    "id": "l2q12",
+    "question": "Which number is used for exactly two?",
+    "options": [
+      "Singular",
+      "Dual",
+      "Plural",
+      "Collective"
+    ],
+    "answer": 1,
+    "explanation": "The dual is a distinct grammatical number."
+  },
+  {
+    "id": "l2q13",
+    "question": "What is the dual subject form in the example रामः / रामौ / रामाः?",
+    "options": [
+      "रामः",
+      "रामौ",
+      "रामाः",
+      "रामम्"
+    ],
+    "answer": 1,
+    "explanation": "रामौ is the dual form in this example pattern."
+  },
+  {
+    "id": "l2q14",
+    "question": "Which pronoun means 'I'?",
+    "options": [
+      "त्वम्",
+      "वयम्",
+      "अहम्",
+      "सः"
+    ],
+    "answer": 2,
+    "explanation": "अहम् means I."
+  },
+  {
+    "id": "l2q15",
+    "question": "Which pronoun means 'you' (one person)?",
+    "options": [
+      "अहम्",
+      "त्वम्",
+      "सः",
+      "वयम्"
+    ],
+    "answer": 1,
+    "explanation": "त्वम् means you, singular."
+  },
+  {
+    "id": "l2q16",
+    "question": "Which pronoun means 'we'?",
+    "options": [
+      "वयम्",
+      "यूयम्",
+      "युवाम्",
+      "त्वम्"
+    ],
+    "answer": 0,
+    "explanation": "वयम् means we (plural)."
+  },
+  {
+    "id": "l2q17",
+    "question": "Which is the feminine pronoun 'she' in the basic subject forms?",
+    "options": [
+      "सः",
+      "सा",
+      "तत्",
+      "अहम्"
+    ],
+    "answer": 1,
+    "explanation": "सा means she / that woman."
+  },
+  {
+    "id": "l2q18",
+    "question": "In Sanskrit grammar, first person refers to whom?",
+    "options": [
+      "The person spoken about",
+      "The listener",
+      "The speaker",
+      "An object"
+    ],
+    "answer": 2,
+    "explanation": "First person is the speaker: I / we."
+  },
+  {
+    "id": "l2q19",
+    "question": "In Sanskrit grammar, second person refers to whom?",
+    "options": [
+      "The listener",
+      "The speaker",
+      "The person spoken about",
+      "A thing"
+    ],
+    "answer": 0,
+    "explanation": "Second person is the person addressed: you."
+  },
+  {
+    "id": "l2q20",
+    "question": "In Sanskrit grammar, third person refers to whom?",
+    "options": [
+      "The speaker",
+      "The listener",
+      "The person or thing spoken about",
+      "Only a man"
+    ],
+    "answer": 2,
+    "explanation": "Third person includes he, she, it and they."
+  },
+  {
+    "id": "l2q21",
+    "question": "What is the root used for the beginner verb pattern 'read / study'?",
+    "options": [
+      "गम्",
+      "पठ्",
+      "लिख्",
+      "खाद्"
+    ],
+    "answer": 1,
+    "explanation": "पठ् is the root associated with reading / studying."
+  },
+  {
+    "id": "l2q22",
+    "question": "Which form means 'I read / study'?",
+    "options": [
+      "पठति",
+      "पठसि",
+      "पठामि",
+      "पठन्ति"
+    ],
+    "answer": 2,
+    "explanation": "पठामि is first-person singular."
+  },
+  {
+    "id": "l2q23",
+    "question": "Which form means 'you read / study' (one person)?",
+    "options": [
+      "पठसि",
+      "पठामि",
+      "पठति",
+      "पठथ"
+    ],
+    "answer": 0,
+    "explanation": "पठसि is second-person singular."
+  },
+  {
+    "id": "l2q24",
+    "question": "Which form means 'they read / study'?",
+    "options": [
+      "पठति",
+      "पठतः",
+      "पठन्ति",
+      "पठामः"
+    ],
+    "answer": 2,
+    "explanation": "पठन्ति is third-person plural."
+  },
+  {
+    "id": "l2q25",
+    "question": "Which is third-person dual of पठ्?",
+    "options": [
+      "पठति",
+      "पठतः",
+      "पठन्ति",
+      "पठथः"
+    ],
+    "answer": 1,
+    "explanation": "पठतः is third-person dual."
+  },
+  {
+    "id": "l2q26",
+    "question": "Which is first-person plural of पठ्?",
+    "options": [
+      "पठावः",
+      "पठामि",
+      "पठामः",
+      "पठथ"
+    ],
+    "answer": 2,
+    "explanation": "पठामः means we (more than two) read / study."
+  },
+  {
+    "id": "l2q27",
+    "question": "In बालकः फलम् खादति।, what is फलम्?",
+    "options": [
+      "Subject",
+      "Object",
+      "Verb",
+      "Pronoun"
+    ],
+    "answer": 1,
+    "explanation": "फलम् is the object, the thing eaten."
+  },
+  {
+    "id": "l2q28",
+    "question": "Which word means 'not'?",
+    "options": [
+      "किम्",
+      "न",
+      "च",
+      "अहम्"
+    ],
+    "answer": 1,
+    "explanation": "न is a common negation particle."
+  },
+  {
+    "id": "l2q29",
+    "question": "Which word can introduce a simple question?",
+    "options": [
+      "न",
+      "फलम्",
+      "किम्",
+      "पठति"
+    ],
+    "answer": 2,
+    "explanation": "किम् can introduce a question."
+  },
+  {
+    "id": "l2q30",
+    "question": "What does किं त्वं पठसि? mean?",
+    "options": [
+      "I read a book.",
+      "Do you read / study?",
+      "Rāma reads.",
+      "You do not read."
+    ],
+    "answer": 1,
+    "explanation": "किं introduces the yes/no question; त्वं पठसि means you read / study."
+  }
+]

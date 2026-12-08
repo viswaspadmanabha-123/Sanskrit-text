@@ -1,0 +1,67 @@
+{
+  "id": "level-08-classical-reading",
+  "title": "Level 8 — Classical Sanskrit Reading",
+  "level": 8,
+  "lessons": [
+    {
+      "id": "l8-01",
+      "title": "Entering classical prose",
+      "intro": "Use the grammar you know to read connected passages written in a more literary register.",
+      "html": "<p>Classical prose often places several ideas inside one long sentence. The reader must separate the main clause from descriptive and subordinate material.</p><div class=\"l7-callout\"><b>Reading order:</b> locate the finite verb, identify its subject, mark clause boundaries, then resolve compounds and modifiers.</div><h4>First reading routine</h4><ol><li>Read the whole sentence without translating.</li><li>Circle finite verbs and conjunctions.</li><li>Bracket each compound and participial phrase.</li><li>Identify the main clause before subordinate clauses.</li><li>Write a prose-order anvaya and translate.</li></ol><div class=\"l7-example\"><div class=\"dev\">वनमध्ये स्थितः मुनिः शान्त्या तपः करोति।</div><p>The sage who is situated in the forest performs austerities peacefully.</p></div>"
+    },
+    {
+      "id": "l8-02",
+      "title": "Long compounds and vigraha",
+      "intro": "Break descriptive compounds into their underlying grammatical relationships.",
+      "html": "<p>Compounds (समास) compress relationships that would otherwise be expressed with case endings or connecting words. In reading, first identify the members, then state their relationship in a <b>विग्रहवाक्य</b>.</p><div class=\"l7-compare\"><div><b>Compound</b><div class=\"dev\">राजपुत्रः</div><p>rājaputraḥ</p></div><div><b>Vigraha</b><div class=\"dev\">राज्ञः पुत्रः</div><p>the king's son</p></div></div><div class=\"l7-callout\">Do not assume every compound is a simple tatpuruṣa. Check whether the members express possession, apposition, coordination, an action-object relation or an adjective-like description.</div><h4>Practice method</h4><ol><li>Mark the members.</li><li>Identify the final member's gender and number.</li><li>Try a literal vigraha.</li><li>Check whether the context supports that analysis.</li></ol>"
+    },
+    {
+      "id": "l8-03",
+      "title": "Recognising compound types in context",
+      "intro": "Distinguish common compound relationships while reading.",
+      "html": "<p>Four useful patterns recur in classical reading:</p><ul><li><b>तत्पुरुष:</b> one member qualifies or depends on the other, often recoverable through a case relation.</li><li><b>कर्मधारय:</b> the members describe the same referent, as in नीलकमलम् — नीलं कमलम्.</li><li><b>द्वन्द्व:</b> coordinated members, as in रामलक्ष्मणौ — रामः च लक्ष्मणः च.</li><li><b>बहुव्रीहि:</b> the compound describes something outside the compound, as in पीताम्बरः — पीतम् अम्बरं यस्य सः.</li></ul><div class=\"l7-callout\">The final interpretation depends on the sentence. Use the compound's role in the clause as evidence.</div>"
+    },
+    {
+      "id": "l8-04",
+      "title": "Participial clauses and layered actions",
+      "intro": "Read participles as compact clauses and identify their time and relation to the main verb.",
+      "html": "<p>Classical prose frequently uses participles to add background, cause, condition or accompanying action without introducing a separate finite verb.</p><div class=\"l7-example\"><div class=\"dev\">गुरुणा उक्तं वचनं श्रुत्वा शिष्यः प्रत्युवाच।</div><p>Having heard the statement spoken by the teacher, the student replied.</p></div><p><b>श्रुत्वा</b> gives the prior action; <b>उक्तम्</b> qualifies <b>वचनम्</b>; <b>प्रत्युवाच</b> is the main finite verb.</p><h4>Ask three questions</h4><ol><li>Which noun does the participle qualify?</li><li>Which action is completed or ongoing?</li><li>How does the participial phrase relate to the main event?</li></ol>"
+    },
+    {
+      "id": "l8-05",
+      "title": "Subordinate clauses and connectors",
+      "intro": "Separate cause, condition, purpose, time and contrast from the main statement.",
+      "html": "<p>Look for connectors such as यदा…तदा (when…then), यदि…तर्हि (if…then), यतः…ततः (because…therefore), यद्यपि…तथापि (although…nevertheless), and यथा…तथा (as…so).</p><div class=\"l7-example\"><div class=\"dev\">यदा वर्षा भवति तदा कृषकः हृष्यति।</div><p>When rain occurs, then the farmer is glad.</p></div><p>Mark the connector pair before translating. The first clause often sets the time, condition or reason; the second gives the result or main response.</p>"
+    },
+    {
+      "id": "l8-06",
+      "title": "Indirect speech and reported thought",
+      "intro": "Recognise statements and thoughts embedded inside a larger sentence.",
+      "html": "<p>In Sanskrit prose, a speaker's words or a person's thought may be reported through a clause introduced by इति. The quoted or thought content may precede the reporting verb.</p><div class=\"l7-example\"><div class=\"dev\">सः शीघ्रं गन्तव्यम् इति अमन्यत।</div><p>He thought, “It is necessary to go quickly.”</p></div><div class=\"l7-callout\">Treat इति as a boundary marker. Determine which words belong to the reported thought and which verb reports the thinking, saying or knowing.</div><p>Common reporting verbs include वदति (says), आह (said), मन्यते (thinks), चिन्तयति (considers) and जानाति (knows).</p>"
+    },
+    {
+      "id": "l8-07",
+      "title": "Narrative sequence and reference tracking",
+      "intro": "Follow who is acting, who is being described and how events progress across sentences.",
+      "html": "<p>Longer narratives may omit a repeated subject or use pronouns such as सः, सा, तत्, तेन, तस्य and तत्र. Track each pronoun back to its likely antecedent.</p><h4>Build a reference chain</h4><ol><li>List named people and things when first introduced.</li><li>Underline each pronoun and its case.</li><li>Check gender and number agreement.</li><li>Use the surrounding events to resolve ambiguity.</li><li>Keep a short timeline of the actions.</li></ol><div class=\"l7-callout\">A pronoun's nearest noun is not always its antecedent. Agreement and meaning must both fit.</div>"
+    },
+    {
+      "id": "l8-08",
+      "title": "Poetic expressions inside prose",
+      "intro": "Interpret figurative descriptions without losing the grammatical structure.",
+      "html": "<p>Classical prose may use elevated epithets, conventional images and poetic compounds. Separate literal grammar from figurative meaning.</p><div class=\"l7-example\"><div class=\"dev\">चन्द्र इव मुखं तस्य शोभते।</div><p>His face shines like the moon.</p></div><p><b>इव</b> signals comparison. Words such as चन्द्र, कमल, सिंह and समुद्र may appear in conventional comparisons, but the exact force depends on context.</p><p>First parse the sentence literally; then express the comparison naturally in English.</p>"
+    },
+    {
+      "id": "l8-09",
+      "title": "Anvaya and translation of extended passages",
+      "intro": "Turn complex word order into clear prose order while preserving every grammatical relationship.",
+      "html": "<p>Anvaya is not a licence to change the meaning. It is a method for making grammatical relationships visible.</p><h4>Extended anvaya checklist</h4><ol><li>Place the main subject and finite verb together.</li><li>Attach each object and complement to its governing verb.</li><li>Move adjectives and participles beside the nouns they qualify.</li><li>Keep subordinate clauses with their connectors.</li><li>Expand compounds only as far as needed.</li><li>Translate in natural English without dropping details.</li></ol><div class=\"l7-callout\">Keep a literal draft beside the natural translation. Compare them to ensure that tense, agency, negation and cause have not been lost.</div>"
+    },
+    {
+      "id": "l8-10",
+      "title": "Independent classical reading workshop",
+      "intro": "Apply the complete method to a longer narrative with minimal scaffolding.",
+      "html": "<p>This final lesson combines compound analysis, participial phrases, reported thought, clause connectors and narrative reference tracking.</p><h4>Your independent workflow</h4><ol><li>Read the passage once for its overall story.</li><li>Divide it into sentences and clauses.</li><li>Identify finite verbs and their subjects.</li><li>Analyse compounds and participial constructions.</li><li>Resolve pronouns and connectors.</li><li>Write anvaya, then a fluent translation.</li><li>Answer comprehension questions using evidence from the Sanskrit.</li></ol><p>Do not reveal the translation until you have made a complete attempt. Record uncertain forms and revisit only those grammar points.</p>"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "gita211": {
+    "title": "Bhagavad Gītā 2.11 — The wise and grief",
+    "level": "Authentic text · Bhagavad Gītā 2.11",
+    "text": "अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे ।\nगतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥",
+    "iast": "aśocyān anvaśocas tvaṃ prajñāvādāṃś ca bhāṣase |\ngatāsūn agatāsūṃś ca nānuśocanti paṇḍitāḥ ||",
+    "translation": "You grieve for those who should not be grieved for, yet you speak words of wisdom. The wise do not grieve for the dead or for the living.",
+    "vocabulary": [
+      [
+        "अशोच्यान्",
+        "those who should not be grieved for; accusative plural"
+      ],
+      [
+        "अन्वशोचः",
+        "you grieved; 2nd person singular, imperfect"
+      ],
+      [
+        "त्वम्",
+        "you; nominative singular"
+      ],
+      [
+        "प्रज्ञावादान्",
+        "words of wisdom; accusative plural"
+      ],
+      [
+        "भाषसे",
+        "you speak; 2nd person singular, ātmanepada"
+      ],
+      [
+        "गतासून्",
+        "those whose life has departed; accusative plural"
+      ],
+      [
+        "अगतासून्",
+        "those whose life has not departed; accusative plural"
+      ],
+      [
+        "अनुशोचन्ति",
+        "they grieve; 3rd person plural"
+      ],
+      [
+        "पण्डिताः",
+        "the wise; nominative plural"
+      ]
+    ],
+    "grammar": [
+      [
+        "अशोच्यान् + अन्वशोचः",
+        "Padaccheda: अशोच्यान् + अन्वशोचः + त्वम्. The visarga of अन्वशोचः becomes स् before त्वम्, producing अन्वशोचस्त्वम्."
+      ],
+      [
+        "प्रज्ञावादान् च",
+        "च joins the phrase to the preceding statement: “and words of wisdom”."
+      ],
+      [
+        "न अनुशोचन्ति",
+        "न is the negation of अनुशोचन्ति."
+      ],
+      [
+        "पण्डिताः",
+        "Subject of अनुशोचन्ति; the verb is plural."
+      ],
+      [
+        "गतासून् / अगतासून्",
+        "Parallel accusative plural objects, contrasted by अ- in अगतासून्."
+      ]
+    ],
+    "questions": [
+      "Which verb addresses Arjuna directly? Give its person and number.",
+      "What two groups are contrasted in the second half?",
+      "Which word is the subject of न अनुशोचन्ति?",
+      "Why is the second half a general statement rather than a description of one individual?"
+    ]
+  },
+  "gita213": {
+    "title": "Bhagavad Gītā 2.13 — The embodied self and change",
+    "level": "Authentic text · Bhagavad Gītā 2.13",
+    "text": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा ।\nतथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥",
+    "iast": "dehino 'smin yathā dehe kaumāraṃ yauvanaṃ jarā |\ntathā dehāntaraprāptir dhīras tatra na muhyati ||",
+    "translation": "Just as the embodied one passes through childhood, youth and old age in this body, so too comes the attainment of another body. The steadfast person is not deluded by this.",
+    "vocabulary": [
+      [
+        "देहिनः",
+        "of the embodied one; genitive singular"
+      ],
+      [
+        "अस्मिन्",
+        "in this; locative singular"
+      ],
+      [
+        "देहे",
+        "in the body; locative singular"
+      ],
+      [
+        "कौमारम्",
+        "childhood; neuter singular"
+      ],
+      [
+        "यौवनम्",
+        "youth; neuter singular"
+      ],
+      [
+        "जरा",
+        "old age; feminine nominative singular"
+      ],
+      [
+        "तथा",
+        "in the same way; so"
+      ],
+      [
+        "देहान्तरप्राप्तिः",
+        "attainment of another body; feminine nominative singular compound"
+      ],
+      [
+        "धीरः",
+        "the steadfast person; nominative singular"
+      ],
+      [
+        "मुह्यति",
+        "is deluded; 3rd person singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "देहिनः अस्मिन्",
+        "Sandhi: देहिनः + अस्मिन् becomes देहिनोऽस्मिन्."
+      ],
+      [
+        "यथा…तथा",
+        "Correlative construction: “just as…so”."
+      ],
+      [
+        "कौमारं यौवनं जरा",
+        "A sequence of life stages; understand the case relation from the sentence."
+      ],
+      [
+        "देहान्तरप्राप्तिः",
+        "Compound: देह-अन्तर-प्राप्तिः, “attainment of another body”; feminine nominative subject of the implied/expressed comparison clause."
+      ],
+      [
+        "धीरः…मुह्यति",
+        "धीरः is the subject of the singular verb मुह्यति."
+      ]
+    ],
+    "questions": [
+      "Which two words form the correlative pair?",
+      "Which word means “in this body”?",
+      "Identify the subject of मुह्यति.",
+      "What does the compound देहान्तरप्राप्तिः mean?"
+    ]
+  },
+  "gita222": {
+    "title": "Bhagavad Gītā 2.22 — The garment comparison",
+    "level": "Authentic text · Bhagavad Gītā 2.22",
+    "text": "वासांसि जीर्णानि यथा विहाय\nनवानि गृह्णाति नरोऽपराणि ।\nतथा शरीराणि विहाय जीर्णान्यन्यानि\nसंयाति नवानि देही ॥",
+    "iast": "vāsāṃsi jīrṇāni yathā vihāya\nnavāni gṛhṇāti naro 'parāṇi |\ntathā śarīrāṇi vihāya jīrṇāny anyāni\nsaṃyāti navāni dehī ||",
+    "translation": "Just as a person, having discarded worn-out garments, takes other new ones, so the embodied one, having discarded worn-out bodies, goes to other new ones.",
+    "vocabulary": [
+      [
+        "वासांसि",
+        "garments; neuter accusative plural"
+      ],
+      [
+        "जीर्णानि",
+        "worn-out; neuter accusative plural"
+      ],
+      [
+        "विहाय",
+        "having abandoned; absolutive"
+      ],
+      [
+        "नवानि",
+        "new; neuter accusative plural"
+      ],
+      [
+        "गृह्णाति",
+        "takes; 3rd person singular"
+      ],
+      [
+        "नरः",
+        "a person; nominative singular"
+      ],
+      [
+        "अपराणि",
+        "other; neuter accusative plural"
+      ],
+      [
+        "शरीराणि",
+        "bodies; neuter accusative plural"
+      ],
+      [
+        "अन्यानि",
+        "other; neuter accusative plural"
+      ],
+      [
+        "संयाति",
+        "goes / proceeds; 3rd person singular"
+      ],
+      [
+        "देही",
+        "the embodied one; nominative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "यथा…तथा",
+        "The comparison links the garment example with the embodied one's change of bodies."
+      ],
+      [
+        "विहाय",
+        "Absolutive (ल्यबन्त); the action is prior to गृह्णाति and संयाति respectively."
+      ],
+      [
+        "वासांसि जीर्णानि",
+        "Neuter accusative plural noun and adjective."
+      ],
+      [
+        "नरोऽपराणि",
+        "नरः + अपराणि; visarga sandhi before अ."
+      ],
+      [
+        "जीर्णान्यन्यानि",
+        "जीर्णानि + अन्यानि; vowel sandhi at the word boundary."
+      ],
+      [
+        "देही",
+        "Subject of संयाति."
+      ]
+    ],
+    "questions": [
+      "What is the function of विहाय?",
+      "Which noun does जीर्णानि qualify in the first comparison?",
+      "Identify the subject of संयाति.",
+      "Explain how यथा and तथा organise the meaning."
+    ]
+  },
+  "isha1": {
+    "title": "Īśā Upaniṣad 1 — The opening mantra",
+    "level": "Authentic text · Īśā Upaniṣad 1",
+    "text": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् ।\nतेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥",
+    "iast": "īśāvāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat |\nten tyaktena bhuñjīthā mā gṛdhaḥ kasyasvid dhanam ||",
+    "translation": "All this—whatever moves in this moving world—is to be enveloped by the Lord. Through renunciation, enjoy (or protect/use); do not covet anyone’s wealth.",
+    "vocabulary": [
+      [
+        "ईशावास्यम्",
+        "to be pervaded or enveloped by the Lord; interpretive compound/expression"
+      ],
+      [
+        "इदम्",
+        "this; neuter singular"
+      ],
+      [
+        "सर्वम्",
+        "all; neuter singular"
+      ],
+      [
+        "यत्किञ्च",
+        "whatever; यत् + किञ्चित् (sandhi/contracted form)"
+      ],
+      [
+        "जगत्याम्",
+        "in the world; locative singular"
+      ],
+      [
+        "जगत्",
+        "the moving world / that which moves"
+      ],
+      [
+        "तेन",
+        "by that / through that; instrumental singular"
+      ],
+      [
+        "त्यक्तेन",
+        "by what is renounced; instrumental singular"
+      ],
+      [
+        "भुञ्जीथाः",
+        "you should enjoy, partake of or protect; 2nd person singular, ātmanepada form"
+      ],
+      [
+        "मा",
+        "prohibitive particle"
+      ],
+      [
+        "गृधः",
+        "covet; prohibitive construction"
+      ],
+      [
+        "धनम्",
+        "wealth; neuter accusative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "ईशावास्यम् इदम्",
+        "A compact opening expression; its interpretation is discussed differently by translators and commentators."
+      ],
+      [
+        "यत्किञ्च…जगत्",
+        "Relative expression: “whatever…”; जगत् is repeated with a broad sense of the moving world."
+      ],
+      [
+        "तेन त्यक्तेन",
+        "Instrumental forms; the relation is central to translation and interpretation."
+      ],
+      [
+        "मा गृधः",
+        "Prohibitive construction: “do not covet”."
+      ],
+      [
+        "कस्यस्वित् धनम्",
+        "कस्यस्वित् means “of anyone / whose indeed”; the question-like form is idiomatic here."
+      ]
+    ],
+    "questions": [
+      "Which word introduces the relative expression “whatever”? ",
+      "Which two instrumental forms occur together?",
+      "What does मा do in the final quarter?",
+      "Why should the phrase ईशावास्यमिदम् be treated cautiously in translation?"
+    ]
+  }
+}

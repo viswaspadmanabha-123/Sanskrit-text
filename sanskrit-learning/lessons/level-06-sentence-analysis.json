@@ -1,0 +1,67 @@
+{
+  "id": "level-06-sentence-analysis",
+  "title": "Level 6 — Sentence Analysis and Anvaya",
+  "level": 6,
+  "lessons": [
+    {
+      "id": "l6-01",
+      "title": "From noun cases to sentence roles",
+      "intro": "A case ending shows a grammatical relationship; kāraka analysis asks how a participant relates to the action expressed by the verb.",
+      "html": "<p><b>कारक (kāraka)</b> is a traditional way of describing the semantic relation of a nominal expression to the action or verbal process. Case endings (<b>विभक्ति</b>) are important clues, but kāraka and vibhakti are not simply identical: one is a relation to the action, the other is an inflectional form.</p><div class=\"l6-example\"><div class=\"dev\">रामः फलम् खादति।</div><div class=\"iast\">rāmaḥ phalam khādati.</div><p><b>रामः</b> — the one who eats (agent); <b>फलम्</b> — what is eaten (object); <b>खादति</b> — eats.</p></div><p>Start every sentence by locating its finite verb. Then ask: who performs the action? What is affected? With what? To whom? From where? Where?</p><div class=\"l6-tip\"><b>Important:</b> The same vibhakti can express different meanings in different contexts. Do not assign a kāraka by case ending alone.</div>"
+    },
+    {
+      "id": "l6-02",
+      "title": "The main kārakas",
+      "intro": "Learn the core participant roles and the questions that help identify them.",
+      "html": "<p>Traditional grammar commonly explains six kārakas. Use the following questions as a first reading aid:</p><div class=\"l6-cards\"><div><b>कर्ता · kartā</b><span>Who acts?</span><p>रामः पठति — Rāma reads.</p></div><div><b>कर्म · karma</b><span>What is acted upon?</span><p>रामः पुस्तकं पठति — Rāma reads a book.</p></div><div><b>करण · karaṇa</b><span>By/with what means?</span><p>लेखनीया लिखति — writes with a pen.</p></div><div><b>सम्प्रदान · sampradāna</b><span>To/for whom?</span><p>बालकाय फलम् ददाति — gives fruit to the child.</p></div><div><b>अपादान · apādāna</b><span>From where/what?</span><p>वृक्षात् पत्रं पतति — a leaf falls from a tree.</p></div><div><b>अधिकरण · adhikaraṇa</b><span>Where/in what?</span><p>गृहे वसति — lives in the house.</p></div></div><p>These are semantic roles in relation to an action. Sanskrit grammar also recognises relations that do not fit a simple one-word English question, so consult the sentence context.</p>"
+    },
+    {
+      "id": "l6-03",
+      "title": "Vibhakti is not the same as kāraka",
+      "intro": "Separate the visible case form from the role it expresses.",
+      "html": "<p><b>विभक्ति</b> is the inflectional case form of a noun or pronoun. <b>कारक</b> names a participant relation to the verbal action. The two systems are closely connected in teaching, but should not be collapsed into one.</p><div class=\"l6-table-wrap\"><table class=\"learning-table\"><thead><tr><th>Form</th><th>Common use</th><th>Example</th></tr></thead><tbody><tr><td>प्रथमा</td><td>often agent / subject</td><td>रामः पठति</td></tr><tr><td>द्वितीया</td><td>often object / goal of motion</td><td>पुस्तकं पठति</td></tr><tr><td>तृतीया</td><td>often instrument / means</td><td>लेखनीया लिखति</td></tr><tr><td>चतुर्थी</td><td>often recipient / purpose</td><td>बालकाय ददाति</td></tr><tr><td>पञ्चमी</td><td>often source / separation</td><td>ग्रामात् आगच्छति</td></tr><tr><td>सप्तमी</td><td>often location</td><td>गृहे वसति</td></tr></tbody></table></div><p>These are common patterns, not exclusive meanings. Genitive and other uses may express relationships outside the core kāraka list. A single form may have more than one syntactic or semantic function.</p>"
+    },
+    {
+      "id": "l6-04",
+      "title": "Agreement: gender, number and person",
+      "intro": "Use agreement to connect words even when they are separated in the sentence.",
+      "html": "<p>Agreement provides clues that help a reader connect a subject and predicate. Finite verbs agree with their subject in <b>person</b> and <b>number</b>. Adjectives and participles may agree with the nouns they qualify in gender, number and case.</p><div class=\"l6-example\"><div class=\"dev\">बालकः पठति। बालकौ पठतः। बालकाः पठन्ति।</div><p>One boy reads · two boys read · boys read. The verb ending changes with number.</p></div><div class=\"l6-example\"><div class=\"dev\">सुन्दरः बालकः। सुन्दरी बालिका। सुन्दरं फलम्।</div><p>The adjective सुन्दर changes to agree with masculine, feminine and neuter nouns.</p></div><p>When a sentence is long, mark the endings first. Matching number and gender can help identify which words belong together.</p>"
+    },
+    {
+      "id": "l6-05",
+      "title": "Adjectives and modifiers",
+      "intro": "Identify which word a descriptive form qualifies and how it agrees.",
+      "html": "<p>An adjective usually qualifies a noun and agrees with it in gender, number and case. A modifier may appear before or after the noun; Sanskrit word order is flexible, so agreement is often more reliable than position.</p><div class=\"l6-example\"><div class=\"dev\">बालकः सुन्दरं पुष्पं पश्यति।</div><div class=\"iast\">bālakaḥ sundaraṃ puṣpaṃ paśyati.</div><p>The boy sees a beautiful flower. <b>सुन्दरं</b> agrees with neuter accusative <b>पुष्पम्</b>.</p></div><p>Adverbs and indeclinables do not decline like adjectives. For example, शीघ्रम् can mean “quickly”; it modifies the action rather than agreeing with a noun.</p>"
+    },
+    {
+      "id": "l6-06",
+      "title": "Sanskrit word order and the finite verb",
+      "intro": "Do not assume English word order; use endings and the verb to find the structure.",
+      "html": "<p>Sanskrit often uses Subject–Object–Verb order, but word order is relatively flexible. Case endings, agreement, particles and context help establish the relationships.</p><div class=\"l6-example\"><div class=\"dev\">रामः सीतां पश्यति। सीतां रामः पश्यति।</div><p>Both can mean “Rāma sees Sītā”; the emphasis or discourse context may differ. The accusative ending in सीताम् marks the object, while रामः is nominative.</p></div><p>Reading strategy: locate the finite verb; identify its person and number; find a compatible subject; then use case endings to identify objects and other complements. Only after that, interpret emphasis and word order.</p>"
+    },
+    {
+      "id": "l6-07",
+      "title": "Anvaya: restore prose order",
+      "intro": "Rearrange verse or compact word order into a clear prose sequence.",
+      "html": "<p><b>अन्वय (anvaya)</b> is the syntactic connection and, in study practice, the rearrangement of words into a clear prose order. It helps show which words connect and how the sentence is understood.</p><div class=\"l6-example\"><div class=\"dev\">वनं रामः गच्छति।</div><div class=\"dev\">रामः वनं गच्छति।</div><p>Both express “Rāma goes to the forest.” The second order is a convenient prose arrangement: subject + destination + verb.</p></div><h4>A practical anvaya routine</h4><ol><li>Locate the finite verb.</li><li>Find the subject using verb agreement and case form.</li><li>Identify the object, destination, instrument, recipient or source.</li><li>Attach adjectives and genitives to the nouns they qualify.</li><li>Rearrange into a clear prose order without changing the grammatical relationships.</li><li>Translate only after the connections are clear.</li></ol>"
+    },
+    {
+      "id": "l6-08",
+      "title": "Sentence analysis step by step",
+      "intro": "Apply morphology, agreement and kāraka roles to a complete sentence.",
+      "html": "<p>Analyse the sentence <b>बालकः लेखन्या पत्रं लिखति</b> (“The boy writes a letter with a pen”).</p><div class=\"l6-analysis\"><div><b>लिखति</b><span>finite verb</span><small>third person, singular, present</small></div><div><b>बालकः</b><span>कर्ता</span><small>nominative singular; agent</small></div><div><b>पत्रम्</b><span>कर्म</span><small>accusative singular; what is written</small></div><div><b>लेखन्या</b><span>करण</span><small>instrumental singular; means</small></div></div><p>Notice how the verb is the anchor. The case forms then explain the roles of the other words. The English translation may use prepositions that are not separate Sanskrit words.</p>"
+    },
+    {
+      "id": "l6-09",
+      "title": "Clauses and connectors",
+      "intro": "Recognise how simple clauses combine to form longer prose.",
+      "html": "<p>A longer Sanskrit sentence may contain more than one finite verb and therefore more than one clause. Look for finite verbs, conjunctions, relative-correlative pairs and participial constructions.</p><div class=\"l6-example\"><div class=\"dev\">यदा वर्षा भवति तदा कृषकाः हृष्यन्ति।</div><div class=\"iast\">yadā varṣā bhavati tadā kṛṣakāḥ hṛṣyanti.</div><p>When rain occurs, then farmers rejoice. <b>यदा … तदा</b> forms a “when … then” relationship.</p></div><div class=\"l6-example\"><div class=\"dev\">रामः पठति च सीता लिखति च।</div><p>Rāma reads and Sītā writes. The particle च coordinates expressions; repeated use can connect clauses.</p></div><p>For a multi-clause sentence, first analyse each clause separately, then identify the connector and the relationship between clauses.</p>"
+    },
+    {
+      "id": "l6-10",
+      "title": "Integrated prose reading and comprehension",
+      "intro": "Use all the tools from Levels 1–6 to read a short passage.",
+      "html": "<p>Read this short passage. First identify the verbs, then connect the nouns and modifiers, and finally write the anvaya and meaning.</p><div class=\"l6-reading\"><div class=\"dev\">एकस्मिन् ग्रामे रामः नाम बालकः वसति। सः प्रतिदिनं विद्यालयं गच्छति। विद्यालये सः संस्कृतं पठति। तस्य गुरुः सरलानि वाक्यानि लिखति। रामः तानि वाक्यानि पठित्वा अर्थं जानाति।</div><div class=\"iast\">ekasmin grāme rāmaḥ nāma bālakaḥ vasati. saḥ pratidinaṃ vidyālayaṃ gacchati. vidyālaye saḥ saṃskṛtaṃ paṭhati. tasya guruḥ saralāni vākyāni likhati. rāmaḥ tāni vākyāni paṭhitvā arthaṃ jānāti.</div><p><b>Meaning:</b> In a certain village lives a boy named Rāma. He goes to school every day. At school he studies Sanskrit. His teacher writes simple sentences. Having read those sentences, Rāma understands the meaning.</p></div><h4>Comprehension prompts</h4><ol><li>Where does Rāma live?</li><li>Where does he go every day?</li><li>What does he study?</li><li>Who writes simple sentences?</li><li>What does Rāma understand after reading?</li></ol><p><b>Grammar focus:</b> ग्रामे and विद्यालये are locative forms; विद्यालयम् is the destination; संस्कृतम् is the object of पठति; तस्य expresses “his”; तानि agrees with neuter plural वाक्यानि; पठित्वा is an absolutive form meaning “having read”.</p>"
+    }
+  ]
+}

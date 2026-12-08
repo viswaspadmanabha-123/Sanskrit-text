@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l9q01",
+    "question": "In Bhagavad Gītā 2.11, which form means “you speak” and addresses Arjuna?",
+    "options": [
+      "त्वम्",
+      "पण्डिताः",
+      "प्रज्ञावादान्",
+      "भाषसे"
+    ],
+    "answer": 1,
+    "explanation": "भाषसे is ātmanepada, second-person singular: “you speak”."
+  },
+  {
+    "id": "l9q02",
+    "question": "भाषसे is which person and number?",
+    "options": [
+      "First singular",
+      "Second singular",
+      "Third singular",
+      "Second plural"
+    ],
+    "answer": 1,
+    "explanation": "भाषसे is ātmanepada, second-person singular."
+  },
+  {
+    "id": "l9q03",
+    "question": "What is the function of च in प्रज्ञावादांश्च?",
+    "options": [
+      "Negation",
+      "And",
+      "Because",
+      "Only"
+    ],
+    "answer": 1,
+    "explanation": "च is the coordinating particle “and”."
+  },
+  {
+    "id": "l9q04",
+    "question": "गतासून् and अगतासून् are",
+    "options": [
+      "Nominative singulars",
+      "Accusative plurals in contrast",
+      "Finite verbs",
+      "Locatives"
+    ],
+    "answer": 1,
+    "explanation": "Both are accusative plural forms, contrasted by the negative prefix अ-."
+  },
+  {
+    "id": "l9q05",
+    "question": "In Gītā 2.13, यथा…तथा expresses",
+    "options": [
+      "Cause and result",
+      "If and then",
+      "Just as and so",
+      "Neither nor"
+    ],
+    "answer": 2,
+    "explanation": "यथा…तथा is a correlative comparison."
+  },
+  {
+    "id": "l9q06",
+    "question": "अस्मिन् देहे means",
+    "options": [
+      "In this body",
+      "From this body",
+      "To another body",
+      "By the body"
+    ],
+    "answer": 0,
+    "explanation": "अस्मिन् and देहे are locative singular forms."
+  },
+  {
+    "id": "l9q07",
+    "question": "धीरः is the subject of which verb?",
+    "options": [
+      "प्राप्तिः",
+      "मुह्यति",
+      "जरा",
+      "यौवनम्"
+    ],
+    "answer": 1,
+    "explanation": "धीरः is nominative singular and मुह्यति is third-person singular."
+  },
+  {
+    "id": "l9q08",
+    "question": "देहान्तरप्राप्तिः is best understood as",
+    "options": [
+      "A finite verb",
+      "Attainment of another body",
+      "The old body",
+      "A locative phrase"
+    ],
+    "answer": 1,
+    "explanation": "The compound expresses attainment of another body."
+  },
+  {
+    "id": "l9q09",
+    "question": "In Gītā 2.22, विहाय is",
+    "options": [
+      "A finite present verb",
+      "An absolutive",
+      "A pronoun",
+      "A nominative noun"
+    ],
+    "answer": 1,
+    "explanation": "विहाय is a ल्यबन्त absolutive, expressing a prior action."
+  },
+  {
+    "id": "l9q10",
+    "question": "Who is the subject of संयाति in Gītā 2.22?",
+    "options": [
+      "वासांसि",
+      "शरीराणि",
+      "देही",
+      "नवानि"
+    ],
+    "answer": 2,
+    "explanation": "देही is nominative singular and is the subject of संयाति."
+  },
+  {
+    "id": "l9q11",
+    "question": "What does जीर्णानि qualify in the first quarter of Gītā 2.22?",
+    "options": [
+      "वासांसि",
+      "नरः",
+      "गृह्णाति",
+      "देही"
+    ],
+    "answer": 0,
+    "explanation": "जीर्णानि agrees with the neuter plural वासांसि."
+  },
+  {
+    "id": "l9q12",
+    "question": "In Īśā 1, मा is",
+    "options": [
+      "A prohibitive particle",
+      "A conjunction meaning and",
+      "A relative pronoun",
+      "A past tense marker"
+    ],
+    "answer": 0,
+    "explanation": "मा introduces a prohibition."
+  },
+  {
+    "id": "l9q13",
+    "question": "जगत्याम् is",
+    "options": [
+      "Nominative plural",
+      "Locative singular",
+      "Accusative singular",
+      "Instrumental plural"
+    ],
+    "answer": 1,
+    "explanation": "जगत्याम् is locative singular: in the world."
+  },
+  {
+    "id": "l9q14",
+    "question": "तेन and त्यक्तेन are",
+    "options": [
+      "Instrumental forms",
+      "Finite verbs",
+      "Accusative plurals",
+      "Vocatives"
+    ],
+    "answer": 0,
+    "explanation": "Both forms are instrumental singular; their precise relation is interpreted in context."
+  },
+  {
+    "id": "l9q15",
+    "question": "Why are multiple translations of ईशावास्यमिदम् possible?",
+    "options": [
+      "The text has no grammar",
+      "The compact expression admits interpretive and commentarial discussion",
+      "It is a proper name",
+      "It is a verb"
+    ],
+    "answer": 1,
+    "explanation": "The opening expression is compact and has been interpreted in different ways."
+  },
+  {
+    "id": "l9q16",
+    "question": "What should be done before translating an authentic passage?",
+    "options": [
+      "Guess its meaning",
+      "Establish source and context",
+      "Ignore the speaker",
+      "Replace difficult words"
+    ],
+    "answer": 1,
+    "explanation": "Source, speaker, audience and immediate context frame a responsible reading."
+  },
+  {
+    "id": "l9q17",
+    "question": "Padapāṭha primarily helps the reader",
+    "options": [
+      "Hide word boundaries",
+      "Make individual lexical units visible",
+      "Change the source text",
+      "Choose a metre"
+    ],
+    "answer": 1,
+    "explanation": "It exposes the separated words for grammatical analysis."
+  },
+  {
+    "id": "l9q18",
+    "question": "Anvaya should",
+    "options": [
+      "Change inflections",
+      "Rearrange syntax without changing meaning",
+      "Remove particles",
+      "Add a new subject freely"
+    ],
+    "answer": 1,
+    "explanation": "Anvaya makes syntactic relations visible while preserving the text's meaning."
+  },
+  {
+    "id": "l9q19",
+    "question": "A commentary should be recorded",
+    "options": [
+      "As the base text itself",
+      "Separately from one's own grammatical analysis",
+      "Without naming the commentator",
+      "As a replacement for padapāṭha"
+    ],
+    "answer": 1,
+    "explanation": "Keep one's parse and the commentary's interpretation distinguishable."
+  },
+  {
+    "id": "l9q20",
+    "question": "A fluent translation should remain",
+    "options": [
+      "Unconnected to the forms",
+      "Accountable to grammar and context",
+      "Word-for-word even when unclear",
+      "Free to omit negation"
+    ],
+    "answer": 1,
+    "explanation": "A readable translation must still be traceable to Sanskrit evidence."
+  },
+  {
+    "id": "l9q21",
+    "question": "What is the safest first step when a continuous text seems difficult?",
+    "options": [
+      "Identify likely word boundaries and test sandhi",
+      "Translate by guessing",
+      "Delete particles",
+      "Assume every ending is nominative"
+    ],
+    "answer": 0,
+    "explanation": "Resolve sandhi systematically and confirm forms through morphology and syntax."
+  },
+  {
+    "id": "l9q22",
+    "question": "Which evidence is strongest when choosing a case analysis?",
+    "options": [
+      "English word order",
+      "Inflection and syntax",
+      "A preferred translation",
+      "The nearest English cognate"
+    ],
+    "answer": 1,
+    "explanation": "The Sanskrit form and its syntactic role provide primary evidence."
+  },
+  {
+    "id": "l9q23",
+    "question": "A compound's vigraha should",
+    "options": [
+      "List unrelated synonyms",
+      "State the relation between its members",
+      "Always use a genitive",
+      "Ignore context"
+    ],
+    "answer": 1,
+    "explanation": "Vigraha explains the internal relation, guided by context."
+  },
+  {
+    "id": "l9q24",
+    "question": "What is the role of एव?",
+    "options": [
+      "Always means only",
+      "Can mark focus or emphasis depending on context",
+      "Always marks past tense",
+      "Always means because"
+    ],
+    "answer": 1,
+    "explanation": "एव has context-sensitive focus and emphatic force."
+  },
+  {
+    "id": "l9q25",
+    "question": "What should you do with a technical term such as धर्म?",
+    "options": [
+      "Force one English equivalent everywhere",
+      "Consider its contextual sense and note its range",
+      "Remove it from translation",
+      "Treat it as a verb"
+    ],
+    "answer": 1,
+    "explanation": "Technical terms may not have one fixed English equivalent across contexts."
+  },
+  {
+    "id": "l9q26",
+    "question": "When does a pronoun's nearest noun fail as its antecedent?",
+    "options": [
+      "Never",
+      "When agreement and meaning point elsewhere",
+      "Only in verse",
+      "Only with neuter nouns"
+    ],
+    "answer": 1,
+    "explanation": "Resolve pronouns by agreement and sense, not proximity alone."
+  },
+  {
+    "id": "l9q27",
+    "question": "What does an absolutive typically express?",
+    "options": [
+      "A prior action linked to a main verb",
+      "A future command",
+      "A noun's gender",
+      "A comparison only"
+    ],
+    "answer": 0,
+    "explanation": "Absolutives commonly express an action completed before the main action."
+  },
+  {
+    "id": "l9q28",
+    "question": "Why preserve the original text in notes?",
+    "options": [
+      "To avoid checking it",
+      "To make analysis traceable and prevent silent alteration",
+      "To replace translation",
+      "To hide sandhi"
+    ],
+    "answer": 1,
+    "explanation": "Keeping the source intact lets readers verify every analytical step."
+  },
+  {
+    "id": "l9q29",
+    "question": "What is the difference between grammar and interpretation?",
+    "options": [
+      "There is none",
+      "Grammar analyses forms and syntax; interpretation explains contextual meaning",
+      "Interpretation is always literal",
+      "Grammar depends on English"
+    ],
+    "answer": 1,
+    "explanation": "Grammar establishes structure; interpretation situates it in context."
+  },
+  {
+    "id": "l9q30",
+    "question": "If two readings are grammatically possible, what should you consult next?",
+    "options": [
+      "Random preference",
+      "Sentence meaning, work usage and context",
+      "A modern paraphrase only",
+      "Ignore the ambiguity"
+    ],
+    "answer": 1,
+    "explanation": "Use context and usage evidence, and record unresolved alternatives."
+  },
+  {
+    "id": "l9q31",
+    "question": "Which is a useful reading sequence?",
+    "options": [
+      "Translation, then guess source",
+      "Whole passage, verbs, sandhi, morphology, anvaya, translation",
+      "Dictionary only",
+      "Commentary only"
+    ],
+    "answer": 1,
+    "explanation": "The sequence builds from global reading to grammatical and interpretive detail."
+  },
+  {
+    "id": "l9q32",
+    "question": "What is the function of न in न मुह्यति?",
+    "options": [
+      "Negates the verb",
+      "Marks a question",
+      "Means and",
+      "Marks the subject"
+    ],
+    "answer": 0,
+    "explanation": "न negates मुह्यति: is not deluded."
+  },
+  {
+    "id": "l9q33",
+    "question": "Why should particles not be translated mechanically?",
+    "options": [
+      "They have no meaning",
+      "Their scope and discourse function depend on context",
+      "They are always optional",
+      "They are all nouns"
+    ],
+    "answer": 1,
+    "explanation": "Particles organise emphasis, contrast and relations; context determines their force."
+  },
+  {
+    "id": "l9q34",
+    "question": "What should an independent reading record include?",
+    "options": [
+      "Only a fluent translation",
+      "Source, text, padapāṭha, morphology, anvaya and translations",
+      "Only a dictionary list",
+      "Only a commentary"
+    ],
+    "answer": 1,
+    "explanation": "A complete record makes the reading transparent and checkable."
+  },
+  {
+    "id": "l9q35",
+    "question": "What does a relative-correlative construction do?",
+    "options": [
+      "Connects a relative clause with its corresponding clause",
+      "Marks only past time",
+      "Forms a compound",
+      "Indicates a vocative"
+    ],
+    "answer": 0,
+    "explanation": "Pairs such as यथा…तथा connect two related clauses."
+  },
+  {
+    "id": "l9q36",
+    "question": "Why identify the speaker and addressee?",
+    "options": [
+      "To determine metre",
+      "To understand dialogue context and reference",
+      "To avoid morphology",
+      "To infer a missing verse"
+    ],
+    "answer": 1,
+    "explanation": "Speaker and addressee clarify the immediate discourse situation."
+  },
+  {
+    "id": "l9q37",
+    "question": "A literal draft is useful because it",
+    "options": [
+      "Is always the final translation",
+      "Helps check that grammatical details survive fluent translation",
+      "Removes ambiguity",
+      "Replaces anvaya"
+    ],
+    "answer": 1,
+    "explanation": "A literal draft helps catch lost tense, agency, negation or cause."
+  },
+  {
+    "id": "l9q38",
+    "question": "When a commentary supplies an implied word, you should",
+    "options": [
+      "Insert it into the quoted base text",
+      "Mark it as supplied in the explanation",
+      "Ignore the base text",
+      "Call it sandhi"
+    ],
+    "answer": 1,
+    "explanation": "Distinguish what is present in the text from what is supplied by interpretation."
+  },
+  {
+    "id": "l9q39",
+    "question": "What is the best response to an unresolved ambiguity?",
+    "options": [
+      "Conceal it",
+      "Record plausible readings and the evidence for each",
+      "Choose the longest translation",
+      "Change the Sanskrit"
+    ],
+    "answer": 1,
+    "explanation": "A transparent reading notes alternatives and the evidence supporting them."
+  },
+  {
+    "id": "l9q40",
+    "question": "What makes a translation defensible?",
+    "options": [
+      "It sounds elegant only",
+      "Its choices can be traced to forms, syntax and context",
+      "It avoids all technical terms",
+      "It follows English word order"
+    ],
+    "answer": 1,
+    "explanation": "A defensible translation is readable and accountable to the Sanskrit."
+  }
+]

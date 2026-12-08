@@ -1,0 +1,67 @@
+{
+  "id": "level-10-sustained-reading",
+  "title": "Level 10 — Sustained Reading of Sanskrit Literature",
+  "level": 10,
+  "lessons": [
+    {
+      "id": "l10-01",
+      "title": "Building a sustainable reading practice",
+      "intro": "Create a repeatable method for reading several connected paragraphs rather than isolated sentences.",
+      "html": "<p>Sustained reading means following an argument or story across several sentences. The task is no longer only to parse a sentence; it is also to remember who is acting, what has already happened and how each new sentence advances the whole passage.</p><div class='l7-callout'><b>Daily cycle (30–45 minutes):</b> read aloud once; mark finite verbs; divide into clauses; resolve sandhi; identify unfamiliar forms; prepare a provisional anvaya; translate; then reread the whole passage without stopping.</div><h4>Keep a reading record</h4><ul><li>Work, section and edition (if using a published text)</li><li>Passage boundaries and date of reading</li><li>Five difficult forms with evidence for each analysis</li><li>One syntactic difficulty and how you resolved it</li><li>A short summary in your own words</li></ul><p>Do not measure progress only by the number of words translated. Measure whether you can explain why your analysis is plausible.</p>"
+    },
+    {
+      "id": "l10-02",
+      "title": "Reading across sentence boundaries",
+      "intro": "Track participants, pronouns, omitted subjects and repeated vocabulary across a paragraph.",
+      "html": "<p>In connected prose, the subject of a sentence may be supplied by context, and pronouns often refer to a person or thing introduced earlier. A new sentence may also continue an earlier contrast or cause-and-effect sequence.</p><h4>Reference tracking</h4><ol><li>Underline every noun phrase when it first appears.</li><li>Circle pronouns and demonstratives such as सः, सा, तत्, एषः and तस्य.</li><li>Draw an arrow to the antecedent, checking gender, number and case.</li><li>Record when the topic changes.</li><li>Reread the paragraph with the referents restored mentally.</li></ol><div class='l7-callout'>A pronoun's grammatical agreement narrows the possibilities; discourse context identifies the intended referent.</div>"
+    },
+    {
+      "id": "l10-03",
+      "title": "Paragraph architecture and discourse markers",
+      "intro": "Recognise sequence, cause, contrast, concession, purpose and conclusion.",
+      "html": "<p>Longer passages are organised by relationships between clauses. Notice words such as अथ, ततः, अनन्तरम्, यतः, अतः, किन्तु, तथापि, यदि and तर्हि. Their force depends on the construction in which they occur.</p><h4>Build a paragraph map</h4><ul><li><b>Opening:</b> introduces the setting, question or claim.</li><li><b>Development:</b> gives events, reasons, examples or objections.</li><li><b>Turning point:</b> marks contrast, consequence or a change of speaker.</li><li><b>Conclusion:</b> states the result, lesson or resolution.</li></ul><p>Write a one-line summary for each sentence before attempting a polished paragraph translation. This prevents a fluent English rendering from hiding a mistaken logical connection.</p>"
+    },
+    {
+      "id": "l10-04",
+      "title": "Managing long compounds and nested syntax",
+      "intro": "Analyse compound structure without losing the sentence's main grammatical frame.",
+      "html": "<p>Long compounds compress relationships that English normally expresses with prepositions or relative clauses. First identify the compound's final member and its external case ending. Then test plausible internal divisions and vigraha expressions.</p><h4>Three-pass method</h4><ol><li>Mark the compound as one unit in the sentence.</li><li>Identify its head and external syntactic role.</li><li>Only then propose an internal vigraha and classify the relation.</li></ol><p>For nested syntax, bracket subordinate clauses and participial phrases. Do not let a long modifier obscure the finite verb governing the main clause.</p><div class='l7-example'><div class='dev'>ग्रामहितचिन्तकः</div><p>One possible teaching vigraha: ग्रामस्य हितं चिन्तयति इति (one who considers the welfare of the village). The exact analysis should always be tested against context.</p></div>"
+    },
+    {
+      "id": "l10-05",
+      "title": "Participles, absolutives and temporal sequence",
+      "intro": "Distinguish simultaneous description from completed prior action and finite narrative events.",
+      "html": "<p>Participles can describe a participant or circumstance; absolutives commonly express an action completed before the main verb's action by the same understood agent. A finite verb normally anchors the clause's tense and person.</p><h4>Ask three questions</h4><ol><li>Is the form adjectival and agreeing with a noun?</li><li>Does it express a prior action by the main clause's agent (often a क्त्वा/ल्यप् form)?</li><li>Is it the finite predicate of its own clause?</li></ol><p>Translate the sequence only after identifying the agent. English “having done”, “while doing” and “who has done” are not interchangeable.</p>"
+    },
+    {
+      "id": "l10-06",
+      "title": "From literal translation to readable English",
+      "intro": "Preserve every grammatical relation first, then improve English without changing the Sanskrit.",
+      "html": "<p>A reliable translation has two drafts. The first is deliberately close to the Sanskrit: it exposes case relations, negation, particles and clause boundaries. The second is readable English, but it must preserve those relations.</p><h4>Revision checklist</h4><ul><li>Have all finite verbs been represented?</li><li>Have negation and contrast been preserved?</li><li>Are pronoun references clear and justified?</li><li>Have supplied words been marked as understood rather than present?</li><li>Has a metaphor or technical term been flattened without explanation?</li></ul><div class='l7-callout'>Never improve style by silently changing the claim. If a phrase is uncertain, record alternatives and the grammatical evidence for each.</div>"
+    },
+    {
+      "id": "l10-07",
+      "title": "Using dictionaries and commentaries critically",
+      "intro": "Use reference works to test a reading, not to replace grammatical reasoning.",
+      "html": "<p>A dictionary entry offers possible meanings, not an automatic translation. Check the headword, grammatical form, construction, register and context. For compounds, search likely members separately as well as the whole expression.</p><h4>Responsible reference workflow</h4><ol><li>Make your own provisional analysis.</li><li>Look up the lemma and note the relevant sense.</li><li>Check the construction and examples in a grammar.</li><li>Compare a commentary or translation where appropriate.</li><li>Record disagreements rather than blending them into one unsupported answer.</li></ol><p>For traditional texts, distinguish the base text, a commentator's explanation and a modern translator's interpretation.</p>"
+    },
+    {
+      "id": "l10-08",
+      "title": "Reading narrative and dialogue",
+      "intro": "Follow speaker changes, reported speech, motivation and the sequence of events.",
+      "html": "<p>Narrative prose may shift between narrator, direct speech and reported thought. Mark each speaker and addressee. Look for verbs of saying, asking, thinking, seeing and hearing, and identify the clause or quotation connected with them.</p><h4>Dialogue map</h4><ul><li>Who speaks?</li><li>Who is addressed?</li><li>What question or event prompted the speech?</li><li>Which words are quoted, and which are the narrator's?</li><li>What changes after the speech?</li></ul><p>Do not infer a character's motive merely because it would make the story smoother. Separate explicit statements from reasonable inference.</p>"
+    },
+    {
+      "id": "l10-09",
+      "title": "Independent translation project",
+      "intro": "Complete a passage from first reading through a defensible final translation and commentary.",
+      "html": "<p>Choose a passage of approximately 8–15 sentences from a text suited to your level. Use a reliable edition and preserve its wording. Your project should show the reasoning, not only the final English paragraph.</p><h4>Required deliverables</h4><ol><li>Source citation and passage boundaries.</li><li>Continuous text and padaccheda where needed.</li><li>Word-by-word morphology for difficult forms.</li><li>Anvaya or clause map for complex sentences.</li><li>Literal translation followed by polished translation.</li><li>Five notes explaining important decisions or uncertainties.</li></ol><p>Keep an uncertainty log. A careful unresolved question is better scholarship than a confident guess.</p>"
+    },
+    {
+      "id": "l10-10",
+      "title": "Cumulative reading assessment and next steps",
+      "intro": "Evaluate whether you can read unfamiliar connected Sanskrit with a transparent method.",
+      "html": "<p>At the end of this level, attempt an unfamiliar passage without looking at a translation. Work for 45–60 minutes, then compare your analysis with a reliable reference if one is available.</p><h4>Self-assessment</h4><ul><li><b>Text handling:</b> preserve the source and resolve sandhi carefully.</li><li><b>Morphology:</b> justify forms from stems, roots and endings.</li><li><b>Syntax:</b> identify main and subordinate clauses.</li><li><b>Discourse:</b> track referents and logical connections.</li><li><b>Translation:</b> preserve meaning before improving style.</li><li><b>Scholarship:</b> distinguish text, grammar, interpretation and uncertainty.</li></ul><p>After Level 10, continue by selecting one author or genre—narrative, kāvya, drama, philosophical prose or śāstra—and read regularly with a grammar, dictionary and a trustworthy edition.</p>"
+    }
+  ]
+}

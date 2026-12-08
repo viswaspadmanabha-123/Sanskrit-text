@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l5q01",
+    "question": "What does sandhi describe?",
+    "options": [
+      "A noun case",
+      "A sound change where sounds meet",
+      "A verb tense",
+      "A metre"
+    ],
+    "answer": 1,
+    "explanation": "Sandhi describes sound changes at the meeting of sounds."
+  },
+  {
+    "id": "l5q02",
+    "question": "What is sandhi-viccheda?",
+    "options": [
+      "Joining two roots",
+      "Separating a joined form into its parts",
+      "Changing a noun's gender",
+      "Conjugating a verb"
+    ],
+    "answer": 1,
+    "explanation": "Sandhi-viccheda is the separation or analysis of a joined form."
+  },
+  {
+    "id": "l5q03",
+    "question": "Which form is the result of देव + आलयः?",
+    "options": [
+      "देवालयः",
+      "देवइालयः",
+      "देवालयम्",
+      "देवाः"
+    ],
+    "answer": 0,
+    "explanation": "देव + आलयः gives देवालयः through vowel sandhi."
+  },
+  {
+    "id": "l5q04",
+    "question": "What is the result of अ/आ + इ/ई in common guṇa sandhi?",
+    "options": [
+      "आ",
+      "ए",
+      "ओ",
+      "ऐ"
+    ],
+    "answer": 1,
+    "explanation": "The common guṇa result is ए."
+  },
+  {
+    "id": "l5q05",
+    "question": "What is the result of अ/आ + उ/ऊ in common guṇa sandhi?",
+    "options": [
+      "ई",
+      "ऐ",
+      "ओ",
+      "औ"
+    ],
+    "answer": 2,
+    "explanation": "The common guṇa result is ओ."
+  },
+  {
+    "id": "l5q06",
+    "question": "Which is a common example of visarga sandhi?",
+    "options": [
+      "नमः + ते → नमस्ते",
+      "राम + फलम् → रामफलम्",
+      "गम् + ति → गमति",
+      "फल + जलम् → फलजलम्"
+    ],
+    "answer": 0,
+    "explanation": "नमस्ते is a familiar visarga-sandhi form."
+  },
+  {
+    "id": "l5q07",
+    "question": "Which pair illustrates savarṇa-dīrgha?",
+    "options": [
+      "अ + अ → आ",
+      "अ + इ → ए",
+      "अ + उ → ओ",
+      "अ + ए → ऐ"
+    ],
+    "answer": 0,
+    "explanation": "Similar vowels combine into a long vowel."
+  },
+  {
+    "id": "l5q08",
+    "question": "Why is sandhi important when reading continuous Sanskrit?",
+    "options": [
+      "It marks gender",
+      "It can obscure word boundaries",
+      "It changes every noun",
+      "It replaces case endings"
+    ],
+    "answer": 1,
+    "explanation": "Sound changes can make adjacent words appear as one form."
+  },
+  {
+    "id": "l5q09",
+    "question": "What does samāsa mean?",
+    "options": [
+      "Conjugation",
+      "Compounding",
+      "Declension",
+      "Pronunciation"
+    ],
+    "answer": 1,
+    "explanation": "Samāsa is the formation of a compound."
+  },
+  {
+    "id": "l5q10",
+    "question": "What is vigraha?",
+    "options": [
+      "The expanded explanation of a compound",
+      "A verb root",
+      "A vowel sign",
+      "A case ending"
+    ],
+    "answer": 0,
+    "explanation": "Vigraha expresses the relationship between compound members."
+  },
+  {
+    "id": "l5q11",
+    "question": "राजपुत्रः is expanded as:",
+    "options": [
+      "राजा पठति",
+      "राज्ञः पुत्रः",
+      "पुत्रेण राजा",
+      "राजसु पुत्रः"
+    ],
+    "answer": 1,
+    "explanation": "राज्ञः पुत्रः means the king's son."
+  },
+  {
+    "id": "l5q12",
+    "question": "Which compound type coordinates members with an understood 'and'?",
+    "options": [
+      "द्वन्द्व",
+      "बहुव्रीहि",
+      "अव्ययीभाव",
+      "कर्मधारय"
+    ],
+    "answer": 0,
+    "explanation": "Dvन्द्व coordinates its members."
+  },
+  {
+    "id": "l5q13",
+    "question": "Which compound type often describes an external referent as 'whose…'?",
+    "options": [
+      "तत्पुरुष",
+      "बहुव्रीहि",
+      "द्वन्द्व",
+      "अव्ययीभाव"
+    ],
+    "answer": 1,
+    "explanation": "Bahuvrīhi describes something outside the compound members."
+  },
+  {
+    "id": "l5q14",
+    "question": "नीलकमलम् is a descriptive adjective-noun compound commonly treated as:",
+    "options": [
+      "कर्मधारय",
+      "द्वन्द्व",
+      "बहुव्रीहि",
+      "अव्ययीभाव"
+    ],
+    "answer": 0,
+    "explanation": "Nīla qualifies kamala: a blue lotus."
+  },
+  {
+    "id": "l5q15",
+    "question": "Which type often behaves adverbially and begins with an indeclinable?",
+    "options": [
+      "अव्ययीभाव",
+      "द्वन्द्व",
+      "बहुव्रीहि",
+      "कर्मधारय"
+    ],
+    "answer": 0,
+    "explanation": "Avyayībhāva compounds commonly function adverbially."
+  },
+  {
+    "id": "l5q16",
+    "question": "What is the purpose of identifying a compound's members?",
+    "options": [
+      "To remove all vowels",
+      "To understand the relationship expressed",
+      "To find the verb person",
+      "To determine metre only"
+    ],
+    "answer": 1,
+    "explanation": "The members and their relationship produce the compound meaning."
+  },
+  {
+    "id": "l5q17",
+    "question": "What is a kṛdanta?",
+    "options": [
+      "A word derived from a verbal root with a primary suffix",
+      "A compound of two pronouns",
+      "A case name",
+      "A punctuation mark"
+    ],
+    "answer": 0,
+    "explanation": "Kṛdanta forms are derived from dhātus with kṛt suffixes."
+  },
+  {
+    "id": "l5q18",
+    "question": "Which word means 'reader' and is a kṛdanta example?",
+    "options": [
+      "पाठकः",
+      "देवालयः",
+      "राजपुत्रः",
+      "नमस्ते"
+    ],
+    "answer": 0,
+    "explanation": "पाठकः is a derivative related to पठ्."
+  },
+  {
+    "id": "l5q19",
+    "question": "गमनम् commonly means:",
+    "options": [
+      "reading",
+      "going / movement",
+      "king's son",
+      "knowledge"
+    ],
+    "answer": 1,
+    "explanation": "गमनम् is a verbal noun meaning going or movement."
+  },
+  {
+    "id": "l5q20",
+    "question": "कृतम् is related to which root?",
+    "options": [
+      "गम्",
+      "कृ",
+      "पठ्",
+      "भू"
+    ],
+    "answer": 1,
+    "explanation": "कृतम् is derived from कृ, to do/make."
+  },
+  {
+    "id": "l5q21",
+    "question": "A kṛdanta may function as:",
+    "options": [
+      "Only a finite verb",
+      "A noun or adjective",
+      "Only an indeclinable",
+      "Only a pronoun"
+    ],
+    "answer": 1,
+    "explanation": "Kṛdanta forms can function nominally or adjectivally."
+  },
+  {
+    "id": "l5q22",
+    "question": "What is a taddhita form generally derived from?",
+    "options": [
+      "A nominal base",
+      "Only an indeclinable",
+      "Only a finite verb ending",
+      "A punctuation sign"
+    ],
+    "answer": 0,
+    "explanation": "Taddhita suffixes commonly form secondary derivatives from nominal bases."
+  },
+  {
+    "id": "l5q23",
+    "question": "वैदिकः is related to which base?",
+    "options": [
+      "गम्",
+      "वेद",
+      "फल",
+      "जल"
+    ],
+    "answer": 1,
+    "explanation": "वैदिकः is a derivative related to वेद."
+  },
+  {
+    "id": "l5q24",
+    "question": "Which is a common sense of तद्धित derivation?",
+    "options": [
+      "Relation or belonging",
+      "Only past tense",
+      "Only dual number",
+      "Only sentence punctuation"
+    ],
+    "answer": 0,
+    "explanation": "Taddhita suffixes can express relation, descent, belonging and other meanings."
+  },
+  {
+    "id": "l5q25",
+    "question": "What is an upasarga?",
+    "options": [
+      "A prefix associated especially with verbal roots",
+      "A case ending",
+      "A compound's expanded form",
+      "A long vowel"
+    ],
+    "answer": 0,
+    "explanation": "Upasargas are prefixes used with roots and verb forms."
+  },
+  {
+    "id": "l5q26",
+    "question": "What is a pratyaya?",
+    "options": [
+      "A suffix or affix",
+      "A sentence subject",
+      "A type of visarga",
+      "A metre"
+    ],
+    "answer": 0,
+    "explanation": "Pratyaya means an affix, commonly a suffix in these lessons."
+  },
+  {
+    "id": "l5q27",
+    "question": "Which is an upasarga example?",
+    "options": [
+      "प्र-",
+      "-अक",
+      "-अन",
+      "-इक"
+    ],
+    "answer": 0,
+    "explanation": "प्र is a prefix."
+  },
+  {
+    "id": "l5q28",
+    "question": "Which suffix is shown in the beginner kṛdanta example पाठकः?",
+    "options": [
+      "अक",
+      "इक",
+      "त्व",
+      "मत्"
+    ],
+    "answer": 0,
+    "explanation": "The lesson illustrates पठ् + अक with stem/grade change."
+  },
+  {
+    "id": "l5q29",
+    "question": "Which is the best first step when analysing an unfamiliar formed word?",
+    "options": [
+      "Guess the translation immediately",
+      "Read the whole written form first",
+      "Remove the last letter",
+      "Assume it is a compound"
+    ],
+    "answer": 1,
+    "explanation": "Start with the attested form, then investigate possible boundaries."
+  },
+  {
+    "id": "l5q30",
+    "question": "Which statement about sandhi splitting is correct?",
+    "options": [
+      "Every long word must be split",
+      "Context helps confirm a proposed split",
+      "Only vowels can change",
+      "A split is always unique"
+    ],
+    "answer": 1,
+    "explanation": "Context and grammar help choose among possible analyses."
+  },
+  {
+    "id": "l5q31",
+    "question": "Which word is a compound example?",
+    "options": [
+      "राजपुत्रः",
+      "पठति",
+      "गच्छामि",
+      "अहम्"
+    ],
+    "answer": 0,
+    "explanation": "राजपुत्रः combines two nominal members."
+  },
+  {
+    "id": "l5q32",
+    "question": "Which word is an example of vowel sandhi?",
+    "options": [
+      "देवेन्द्रः",
+      "पठति",
+      "बालकः",
+      "फलम्"
+    ],
+    "answer": 0,
+    "explanation": "देव + इन्द्रः gives देवेन्द्रः."
+  },
+  {
+    "id": "l5q33",
+    "question": "What is the compound analysis of मातापितरौ?",
+    "options": [
+      "माता च पिता च",
+      "राज्ञः पुत्रः",
+      "नीलं कमलम्",
+      "यथाशक्ति"
+    ],
+    "answer": 0,
+    "explanation": "The dual compound means mother and father."
+  },
+  {
+    "id": "l5q34",
+    "question": "What is the meaning of यथाशक्ति?",
+    "options": [
+      "according to one's ability",
+      "king's son",
+      "reader",
+      "going"
+    ],
+    "answer": 0,
+    "explanation": "यथाशक्ति is a common avyayībhāva-style example."
+  },
+  {
+    "id": "l5q35",
+    "question": "Which is a bahuvrīhi-style vigraha?",
+    "options": [
+      "पीतम् अम्बरं यस्य सः",
+      "राज्ञः पुत्रः",
+      "माता च पिता च",
+      "नीलं कमलम्"
+    ],
+    "answer": 0,
+    "explanation": "It means one whose garment is yellow."
+  },
+  {
+    "id": "l5q36",
+    "question": "Which pair is correctly matched?",
+    "options": [
+      "कृ — कृतम्",
+      "पठ् — गमनम्",
+      "वेद — गच्छति",
+      "गम् — पाठकः"
+    ],
+    "answer": 0,
+    "explanation": "कृतम् is derived from कृ."
+  },
+  {
+    "id": "l5q37",
+    "question": "What does नमस्ते come from in the lesson's analysis?",
+    "options": [
+      "नमः + ते",
+      "नम + अस्ति",
+      "नमस् + ति",
+      "न + मते"
+    ],
+    "answer": 0,
+    "explanation": "नमः + ते becomes नमस्ते."
+  },
+  {
+    "id": "l5q38",
+    "question": "Which statement best distinguishes upasarga and pratyaya?",
+    "options": [
+      "Both are only case endings",
+      "Upasarga is a prefix; pratyaya is an affix/suffix",
+      "Upasarga is a noun; pratyaya is a verb",
+      "They mean exactly the same"
+    ],
+    "answer": 1,
+    "explanation": "They occupy different positions and functions in word formation."
+  },
+  {
+    "id": "l5q39",
+    "question": "Why should a proposed word split be checked against sentence grammar?",
+    "options": [
+      "To make the word longer",
+      "Because multiple analyses may be possible and context selects the right one",
+      "Because Sanskrit has no word order",
+      "Because sandhi removes all case endings"
+    ],
+    "answer": 1,
+    "explanation": "Context, case endings and agreement help confirm a reading."
+  },
+  {
+    "id": "l5q40",
+    "question": "Which sequence is a useful integrated analysis routine?",
+    "options": [
+      "Translate → guess → ignore form",
+      "Read → split sandhi → identify formation → check grammar/context",
+      "Count letters → choose a meaning",
+      "Find suffix only"
+    ],
+    "answer": 1,
+    "explanation": "A staged analysis uses form, morphology and context."
+  }
+]

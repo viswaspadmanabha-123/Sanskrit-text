@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l10q01",
+    "question": "What is the main purpose of a reading journal?",
+    "options": [
+      "To copy every sentence",
+      "To record evidence, decisions and unresolved questions",
+      "To replace a dictionary",
+      "To avoid rereading"
+    ],
+    "answer": 1,
+    "explanation": "A journal makes the process and evidence behind a reading visible."
+  },
+  {
+    "id": "l10q02",
+    "question": "What should you identify first when reading a connected passage?",
+    "options": [
+      "Every rare compound",
+      "The source and passage boundaries",
+      "A polished English style",
+      "The metre in all prose"
+    ],
+    "answer": 1,
+    "explanation": "Knowing the source and boundaries gives the passage a reliable frame."
+  },
+  {
+    "id": "l10q03",
+    "question": "Why mark finite verbs across a paragraph?",
+    "options": [
+      "They anchor clauses and help reveal sentence structure",
+      "They always occur last",
+      "They are the only words that matter",
+      "They determine metre"
+    ],
+    "answer": 0,
+    "explanation": "Finite verbs help locate predicates and clause boundaries."
+  },
+  {
+    "id": "l10q04",
+    "question": "A pronoun's antecedent should be identified using",
+    "options": [
+      "English word order alone",
+      "Agreement and discourse context",
+      "The nearest word in every case",
+      "A guess based on story"
+    ],
+    "answer": 1,
+    "explanation": "Morphological agreement narrows candidates; context resolves the reference."
+  },
+  {
+    "id": "l10q05",
+    "question": "Which pair commonly signals a conditional relation?",
+    "options": [
+      "यथा…तथा",
+      "यदि…तर्हि",
+      "यत्र…तत्र",
+      "न…च"
+    ],
+    "answer": 1,
+    "explanation": "यदि…तर्हि is the if…then pair."
+  },
+  {
+    "id": "l10q06",
+    "question": "Which word can signal contrast?",
+    "options": [
+      "किन्तु",
+      "अथ",
+      "अनन्तरम्",
+      "ततः"
+    ],
+    "answer": 0,
+    "explanation": "किन्तु commonly means but/however."
+  },
+  {
+    "id": "l10q07",
+    "question": "A paragraph map helps you identify",
+    "options": [
+      "Only noun genders",
+      "Opening, development, turning point and conclusion",
+      "Only sandhi rules",
+      "The author’s biography"
+    ],
+    "answer": 1,
+    "explanation": "A paragraph map tracks discourse architecture."
+  },
+  {
+    "id": "l10q08",
+    "question": "When analysing a long compound, first identify",
+    "options": [
+      "Its English translation",
+      "Its external case ending and role in the sentence",
+      "Every possible internal vigraha",
+      "Its metre"
+    ],
+    "answer": 1,
+    "explanation": "Establish the compound's external role before internal expansion."
+  },
+  {
+    "id": "l10q09",
+    "question": "Why should a compound's vigraha be tested against context?",
+    "options": [
+      "One compound may admit competing analyses",
+      "Vigraha never matters",
+      "Context changes the spelling",
+      "All compounds are avyayībhāva"
+    ],
+    "answer": 0,
+    "explanation": "A proposed expansion must fit both form and sentence meaning."
+  },
+  {
+    "id": "l10q10",
+    "question": "A participle agreeing with a noun is usually",
+    "options": [
+      "A finite clause by itself",
+      "An adjectival verbal form",
+      "An indeclinable particle",
+      "A case ending"
+    ],
+    "answer": 1,
+    "explanation": "Participles can function adjectivally and agree with nouns."
+  },
+  {
+    "id": "l10q11",
+    "question": "An absolutive commonly expresses",
+    "options": [
+      "A prior action by the same understood agent",
+      "A future action by a new speaker",
+      "A noun's gender",
+      "A direct quotation"
+    ],
+    "answer": 0,
+    "explanation": "This is the common sequencing function of क्त्वा/ल्यप् absolutives."
+  },
+  {
+    "id": "l10q12",
+    "question": "Which English phrase often represents an absolutive?",
+    "options": [
+      "Because of",
+      "Having done",
+      "Who will do",
+      "Is doing"
+    ],
+    "answer": 1,
+    "explanation": "‘Having done’ often conveys the prior action, subject to context."
+  },
+  {
+    "id": "l10q13",
+    "question": "A finite verb normally anchors",
+    "options": [
+      "The clause's person and number",
+      "The compound's internal vigraha",
+      "The dictionary alphabet",
+      "The page number"
+    ],
+    "answer": 0,
+    "explanation": "Finite verbal morphology identifies person and number and anchors the predicate."
+  },
+  {
+    "id": "l10q14",
+    "question": "Why make a literal first draft?",
+    "options": [
+      "To produce awkward English permanently",
+      "To expose grammatical relations before stylistic revision",
+      "To avoid morphology",
+      "To remove particles"
+    ],
+    "answer": 1,
+    "explanation": "A close draft helps preserve syntax and logical relations."
+  },
+  {
+    "id": "l10q15",
+    "question": "A polished translation is acceptable only if it",
+    "options": [
+      "Sounds elegant regardless of meaning",
+      "Preserves the Sanskrit's relations and claims",
+      "Deletes repeated words",
+      "Adds explanations as if they were text"
+    ],
+    "answer": 1,
+    "explanation": "Style may improve, but meaning and grammatical relationships must remain."
+  },
+  {
+    "id": "l10q16",
+    "question": "When a word's meaning is uncertain, a dictionary should be used to",
+    "options": [
+      "Choose the first listed sense automatically",
+      "Compare possible senses with form and context",
+      "Replace the grammar analysis",
+      "Ignore the construction"
+    ],
+    "answer": 1,
+    "explanation": "Dictionary senses must be tested against morphology and usage."
+  },
+  {
+    "id": "l10q17",
+    "question": "A commentary should be distinguished from",
+    "options": [
+      "The base text itself",
+      "All grammar",
+      "All Sanskrit manuscripts",
+      "A noun stem"
+    ],
+    "answer": 0,
+    "explanation": "The base text and commentator's explanation are different layers."
+  },
+  {
+    "id": "l10q18",
+    "question": "In dialogue analysis, identify",
+    "options": [
+      "Only the longest sentence",
+      "Speaker, addressee and prompting event",
+      "Only the final word",
+      "The translator's opinion"
+    ],
+    "answer": 1,
+    "explanation": "Speaker and addressee are essential to interpreting dialogue."
+  },
+  {
+    "id": "l10q19",
+    "question": "A character's motive should not be stated as fact unless",
+    "options": [
+      "It is explicit or clearly supported by evidence",
+      "It makes the story nicer",
+      "A translation suggests it",
+      "It is familiar from another story"
+    ],
+    "answer": 0,
+    "explanation": "Separate explicit statements from inference."
+  },
+  {
+    "id": "l10q20",
+    "question": "Which is a required part of the independent project?",
+    "options": [
+      "Only a fluent translation",
+      "Source citation and passage boundaries",
+      "A new Sanskrit text",
+      "No grammar notes"
+    ],
+    "answer": 1,
+    "explanation": "The project begins by identifying its source and exact scope."
+  },
+  {
+    "id": "l10q21",
+    "question": "What is an uncertainty log for?",
+    "options": [
+      "Hiding difficult readings",
+      "Recording unresolved alternatives and evidence",
+      "Listing only known words",
+      "Replacing the final translation"
+    ],
+    "answer": 1,
+    "explanation": "It preserves scholarly honesty and shows where more work is needed."
+  },
+  {
+    "id": "l10q22",
+    "question": "The best measure of reading progress is",
+    "options": [
+      "Words translated per minute only",
+      "Ability to explain and justify an analysis",
+      "Number of pages copied",
+      "Number of dictionary tabs"
+    ],
+    "answer": 1,
+    "explanation": "Reasoned explanation is a stronger measure than raw speed."
+  },
+  {
+    "id": "l10q23",
+    "question": "In the village passage, why did people assemble?",
+    "options": [
+      "To celebrate a festival",
+      "The well's water had decreased",
+      "A king had arrived",
+      "They wanted to leave"
+    ],
+    "answer": 1,
+    "explanation": "The water in the old well had become scarce in summer."
+  },
+  {
+    "id": "l10q24",
+    "question": "In the village passage, what does ज्ञातव्यः express?",
+    "options": [
+      "A completed action",
+      "An obligation or necessity",
+      "A future conditional",
+      "A direct question"
+    ],
+    "answer": 1,
+    "explanation": "The gerundive conveys ‘to be known/must be identified’."
+  },
+  {
+    "id": "l10q25",
+    "question": "In the teacher passage, what is the first grammatical clue for identifying the subject?",
+    "options": [
+      "The English translation",
+      "The finite verb's person and number",
+      "The longest noun",
+      "The first word"
+    ],
+    "answer": 1,
+    "explanation": "The teacher advises checking the verb before examining case forms."
+  },
+  {
+    "id": "l10q26",
+    "question": "In the teacher passage, विग्रह means",
+    "options": [
+      "Compound analysis/expansion",
+      "A tense",
+      "A quotation mark",
+      "A metre"
+    ],
+    "answer": 0,
+    "explanation": "Vigraha expresses the internal relation of a compound."
+  },
+  {
+    "id": "l10q27",
+    "question": "In the traveller passage, द्वौ मार्गौ shows",
+    "options": [
+      "Singular",
+      "Dual",
+      "Plural",
+      "Vocative"
+    ],
+    "answer": 1,
+    "explanation": "द्वौ and मार्गौ are dual forms: two roads."
+  },
+  {
+    "id": "l10q28",
+    "question": "In the traveller passage, why is the river route recommended?",
+    "options": [
+      "It is the route to the city and the mountain route is difficult in rainy season",
+      "It is shorter according to a map",
+      "The forest guard lives there",
+      "The river is dry"
+    ],
+    "answer": 0,
+    "explanation": "The guard recommends the riverbank road and warns about the mountain route."
+  },
+  {
+    "id": "l10q29",
+    "question": "In the manuscript passage, what should be done when a reading is unclear?",
+    "options": [
+      "Invent a certain reading",
+      "Consult another copy or compare with scholars",
+      "Erase the manuscript",
+      "Ignore the letters"
+    ],
+    "answer": 1,
+    "explanation": "The passage explicitly recommends comparison rather than unsupported certainty."
+  },
+  {
+    "id": "l10q30",
+    "question": "यत्र…तत्र expresses",
+    "options": [
+      "If…then",
+      "Where…there",
+      "Although…yet",
+      "Neither…nor"
+    ],
+    "answer": 1,
+    "explanation": "These are correlative locative adverbs."
+  },
+  {
+    "id": "l10q31",
+    "question": "Which phrase means ‘not merely…but rather’?",
+    "options": [
+      "यथा…तथा",
+      "न केवलम्…अपि तु",
+      "यदि…तर्हि",
+      "यत्र…तत्र"
+    ],
+    "answer": 1,
+    "explanation": "न केवलम्…अपि तु creates a contrastive correction or expansion."
+  },
+  {
+    "id": "l10q32",
+    "question": "Which should remain unchanged in your notes?",
+    "options": [
+      "The source text wording",
+      "Your first translation",
+      "Your guess",
+      "The dictionary definition"
+    ],
+    "answer": 0,
+    "explanation": "Preserve the source and keep analysis separate from it."
+  },
+  {
+    "id": "l10q33",
+    "question": "A clause map is especially useful when",
+    "options": [
+      "A sentence contains several subordinate clauses",
+      "A word has one syllable",
+      "A text is written in IAST",
+      "There are no verbs"
+    ],
+    "answer": 0,
+    "explanation": "Bracketing clauses makes nested syntax manageable."
+  },
+  {
+    "id": "l10q34",
+    "question": "What is the best order for a difficult passage?",
+    "options": [
+      "Polish, guess, then parse",
+      "Read, locate verbs, resolve forms, map syntax, translate",
+      "Translate from English, then change Sanskrit",
+      "Skip unknown forms"
+    ],
+    "answer": 1,
+    "explanation": "The sequence moves from observation to grammatical analysis and translation."
+  },
+  {
+    "id": "l10q35",
+    "question": "Why compare multiple translations?",
+    "options": [
+      "To select the longest one",
+      "To notice interpretive choices while checking against grammar",
+      "To avoid reading Sanskrit",
+      "To remove ambiguity automatically"
+    ],
+    "answer": 1,
+    "explanation": "Translations can reveal choices, but the Sanskrit remains the evidence."
+  },
+  {
+    "id": "l10q36",
+    "question": "A reliable edition is important because",
+    "options": [
+      "It guarantees one interpretation",
+      "It establishes the text being analysed",
+      "It removes all grammar difficulties",
+      "It provides an English answer"
+    ],
+    "answer": 1,
+    "explanation": "The reading must be tied to a known textual basis."
+  },
+  {
+    "id": "l10q37",
+    "question": "What should a final translation do with supplied words?",
+    "options": [
+      "Insert them silently",
+      "Mark or explain them as understood from context",
+      "Delete the sentence",
+      "Treat them as Sanskrit text"
+    ],
+    "answer": 1,
+    "explanation": "English may need supplied words, but they should not be confused with text actually present."
+  },
+  {
+    "id": "l10q38",
+    "question": "Which skill is central to sustained narrative reading?",
+    "options": [
+      "Tracking participants and event sequence",
+      "Memorising only isolated declensions",
+      "Ignoring connectors",
+      "Translating each word without context"
+    ],
+    "answer": 0,
+    "explanation": "Narrative comprehension depends on reference tracking and sequence."
+  },
+  {
+    "id": "l10q39",
+    "question": "After Level 10, a useful next step is",
+    "options": [
+      "Stop reading texts",
+      "Choose a genre or author and read regularly with reference tools",
+      "Avoid dictionaries",
+      "Only repeat beginner quizzes"
+    ],
+    "answer": 1,
+    "explanation": "A focused reading path builds depth in a chosen genre or author."
+  },
+  {
+    "id": "l10q40",
+    "question": "What distinguishes responsible interpretation?",
+    "options": [
+      "It merges text, grammar and commentary",
+      "It separates text, grammatical analysis and interpretation",
+      "It ignores uncertainty",
+      "It treats every translation as identical"
+    ],
+    "answer": 1,
+    "explanation": "The course consistently distinguishes source wording, grammar and interpretation."
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "l8q01",
+    "question": "What is the first useful step when approaching a long classical sentence?",
+    "options": [
+      "Translate every word in printed order",
+      "Locate finite verbs and clause boundaries",
+      "Ignore compounds",
+      "Find only the subject"
+    ],
+    "answer": 1,
+    "explanation": "Finite verbs and clause boundaries reveal the sentence structure."
+  },
+  {
+    "id": "l8q02",
+    "question": "What is a vigraha?",
+    "options": [
+      "A prose expansion explaining a compound",
+      "A verb tense",
+      "A metre",
+      "A pronoun"
+    ],
+    "answer": 0,
+    "explanation": "Vigraha states the relationship between the members of a compound."
+  },
+  {
+    "id": "l8q03",
+    "question": "राजपुत्रः is commonly expanded as:",
+    "options": [
+      "राजा पुत्रः",
+      "राज्ञः पुत्रः",
+      "राज्ञा पुत्रः",
+      "राजे पुत्रः"
+    ],
+    "answer": 1,
+    "explanation": "राज्ञः पुत्रः means the son of the king."
+  },
+  {
+    "id": "l8q04",
+    "question": "नीलकमलम् is a typical example of:",
+    "options": [
+      "द्वन्द्व",
+      "बहुव्रीहि",
+      "कर्मधारय",
+      "अव्ययीभाव"
+    ],
+    "answer": 2,
+    "explanation": "Both members describe the same lotus: a blue lotus."
+  },
+  {
+    "id": "l8q05",
+    "question": "रामलक्ष्मणौ most naturally expresses:",
+    "options": [
+      "Rama and Lakshmana",
+      "Rama’s Lakshmana",
+      "A person whose Lakshmana is Rama",
+      "A place"
+    ],
+    "answer": 0,
+    "explanation": "A dvandva compound coordinates its members."
+  },
+  {
+    "id": "l8q06",
+    "question": "पीताम्बरः can describe:",
+    "options": [
+      "A yellow garment only",
+      "One whose garment is yellow",
+      "A yellow flower",
+      "A king’s son"
+    ],
+    "answer": 1,
+    "explanation": "The compound can be bahuvrīhi: one who has a yellow garment."
+  },
+  {
+    "id": "l8q07",
+    "question": "In वनमध्ये, the sense is:",
+    "options": [
+      "inside the forest",
+      "from the forest",
+      "towards the forest",
+      "without the forest"
+    ],
+    "answer": 0,
+    "explanation": "मध्ये with a genitive or compound expresses “in the middle of”."
+  },
+  {
+    "id": "l8q08",
+    "question": "The main verb is important because it:",
+    "options": [
+      "always comes first",
+      "anchors the clause and its arguments",
+      "is optional in every sentence",
+      "determines the script"
+    ],
+    "answer": 1,
+    "explanation": "The finite verb anchors the clause and helps identify its subject and complements."
+  },
+  {
+    "id": "l8q09",
+    "question": "In गुरुणा उक्तं वचनम्, गुरुणा is:",
+    "options": [
+      "nominative",
+      "accusative",
+      "instrumental",
+      "locative"
+    ],
+    "answer": 2,
+    "explanation": "The instrumental marks the agent in this passive construction."
+  },
+  {
+    "id": "l8q10",
+    "question": "श्रुत्वा generally means:",
+    "options": [
+      "while hearing",
+      "having heard",
+      "will hear",
+      "is heard"
+    ],
+    "answer": 1,
+    "explanation": "The absolutive expresses an action completed before the main action."
+  },
+  {
+    "id": "l8q11",
+    "question": "गच्छन्तः is a:",
+    "options": [
+      "present active participle",
+      "past passive participle",
+      "infinitive",
+      "finite past verb"
+    ],
+    "answer": 0,
+    "explanation": "It is a present active participle, masculine nominative plural in this context."
+  },
+  {
+    "id": "l8q12",
+    "question": "आगतः in युवकः आगतः is:",
+    "options": [
+      "present participle",
+      "past passive participle used adjectivally",
+      "infinitive",
+      "indeclinable"
+    ],
+    "answer": 1,
+    "explanation": "आगतः qualifies युवकः and means “having come/arrived”."
+  },
+  {
+    "id": "l8q13",
+    "question": "प्राप्तुम् most often expresses:",
+    "options": [
+      "purpose or intention",
+      "completed past action",
+      "negation",
+      "comparison"
+    ],
+    "answer": 0,
+    "explanation": "The infinitive in -तुम् commonly expresses purpose or intended action."
+  },
+  {
+    "id": "l8q14",
+    "question": "In यदा…तदा, the relationship is:",
+    "options": [
+      "cause and denial",
+      "when…then",
+      "although…nevertheless",
+      "either…or"
+    ],
+    "answer": 1,
+    "explanation": "यदा…तदा forms a temporal correlative pair."
+  },
+  {
+    "id": "l8q15",
+    "question": "यदि…तर्हि expresses:",
+    "options": [
+      "condition and result",
+      "comparison",
+      "reported speech",
+      "possession"
+    ],
+    "answer": 0,
+    "explanation": "The pair means “if…then”."
+  },
+  {
+    "id": "l8q16",
+    "question": "यतः…ततः commonly expresses:",
+    "options": [
+      "time",
+      "cause and consequence",
+      "coordination",
+      "location"
+    ],
+    "answer": 1,
+    "explanation": "The pair links a reason with its consequence."
+  },
+  {
+    "id": "l8q17",
+    "question": "यद्यपि…तथापि means:",
+    "options": [
+      "if…then",
+      "when…then",
+      "although…nevertheless",
+      "as…so"
+    ],
+    "answer": 2,
+    "explanation": "This is a concessive correlative construction."
+  },
+  {
+    "id": "l8q18",
+    "question": "What does इति often mark in reported speech?",
+    "options": [
+      "The end or boundary of quoted thought/words",
+      "A plural noun",
+      "The subject",
+      "A past tense"
+    ],
+    "answer": 0,
+    "explanation": "इति marks the quoted or reported expression."
+  },
+  {
+    "id": "l8q19",
+    "question": "In “सः … इति अमन्यत”, अमन्यत means:",
+    "options": [
+      "he went",
+      "he thought",
+      "he gave",
+      "he saw"
+    ],
+    "answer": 1,
+    "explanation": "अमन्यत is a form of मन्यते: he thought/considered."
+  },
+  {
+    "id": "l8q20",
+    "question": "Which is a reporting verb?",
+    "options": [
+      "मन्यते",
+      "नीलः",
+      "वनम्",
+      "तत्र"
+    ],
+    "answer": 0,
+    "explanation": "मन्यते means thinks or considers."
+  },
+  {
+    "id": "l8q21",
+    "question": "A pronoun antecedent should be identified using:",
+    "options": [
+      "proximity alone",
+      "agreement and context",
+      "alphabetical order",
+      "word length"
+    ],
+    "answer": 1,
+    "explanation": "Gender, number, case and discourse meaning all help resolve reference."
+  },
+  {
+    "id": "l8q22",
+    "question": "तस्य most commonly means:",
+    "options": [
+      "to him",
+      "by him",
+      "of him / his",
+      "in him"
+    ],
+    "answer": 2,
+    "explanation": "तस्य is genitive or dative singular depending on context; commonly “his/of him”."
+  },
+  {
+    "id": "l8q23",
+    "question": "तेन can mean, depending on context:",
+    "options": [
+      "by/with that or him",
+      "to those",
+      "of these",
+      "from where"
+    ],
+    "answer": 0,
+    "explanation": "तेन is instrumental singular and its referent depends on context."
+  },
+  {
+    "id": "l8q24",
+    "question": "इव signals:",
+    "options": [
+      "negation",
+      "comparison",
+      "purpose",
+      "condition"
+    ],
+    "answer": 1,
+    "explanation": "इव means “like/as” and introduces comparison."
+  },
+  {
+    "id": "l8q25",
+    "question": "In चन्द्र इव मुखम्, the comparison is:",
+    "options": [
+      "face like the moon",
+      "moon in the face",
+      "face from the moon",
+      "moon sees the face"
+    ],
+    "answer": 0,
+    "explanation": "इव compares the face with the moon."
+  },
+  {
+    "id": "l8q26",
+    "question": "A good anvaya should:",
+    "options": [
+      "remove subordinate clauses",
+      "make grammatical relations clear",
+      "change the tense",
+      "omit repeated words"
+    ],
+    "answer": 1,
+    "explanation": "Anvaya rearranges words for clarity without changing relationships or meaning."
+  },
+  {
+    "id": "l8q27",
+    "question": "A natural translation should preserve:",
+    "options": [
+      "only the nouns",
+      "agency, tense, negation and clause relations",
+      "only the main verb",
+      "word order exactly"
+    ],
+    "answer": 1,
+    "explanation": "These grammatical features carry essential meaning."
+  },
+  {
+    "id": "l8q28",
+    "question": "Instrumental with कारणार्थ often indicates:",
+    "options": [
+      "cause or means",
+      "direct object",
+      "possession",
+      "destination"
+    ],
+    "answer": 0,
+    "explanation": "An instrumental may express cause or means, depending on context."
+  },
+  {
+    "id": "l8q29",
+    "question": "In प्रजाहिते रतः, रतः means:",
+    "options": [
+      "devoted/engaged",
+      "destroyed",
+      "forgotten",
+      "sent"
+    ],
+    "answer": 0,
+    "explanation": "रतः is a participial adjective meaning engaged or devoted."
+  },
+  {
+    "id": "l8q30",
+    "question": "हस्तलिखितानि ग्रन्थानि: हस्तलिखितानि agrees with ग्रन्थानि in:",
+    "options": [
+      "gender, number and case",
+      "person and tense",
+      "voice only",
+      "nothing"
+    ],
+    "answer": 0,
+    "explanation": "The adjective-like participle agrees with the neuter nominative/accusative plural noun."
+  },
+  {
+    "id": "l8q31",
+    "question": "अध्ययनार्थम् means:",
+    "options": [
+      "because of study",
+      "for the purpose of study",
+      "after studying",
+      "without study"
+    ],
+    "answer": 1,
+    "explanation": "अर्थम् compounds express purpose: for the sake/purpose of study."
+  },
+  {
+    "id": "l8q32",
+    "question": "छात्रेभ्यः is:",
+    "options": [
+      "dative plural",
+      "instrumental singular",
+      "genitive plural",
+      "nominative plural"
+    ],
+    "answer": 0,
+    "explanation": "The ending -ेभ्यः can mark dative or ablative plural; here “to the students”."
+  },
+  {
+    "id": "l8q33",
+    "question": "दृष्ट्वा in a narrative usually signals:",
+    "options": [
+      "an action prior to the main verb",
+      "a future command",
+      "a passive agent",
+      "a comparison"
+    ],
+    "answer": 0,
+    "explanation": "The absolutive commonly links a prior action to the main finite verb."
+  },
+  {
+    "id": "l8q34",
+    "question": "A participial phrase should be attached to:",
+    "options": [
+      "the noun or action its form and meaning support",
+      "the nearest punctuation mark",
+      "every noun in the sentence",
+      "the final word"
+    ],
+    "answer": 0,
+    "explanation": "Agreement and semantic fit determine its relationship."
+  },
+  {
+    "id": "l8q35",
+    "question": "What is the best way to handle an unfamiliar compound?",
+    "options": [
+      "Guess from the first member",
+      "Identify members and test a vigraha in context",
+      "Skip the whole sentence",
+      "Treat it as a verb"
+    ],
+    "answer": 1,
+    "explanation": "Analyse its members and relationship, then check the clause context."
+  },
+  {
+    "id": "l8q36",
+    "question": "A narrative reference chain helps track:",
+    "options": [
+      "pronouns and their antecedents",
+      "only verb endings",
+      "metre",
+      "sandhi rules alone"
+    ],
+    "answer": 0,
+    "explanation": "Reference tracking maintains continuity across sentences."
+  },
+  {
+    "id": "l8q37",
+    "question": "Which pair expresses “as…so”?",
+    "options": [
+      "यथा…तथा",
+      "यदा…तदा",
+      "यतः…ततः",
+      "यद्यपि…तथापि"
+    ],
+    "answer": 0,
+    "explanation": "यथा…तथा expresses correspondence: as…so."
+  },
+  {
+    "id": "l8q38",
+    "question": "In a passive construction, the agent may appear in:",
+    "options": [
+      "instrumental",
+      "locative only",
+      "vocative",
+      "ablative only"
+    ],
+    "answer": 0,
+    "explanation": "The instrumental commonly marks the agent in Sanskrit passive constructions."
+  },
+  {
+    "id": "l8q39",
+    "question": "The best translation workflow is:",
+    "options": [
+      "natural English first without parsing",
+      "parse, make anvaya, draft literal meaning, then natural translation",
+      "replace every word with a dictionary meaning",
+      "omit compounds"
+    ],
+    "answer": 1,
+    "explanation": "A staged workflow protects grammatical accuracy and produces fluent English."
+  },
+  {
+    "id": "l8q40",
+    "question": "When the context does not support a compound analysis, you should:",
+    "options": [
+      "force the first interpretation",
+      "reconsider the vigraha and clause role",
+      "ignore the ending",
+      "change the text"
+    ],
+    "answer": 1,
+    "explanation": "Compound interpretation must fit the syntax and meaning of the passage."
+  }
+]
