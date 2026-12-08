@@ -31,3 +31,38 @@
 .workspace-stage.source-learning-section{max-width:none;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ink)}
 .workspace-stage.level2-section,.workspace-stage.level3-section,.workspace-stage.level4-section,.workspace-stage.level5-section,.workspace-stage.level6-section,.workspace-stage.level7-section{padding:0!important;margin:0!important;max-width:none!important;background:transparent!important;scroll-margin-top:68px}
 .workspace-stage.source-learning-section{scroll-margin-top:68px}
+
+/* Contrast repair: legacy lesson cards sometimes keep light surfaces while the
+   shared Upanishad theme switches inherited text to light colours. Keep text
+   dark and legible inside these intentionally light phonetics/reference cards. */
+:root.dark .phonetics-sound-card,
+:root.dark .phonetics-stop-row,
+:root.dark .phonetics-vowel-grid,
+:root.dark .phonetics-stop-table {
+  --ink:#263d3a;
+  --muted:#5f6b63;
+  color:#263d3a;
+}
+:root.dark .phonetics-sound-card,
+:root.dark .phonetics-stop-row {
+  background:#fffdf8;
+  border-color:#e3ddd1;
+}
+:root.dark .phonetics-deva { color:#245b49 !important; opacity:1 !important; }
+:root.dark .phonetics-stop-row strong,
+:root.dark .phonetics-stop-row p,
+:root.dark .phonetics-sound-card span { color:#263d3a !important; opacity:1 !important; }
+:root.dark .phonetics-stop-row small,
+:root.dark .phonetics-sound-card small { color:#5f6b63 !important; opacity:1 !important; }
+:root.dark .phonetics-stop-row h5,
+:root.dark .phonetics-sound-card h5 { color:#263d3a !important; }
+
+/* Apply the same safeguard to other legacy light cards in dark mode. */
+:root.dark .workspace-tab-panel :is(.lesson-content,.l2-lesson-card,.l3-lesson-card,.l4-lesson-card,.l5-lesson-card,.l6-lesson-card,.l7-lesson-card,.quiz-card,.passage-reader,.l7-passage-card,.source-quiz-card,.source-grammar-candidate,.paradigm-table-wrap) {
+  --ink:#263d3a;
+  --muted:#5f6b63;
+  color:#263d3a;
+}
+:root.dark .workspace-tab-panel :is(.lesson-content,.l2-lesson-card,.l3-lesson-card,.l4-lesson-card,.l5-lesson-card,.l6-lesson-card,.l7-lesson-card,.quiz-card,.passage-reader,.l7-passage-card,.source-quiz-card,.source-grammar-candidate) :is(h1,h2,h3,h4,h5,p,li,small,label,strong,span) {
+  text-shadow:none;
+}
