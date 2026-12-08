@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A home for learning Sanskrit and studying the principal Upanishads and Vishnu Sahasranama.">
+<title>Sanskrit Study Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d1d1f;--muted:#77736c;--paper:#f7f3ea;--card:#fffdf8;--line:rgba(60,40,10,.12);--accent:#bf5a1f;--accent2:#bf5a1f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Roboto,Arial,sans-serif;line-height:1.6}
+header{padding:clamp(2.5rem,8vw,6rem) 1.25rem 3rem;text-align:center;background:radial-gradient(ellipse at top,#f1e6d5 0%,var(--paper) 68%)}
+.kicker{letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-size:.75rem;font-weight:700}
+h1{font-family:'Noto Serif Devanagari',serif;font-size:clamp(2rem,6vw,3.7rem);line-height:1.25;margin:.6rem 0;color:#3b2a20}
+header p{max-width:680px;margin:1rem auto;color:var(--muted);font-size:1.05rem}
+main{max-width:1050px;margin:-.5rem auto 4rem;padding:0 1.25rem}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(1.25rem,4vw,2rem);box-shadow:0 8px 28px #26190c0a;display:flex;flex-direction:column;min-height:330px}
+.symbol{font-size:2rem;margin-bottom:.8rem}.card h2{font-family:'Noto Serif Devanagari',serif;font-size:1.55rem;margin:0 0 .65rem}.card p{color:var(--muted);margin:.25rem 0 1.25rem}.meta{font-size:.88rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+a.go{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;text-decoration:none;background:var(--accent2);color:white;padding:.8rem 1.1rem;border-radius:999px;font-weight:700;margin-top:1rem}
+.card:nth-child(2) a.go{background:var(--accent)}a.go:hover{filter:brightness(1.08)}a:focus-visible{outline:3px solid #d29b48;outline-offset:3px}
+footer{text-align:center;color:var(--muted);font-size:.88rem;padding:1rem 1.25rem 2.5rem}
+@media(max-width:680px){.cards{grid-template-columns:1fr}.card{min-height:0}}
+</style>
+</head>
+<body>
+<header>
+<div class="kicker">A Sanskrit learning and study space</div>
+<h1>Sanskrit Study Hub<br><span lang="sa">संस्कृताध्ययनम्</span></h1>
+<p>Learn to read and understand Sanskrit step by step, then explore the wisdom and language of the Upanishads and the Vishnu Sahasranāma.</p>
+</header>
+<main>
+<section class="cards" aria-label="Study areas">
+<article class="card">
+<div class="symbol" aria-hidden="true">अ</div>
+<h2>Sanskrit Learning</h2>
+<p>Start as a beginner and progress through ten levels, then practise directly with source-linked Upanishad, Gītā, Rudram and Viṣṇu Sahasranāma passages.</p>
+<div class="meta">Interactive lessons · Source-based reading lab · Vocabulary quizzes</div>
+<a class="go" href="./sanskrit-learning/">Open Sanskrit Learning →</a>
+</article>
+<article class="card">
+<div class="symbol" aria-hidden="true">ॐ</div>
+<h2>Upanishads &amp; Companion Texts</h2>
+<p>Study the principal Upanishads and companion material in the dedicated text workspace, including the Vishnu Sahasranāma.</p>
+<div class="meta">Standalone text reference · Sanskrit study workspace</div>
+<a class="go" href="./upanishads/">Open Upanishads →</a>
+</article>
+</section>
+</main>
+<footer>A connected Sanskrit learning and source-text study environment.</footer>
+</body>
+</html>
