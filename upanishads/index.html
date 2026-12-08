@@ -44,7 +44,7 @@ nav.pg{display:flex;justify-content:space-between;margin:1.6rem 0 .6rem}
 textarea,input{width:100%;background:var(--surface);color:var(--fg);border:.5px solid var(--line);border-radius:14px;padding:.8rem 1rem;font:16px var(--ui);outline:none;transition:.2s}
 textarea{min-height:110px}textarea:focus,input:focus{border-color:var(--acc);box-shadow:0 0 0 4px var(--acc-soft)}
 svg text{font-family:var(--dev);fill:var(--fg)}
-#hp{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-left:.5px solid var(--line);transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:30;padding:1rem 1.2rem 3rem;overflow:auto;box-shadow:-10px 0 40px rgba(0,0,0,.12)}#hp.open{transform:none}
+#hp{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);display:flex;flex-direction:column;min-height:0;background:color-mix(in srgb,var(--surface) 96%,transparent);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-left:.5px solid var(--line);transform:translateX(102%);transition:transform .35s cubic-bezier(.2,.8,.2,1);z-index:30;padding:1rem 1.2rem max(1rem,env(safe-area-inset-bottom));overflow:hidden;overscroll-behavior:contain;box-shadow:-10px 0 40px rgba(0,0,0,.12)}#hp.open{transform:none}#hp>button,#hp>.eyebrow,#hp>h3,#hp>#hq{flex:0 0 auto}#hr{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:0 .35rem .75rem 0;scrollbar-gutter:stable}html.word-explorer-open,html.word-explorer-open body{overflow:hidden!important;overscroll-behavior:none}
 .chip{display:inline-block;background:var(--surface2);border:.5px solid var(--line);border-radius:999px;padding:.12rem .65rem;margin:.15rem;font-size:13.5px;color:var(--fg2)}
 .legend{font-size:13px;color:var(--mut)}.legend span{display:inline-block;margin:.2rem .5rem}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
 .sec{margin:1rem 0}.sec h4{margin:.2rem 0 .35rem;color:var(--mut);font:600 11.5px var(--ui);letter-spacing:.1em;text-transform:uppercase}
@@ -186,7 +186,7 @@ input, textarea, select, button { max-width:100%; }
 <div class="row"><span>Vedic accents (svara)</span><span class="seg"><button data-s="1" onclick="setSv(1)">On</button><button data-s="0" onclick="setSv(0)">Off</button></span></div>
 <div class="row"><button class="lnk" onclick="openH();toggleMenu()">अ &nbsp;Word explorer</button></div></div>
 <main id="app"></main>
-<aside id="hp"><button class="icon" onclick="hp.classList.remove('open')" style="float:right">✕</button><div class="eyebrow">Śabda-vimarśa</div><h3 style="margin:.2rem 0 .8rem">Word Explorer</h3>
+<aside id="hp"><button class="icon" onclick="closeH()" style="float:right">✕</button><div class="eyebrow">Śabda-vimarśa</div><h3 style="margin:.2rem 0 .8rem">Word Explorer</h3>
 <input id="hq" class="dv" placeholder="Tap a word, or type देव / deva / god" oninput="hom(this.value)"><div id="hr"></div>
 </aside>
 <script>var LS;try{LS=window.localStorage;LS.setItem('_t','1');LS.removeItem('_t')}catch(e){LS={}}</script>
@@ -400,10 +400,10 @@ if(!g.length&&/[\u0900-\u097F]/.test(q)){/* sandhi token: find padapāṭha word
 if(best.length){r.innerHTML=`<p class="sut">✂ <b class="dv">${q}</b> is a sandhi-joined form. Sandhi-viccheda (split): <span class="dv">${best.map(x=>`<a href="#" onclick="pick('${x.f}');return false">${x.f}</a>`).join(' + ')}</span></p>`+card(best[0],best[0].f);return}}
 if(!g.length&&/[a-z]/i.test(q)){g=GR.filter(x=>[...(GLOSS[x.f]||[])].join(' ').toLowerCase().includes(q.toLowerCase())).slice(0,6);if(g.length){r.innerHTML=g.map(x=>card(x,x.f)).join('');return}}
 r.innerHTML=g.length?g.map(x=>card(x,q)).join(''):card(null,q)}
-function pick(w){w=w.replace(SVRE,'').replace(/[।॥]/g,'');document.querySelectorAll('.w').forEach(e=>e.classList.toggle('sel',e.textContent.replace(/[।॥]/g,'')===w));$('#hq').value=w;hom(w);hp.classList.add('open');hp.scrollTop=0}
-function openH(){hp.classList.toggle('open');$('#hq').focus()}
+function pick(w){w=w.replace(SVRE,'').replace(/[।॥]/g,'');document.querySelectorAll('.w').forEach(e=>e.classList.toggle('sel',e.textContent.replace(/[।॥]/g,'')===w));$('#hq').value=w;hom(w);openH();$('#hr').scrollTop=0}
+function openH(){if(!hp.classList.contains('open')){hp.classList.add('open');document.documentElement.classList.add('word-explorer-open')}$('#hq').focus()}function closeH(){hp.classList.remove('open');document.documentElement.classList.remove('word-explorer-open')}
 
-addEventListener('keydown',e=>{if(view==='home'||/TEXTAREA|INPUT/.test(e.target.tagName)||$('#nav').classList.contains('open'))return;if(e.key==='ArrowRight'&&n<cur().e)go(view,n+1);if(e.key==='ArrowLeft'&&n>cur().s)go(view,n-1);if(e.key==='Escape')$('#nav').classList.contains('open')?closeNav():$('#menu').classList.contains('open')?$('#menu').classList.remove('open'):hp.classList.contains('open')?hp.classList.remove('open'):home()});
+addEventListener('keydown',e=>{if(view==='home'||/TEXTAREA|INPUT/.test(e.target.tagName)||$('#nav').classList.contains('open'))return;if(e.key==='ArrowRight'&&n<cur().e)go(view,n+1);if(e.key==='ArrowLeft'&&n>cur().s)go(view,n-1);if(e.key==='Escape')$('#nav').classList.contains('open')?closeNav():$('#menu').classList.contains('open')?$('#menu').classList.remove('open'):hp.classList.contains('open')?closeH():home()});
 let tx;addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});addEventListener('touchend',e=>{if(view==='home'||hp.classList.contains('open')||$('#nav').classList.contains('open'))return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>80){if(d<0&&n<cur().e)go(view,n+1);if(d>0&&n>cur().s)go(view,n-1)}});
 buildGloss();addEventListener('hashchange',route);route();
 </script></body></html>

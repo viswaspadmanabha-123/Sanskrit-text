@@ -32,37 +32,41 @@
 .workspace-stage.level2-section,.workspace-stage.level3-section,.workspace-stage.level4-section,.workspace-stage.level5-section,.workspace-stage.level6-section,.workspace-stage.level7-section{padding:0!important;margin:0!important;max-width:none!important;background:transparent!important;scroll-margin-top:68px}
 .workspace-stage.source-learning-section{scroll-margin-top:68px}
 
-/* Contrast repair: legacy lesson cards sometimes keep light surfaces while the
-   shared Upanishad theme switches inherited text to light colours. Keep text
-   dark and legible inside these intentionally light phonetics/reference cards. */
-:root.dark .phonetics-sound-card,
-:root.dark .phonetics-stop-row,
-:root.dark .phonetics-vowel-grid,
-:root.dark .phonetics-stop-table {
-  --ink:#263d3a;
-  --muted:#5f6b63;
-  color:#263d3a;
+/* Contrast guard: legacy course cards keep pale surfaces in both themes.
+   Give their headings a fixed dark ink colour instead of inheriting the
+   light foreground used by the dark page background. */
+.workspace-tab-panel .level2-hero h2,
+.workspace-tab-panel .level3-hero h2,
+.workspace-tab-panel .level4-hero h2,
+.workspace-tab-panel .level5-hero h2,
+.workspace-tab-panel .level6-hero h2,
+.workspace-tab-panel .level7-hero h2 {
+  color:#263b32 !important;
+  opacity:1 !important;
+  -webkit-text-fill-color:#263b32 !important;
+  text-shadow:none !important;
 }
-:root.dark .phonetics-sound-card,
-:root.dark .phonetics-stop-row {
-  background:#fffdf8;
-  border-color:#e3ddd1;
+.workspace-tab-panel .level2-progress-card h3,
+.workspace-tab-panel .level3-progress-card h3,
+.workspace-tab-panel .level4-progress-card h3,
+.workspace-tab-panel .level5-progress-card h3,
+.workspace-tab-panel .level6-progress-card h3,
+.workspace-tab-panel .level7-progress-card h3,
+.workspace-tab-panel .l2-lesson-card h3,
+.workspace-tab-panel .l3-lesson-card h3,
+.workspace-tab-panel .l4-lesson-card h3,
+.workspace-tab-panel .l5-lesson-card h3,
+.workspace-tab-panel .l6-lesson-card h3,
+.workspace-tab-panel .l7-lesson-card h3 {
+  color:var(--ink) !important;
+  opacity:1 !important;
+  -webkit-text-fill-color:var(--ink) !important;
 }
-:root.dark .phonetics-deva { color:#245b49 !important; opacity:1 !important; }
-:root.dark .phonetics-stop-row strong,
-:root.dark .phonetics-stop-row p,
-:root.dark .phonetics-sound-card span { color:#263d3a !important; opacity:1 !important; }
-:root.dark .phonetics-stop-row small,
-:root.dark .phonetics-sound-card small { color:#5f6b63 !important; opacity:1 !important; }
-:root.dark .phonetics-stop-row h5,
-:root.dark .phonetics-sound-card h5 { color:#263d3a !important; }
-
-/* Apply the same safeguard to other legacy light cards in dark mode. */
-:root.dark .workspace-tab-panel :is(.lesson-content,.l2-lesson-card,.l3-lesson-card,.l4-lesson-card,.l5-lesson-card,.l6-lesson-card,.l7-lesson-card,.quiz-card,.passage-reader,.l7-passage-card,.source-quiz-card,.source-grammar-candidate,.paradigm-table-wrap) {
-  --ink:#263d3a;
-  --muted:#5f6b63;
-  color:#263d3a;
-}
-:root.dark .workspace-tab-panel :is(.lesson-content,.l2-lesson-card,.l3-lesson-card,.l4-lesson-card,.l5-lesson-card,.l6-lesson-card,.l7-lesson-card,.quiz-card,.passage-reader,.l7-passage-card,.source-quiz-card,.source-grammar-candidate) :is(h1,h2,h3,h4,h5,p,li,small,label,strong,span) {
-  text-shadow:none;
+.workspace-tab-panel .level2-hero .level2-symbol,
+.workspace-tab-panel .level3-hero .level3-symbol,
+.workspace-tab-panel .level4-hero .level4-symbol,
+.workspace-tab-panel .level5-hero .level5-symbol,
+.workspace-tab-panel .level6-hero .level6-symbol,
+.workspace-tab-panel .level7-hero .level7-symbol {
+  color:#245b49;
 }
