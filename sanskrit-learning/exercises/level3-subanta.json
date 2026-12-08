@@ -478,5 +478,65 @@
     ],
     "answer": 1,
     "explanation": "षष्ठी/genitive expresses relation or possession."
+  },
+  {
+    "id": "l3-extra-q1",
+    "question": "रामेण in सीता रामेण सह गच्छति is which case?",
+    "options": [
+      "Instrumental",
+      "Accusative",
+      "Dative",
+      "Locative"
+    ],
+    "answer": 0,
+    "explanation": "रामेण is instrumental singular; सह takes the instrumental."
+  },
+  {
+    "id": "l3-extra-q2",
+    "question": "बालकाय most naturally marks which role?",
+    "options": [
+      "Recipient",
+      "Agent",
+      "Location",
+      "Possessor"
+    ],
+    "answer": 0,
+    "explanation": "The dative marks the recipient here."
+  },
+  {
+    "id": "l3-extra-q3",
+    "question": "Which is the feminine pronoun “she”?",
+    "options": [
+      "सा",
+      "सः",
+      "तत्",
+      "अहम्"
+    ],
+    "answer": 0,
+    "explanation": "सा is feminine nominative singular."
+  },
+  {
+    "id": "l3-extra-q4",
+    "question": "Which form means “I read”?",
+    "options": [
+      "पठामि",
+      "पठसि",
+      "पठति",
+      "पठन्ति"
+    ],
+    "answer": 0,
+    "explanation": "पठामि is first-person singular."
+  },
+  {
+    "id": "l3-extra-q5",
+    "question": "Why inspect noun endings?",
+    "options": [
+      "They show grammatical relationships",
+      "They always show tense",
+      "They replace verbs",
+      "They show punctuation only"
+    ],
+    "answer": 0,
+    "explanation": "Case endings help identify grammatical relationships."
   }
 ]

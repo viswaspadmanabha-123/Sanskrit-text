@@ -1,0 +1,1233 @@
+{
+  "source": "Curated extracts from public-domain / openly accessible Sanskrit text editions for language study. Each entry records its source and edition link; variants should be checked against the linked edition.",
+  "catalog": [
+    {
+      "id": "kalidasa-meghaduta",
+      "title": "मेघदूतम्",
+      "title_en": "Meghadūta · Kālidāsa",
+      "veda": "classical-kavya",
+      "structure": "Pūrvamegha · selected verses 1.1–1.4",
+      "status": "selected study passages",
+      "mantras": [
+        {
+          "ref": "Pūrvamegha 1.1",
+          "sa": "कश्चित् कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः\nशापेनास्तङ्गमितमहिमा वर्षभोग्येण भर्तुः ।\nयक्षश्चक्रे जनकतनयास्नानपुण्योदकेषु\nस्निग्धच्छायातरुषु वसतिं रामगिर्याश्रमेषु ॥",
+          "iast": "kaścit kāntāvirahaguruṇā svādhikārāt pramattaḥ\nśāpenāstaṅgamitamahimā varṣabhogyeṇa bhartuḥ |\nyakṣaś cakre janakatanayāsnānapuṇyodakeṣu\nsnigdhacchāyātaruṣu vasatiṃ rāmagiryāśrameṣu ||",
+          "translation": "A certain yakṣa, negligent in his duty because of the weight of separation from his beloved, had his splendour diminished by his lord's curse, which was to be endured for a year. He made his dwelling in the hermitages of Rāmagiri, among trees with pleasant shade and waters made sacred by the bathing of Janaka's daughter.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "कश्चित्",
+              "g": "a certain one; nominative singular masculine"
+            },
+            {
+              "w": "कान्ताविरहगुरुणा",
+              "g": "by the heaviness of separation from his beloved; instrumental singular"
+            },
+            {
+              "w": "स्वाधिकारात्",
+              "g": "from his own duty / charge; ablative singular"
+            },
+            {
+              "w": "प्रमत्तः",
+              "g": "negligent, heedless; past passive participle, nominative singular"
+            },
+            {
+              "w": "शापेन",
+              "g": "by a curse; instrumental singular"
+            },
+            {
+              "w": "अस्तङ्गमितमहिमा",
+              "g": "whose glory had been brought low; compound"
+            },
+            {
+              "w": "वर्षभोग्येण",
+              "g": "to be endured for a year; instrumental singular agreeing with शापेन"
+            },
+            {
+              "w": "भर्तुः",
+              "g": "of the lord / master; genitive singular"
+            },
+            {
+              "w": "यक्षः",
+              "g": "yakṣa; nominative singular"
+            },
+            {
+              "w": "वसतिम्",
+              "g": "dwelling; accusative singular"
+            },
+            {
+              "w": "रामगिर्याश्रमेषु",
+              "g": "in the hermitages of Rāmagiri; locative plural"
+            }
+          ],
+          "anvaya": "कश्चित् यक्षः कान्ताविरहगुरुणा स्वाधिकारात् प्रमत्तः, भर्तुः वर्षभोग्येण शापेन अस्तङ्गमितमहिमा, रामगिर्याश्रमेषु वसतिं चक्रे।",
+          "anvayartha": "A certain yakṣa, negligent in his duty because of the weight of separation from his beloved, had his splendour diminished by his lord's curse, which was to be endured for a year. He made his dwelling in the hermitages of Rāmagiri, among trees with pleasant shade and waters made sacred by the bathing of Janaka's daughter.",
+          "grammar": [
+            [
+              "कश्चित् यक्षः",
+              "The main subject is कश्चित् यक्षः; the adjective कश्चित् agrees with यक्षः."
+            ],
+            [
+              "कान्ताविरहगुरुणा",
+              "Instrumental singular; expresses the cause or burden associated with the yakṣa's negligence."
+            ],
+            [
+              "स्वाधिकारात् प्रमत्तः",
+              "प्रमत्तः is a participial adjective; स्वाधिकारात् is an ablative complement."
+            ],
+            [
+              "शापेन ... वर्षभोग्येण",
+              "Instrumental phrase describing the curse; वर्षभोग्येण agrees with शापेन."
+            ],
+            [
+              "यक्षः ... वसतिं चक्रे",
+              "The main verbal expression is वसतिं चक्रे, literally 'made a dwelling'."
+            ],
+            [
+              "रामगिर्याश्रमेषु",
+              "Locative plural indicating the place of residence."
+            ]
+          ],
+          "source_note": "Kālidāsa, Meghadūta, Pūrvamegha 1.1. Text transcription: Sanskrit Documents.",
+          "source_url": "https://sanskritdocuments.org/doc_z_misc_major_works/meghanew.html"
+        },
+        {
+          "ref": "Pūrvamegha 1.2",
+          "sa": "तस्मिन्नद्रौ कतिचिदबलाविप्रयुक्तः स कामी\nनीत्वा मासान् कनकवलयभ्रंशरिक्तप्रकोष्ठः ।\nआषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं\nवप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥",
+          "iast": "tasminn adrau katicid abalāviprayuktaḥ sa kāmī\nnītvā māsān kanakavalayabhraṃśariktaprakoṣṭhaḥ |\nāṣāḍhasya prathamadivase megham āśliṣṭasānuṃ\nvaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||",
+          "translation": "On that mountain, the lovesick yakṣa, separated from his wife for some months and with his wrist empty because his golden bracelet had slipped away, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, looking like an elephant playfully rubbing against an embankment.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "तस्मिन् अद्रौ",
+              "g": "on that mountain; locative singular"
+            },
+            {
+              "w": "अबलाविप्रयुक्तः",
+              "g": "separated from his wife; nominative singular masculine"
+            },
+            {
+              "w": "कामी",
+              "g": "the lovesick one; nominative singular"
+            },
+            {
+              "w": "नीत्वा",
+              "g": "having spent / passed; absolutive"
+            },
+            {
+              "w": "मासान्",
+              "g": "months; accusative plural"
+            },
+            {
+              "w": "कनकवलयभ्रंशरिक्तप्रकोष्ठः",
+              "g": "whose wrist was empty due to the loss of a golden bracelet; compound"
+            },
+            {
+              "w": "आषाढस्य प्रथमदिवसे",
+              "g": "on the first day of Āṣāḍha; locative expression"
+            },
+            {
+              "w": "मेघम्",
+              "g": "cloud; accusative singular"
+            },
+            {
+              "w": "ददर्श",
+              "g": "saw; perfect, third person singular"
+            }
+          ],
+          "anvaya": "तस्मिन् अद्रौ स कामी अबलाविप्रयुक्तः कतिचित् मासान् नीत्वा, कनकवलयभ्रंशरिक्तप्रकोष्ठः, आषाढस्य प्रथमदिवसे मेघम् ददर्श।",
+          "anvayartha": "On that mountain, the lovesick yakṣa, separated from his wife for some months and with his wrist empty because his golden bracelet had slipped away, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, looking like an elephant playfully rubbing against an embankment.",
+          "grammar": [
+            [
+              "स कामी",
+              "Subject of ददर्श; सः is represented by स before क."
+            ],
+            [
+              "नीत्वा मासान्",
+              "क्त्वान्त absolutive नीत्वा relates the preceding period of separation to the main action."
+            ],
+            [
+              "मेघम् ... ददर्श",
+              "Accusative object followed by the finite verb ददर्श."
+            ],
+            [
+              "आषाढस्य प्रथमदिवसे",
+              "Locative time expression: 'on the first day of Āṣāḍha'."
+            ],
+            [
+              "अबलाविप्रयुक्तः",
+              "Past passive participial adjective describing the yakṣa."
+            ]
+          ],
+          "source_note": "Kālidāsa, Meghadūta, Pūrvamegha 1.2. Text transcription: Sanskrit Documents.",
+          "source_url": "https://sanskritdocuments.org/doc_z_misc_major_works/meghanew.html"
+        },
+        {
+          "ref": "Pūrvamegha 1.3",
+          "sa": "",
+          "iast": "tasya sthitvā katham api puraḥ ketakādhānahetor\nantarbāṣpaś ciram anucaro rājarājasya dadhyau |\nmeghāloke bhavati sukhino 'py anyathāvṛtti cetaḥ\nkaṇṭhāśleṣapraṇayini jane kiṃ punar dūrasaṃsthe ||",
+          "translation": "Having somehow stood before the cloud, the servant of the Lord of the Yakṣas pondered for a long time, holding back tears. At the sight of a cloud even the mind of the happy changes; how much more so when one’s beloved, eager for an embrace, is far away.",
+          "speaker": "Narrator",
+          "pada": [
+            {
+              "w": "tasya",
+              "g": "of him / his (genitive singular)"
+            },
+            {
+              "w": "sthitvā",
+              "g": "having stood (absolutive)"
+            },
+            {
+              "w": "anucaraḥ",
+              "g": "attendant (nominative singular)"
+            },
+            {
+              "w": "dadhyau",
+              "g": "pondered (perfect, third singular)"
+            },
+            {
+              "w": "meghāloke",
+              "g": "at the sight of a cloud (locative compound)"
+            },
+            {
+              "w": "cetaḥ",
+              "g": "mind (neuter)"
+            },
+            {
+              "w": "dūrasaṃsthe",
+              "g": "being far away (locative)"
+            }
+          ],
+          "anvaya": "saḥ tasya puraḥ sthitvā ciram dadhyau; meghāloke sukhinaḥ api cetaḥ anyathāvṛtti bhavati; dūrasaṃsthe jane kiṃ punaḥ.",
+          "anvayartha": "He stood before it and pondered; at the sight of a cloud even a happy person’s mind changes, how much more when the beloved is far away.",
+          "grammar": [
+            "sthitvā is an absolutive, not a finite verb.",
+            "dadhyau is a perfect form, third-person singular.",
+            "meghāloke is locative singular.",
+            "dūrasaṃsthe jane is a locative expression."
+          ],
+          "source_note": "IAST transcription from GRETIL; source text is a classical verse. Interpretive translation is a teaching rendering.",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+        },
+        {
+          "ref": "Pūrvamegha 1.4",
+          "sa": "",
+          "iast": "pratyāsanne nabhasi dayitājīvitālambanārthī\njīmūtena svakuśalamayīṃ hārayiṣyan pravṛttim |\nsa pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya tasmai\nprītaḥ prītipramukhavacanaṃ svāgataṃ vyājahāra ||",
+          "translation": "When the sky had drawn near, wishing to send through the cloud news that would sustain his beloved’s life, he gladly welcomed it with words beginning in affection, after preparing an offering of fresh kuṭaja flowers.",
+          "speaker": "Narrator",
+          "pada": [
+            {
+              "w": "pratyāsanne",
+              "g": "having drawn near (locative)"
+            },
+            {
+              "w": "nabhasi",
+              "g": "in the sky (locative singular)"
+            },
+            {
+              "w": "dayitā",
+              "g": "beloved (feminine)"
+            },
+            {
+              "w": "jīmūtena",
+              "g": "by/through the cloud (instrumental singular)"
+            },
+            {
+              "w": "hārayiṣyan",
+              "g": "intending to cause to be conveyed (future active participle)"
+            },
+            {
+              "w": "pravṛttim",
+              "g": "news / report (accusative singular)"
+            },
+            {
+              "w": "vyājahāra",
+              "g": "spoke / uttered (perfect, third singular)"
+            }
+          ],
+          "anvaya": "nabhasi pratyāsanne saḥ dayitājīvitālambanārthī jīmūtena svakuśalamayīṃ pravṛttim hārayiṣyan tasmai pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya prītaḥ svāgataṃ vyājahāra.",
+          "anvayartha": "As the sky drew near, wishing to send news through the cloud for his beloved’s sustenance, he gladly welcomed it with an offering of fresh kuṭaja flowers.",
+          "grammar": [
+            "pratyāsanne nabhasi is locative absolute-like framing.",
+            "hārayiṣyan is a future active participle, agreeing with the masculine subject.",
+            "pravṛttim is accusative singular, object of the causative sense.",
+            "vyājahāra is perfect, third-person singular."
+          ],
+          "source_note": "IAST transcription from GRETIL; source text is a classical verse. Interpretive translation is a teaching rendering.",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+        }
+      ]
+    },
+    {
+      "id": "kalidasa-shakuntala",
+      "title": "अभिज्ञानशाकुन्तलम्",
+      "title_en": "Abhijñānaśākuntalam · Kālidāsa",
+      "veda": "classical-drama",
+      "structure": "Act 1 · selected verse 11",
+      "status": "selected study passage",
+      "mantras": [
+        {
+          "ref": "Act 1, verse 11",
+          "sa": "तत्साधुकृतसन्धानं प्रतिसंहर सायकम् ।\nआर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥",
+          "iast": "tat sādhukṛtasaṃdhānaṃ pratisaṃhara sāyakam |\nārtatrāṇāya vaḥ śastraṃ na prahartum anāgasi ||",
+          "translation": "Therefore, withdraw the arrow that has been carefully fitted to the bow. Your weapon is meant to protect the distressed, not to strike the guiltless.",
+          "speaker": "वैखानसः (hermit speaking to Duṣyanta)",
+          "pada": [
+            {
+              "w": "तत्",
+              "g": "therefore / then; discourse connector"
+            },
+            {
+              "w": "साधुकृतसन्धानम्",
+              "g": "well-fitted / carefully prepared; compound adjective"
+            },
+            {
+              "w": "प्रतिसंहर",
+              "g": "withdraw; imperative, second person singular"
+            },
+            {
+              "w": "सायकम्",
+              "g": "arrow; accusative singular"
+            },
+            {
+              "w": "आर्तत्राणाय",
+              "g": "for the protection of the distressed; dative singular"
+            },
+            {
+              "w": "वः",
+              "g": "your / for you; enclitic pronoun"
+            },
+            {
+              "w": "शस्त्रम्",
+              "g": "weapon; nominative singular neuter"
+            },
+            {
+              "w": "प्रहर्तुम्",
+              "g": "to strike; infinitive"
+            },
+            {
+              "w": "अनागसि",
+              "g": "on the guiltless / one who is not at fault; locative singular"
+            }
+          ],
+          "anvaya": "तत् साधुकृतसन्धानं सायकं प्रतिसंहर। वः शस्त्रं आर्तत्राणाय, अनागसि प्रहर्तुं न (अस्ति)।",
+          "anvayartha": "Therefore, withdraw the arrow that has been carefully fitted to the bow. Your weapon is meant to protect the distressed, not to strike the guiltless.",
+          "grammar": [
+            [
+              "प्रतिसंहर",
+              "लोट्, मध्यमपुरुष, एकवचन; an imperative command."
+            ],
+            [
+              "सायकम्",
+              "Accusative object of प्रतिसंहर."
+            ],
+            [
+              "आर्तत्राणाय",
+              "Dative of purpose: 'for the protection of those in distress'."
+            ],
+            [
+              "प्रहर्तुम्",
+              "तुमुनन्त infinitive expressing the action that the weapon is not intended to perform."
+            ],
+            [
+              "न ... प्रहर्तुम्",
+              "Negation applies to the infinitive construction."
+            ]
+          ],
+          "source_note": "Kālidāsa, Abhijñānaśākuntalam, Act 1, verse 11. Text transcription: Sanskrit Documents.",
+          "source_url": "https://sanskritdocuments.org/doc_z_misc_major_works/shaakuntala.html"
+        }
+      ]
+    },
+    {
+      "id": "bhasa-svapnavasavadatta",
+      "title": "स्वप्नवासवदत्तम्",
+      "title_en": "Svapnavāsavadattam · Bhāsa",
+      "veda": "classical-drama",
+      "structure": "Act 1 · passage BhSv_1.12",
+      "status": "selected study passage · IAST only",
+      "mantras": [
+        {
+          "ref": "Act 1, passage BhSv_1.12",
+          "sa": "",
+          "iast": "visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ |\nbhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ dhūmo hi bahvāśrayaḥ ||",
+          "translation": "The deer move about without fear; the trees, reassured by the place, are richly laden with flowers and fruits, all protected by compassion. The cattle herds are mostly tawny; the directions show no cultivated fields; and the smoke is unmistakably supported by many fires. These are signs of a hermitage.",
+          "speaker": "ब्रह्मचारी (brahmacārin)",
+          "pada": [
+            {
+              "w": "visrabdham",
+              "g": "confidently, without fear"
+            },
+            {
+              "w": "hariṇaḥ",
+              "g": "deer; nominative plural"
+            },
+            {
+              "w": "acakitāḥ",
+              "g": "unafraid; nominative plural"
+            },
+            {
+              "w": "vṛkṣāḥ",
+              "g": "trees; nominative plural"
+            },
+            {
+              "w": "puṣpaphalaiḥ",
+              "g": "with flowers and fruits; instrumental plural"
+            },
+            {
+              "w": "samṛddhaviṭapāḥ",
+              "g": "having richly flourishing branches; nominative plural"
+            },
+            {
+              "w": "dayārakṣitāḥ",
+              "g": "protected by compassion; nominative plural"
+            },
+            {
+              "w": "gokuladhanāni",
+              "g": "whose wealth is cattle herds; neuter plural compound"
+            },
+            {
+              "w": "akṣetravatyaḥ diśaḥ",
+              "g": "directions without fields; nominative plural feminine"
+            },
+            {
+              "w": "dhūmaḥ",
+              "g": "smoke; nominative singular"
+            }
+          ],
+          "anvaya": "Visrabdhaṃ hariṇaḥ caranti; deśāgatapratyayāḥ vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ (santi); sarve dayārakṣitāḥ. Gokuladhanāni bhūyiṣṭhaṃ kapilāni; diśaḥ akṣetravatyaḥ; idaṃ dhūmaḥ hi bahvāśrayaḥ.",
+          "anvayartha": "The deer move about without fear; the trees, reassured by the place, are richly laden with flowers and fruits, all protected by compassion. The cattle herds are mostly tawny; the directions show no cultivated fields; and the smoke is unmistakably supported by many fires. These are signs of a hermitage.",
+          "grammar": [
+            [
+              "hariṇāḥ ... caranti",
+              "The passage opens with a plural subject and finite verb: 'deer move about'."
+            ],
+            [
+              "vṛkṣāḥ ... samṛddhaviṭapāḥ",
+              "Nominative plural agreement between the trees and their descriptive compound."
+            ],
+            [
+              "puṣpaphalaiḥ",
+              "Instrumental plural associated with abundance / flourishing."
+            ],
+            [
+              "dayārakṣitāḥ",
+              "Past passive participle in nominative plural, describing the trees / surroundings."
+            ],
+            [
+              "diśaḥ",
+              "Feminine nominative plural; the following adjective akṣetravatyaḥ agrees with it."
+            ],
+            [
+              "धूमो हि बह्वाश्रयः",
+              "The final clause uses smoke as evidence of many inhabited hermitage fires."
+            ]
+          ],
+          "source_note": "Bhāsa, Svapnavāsavadattam, Act 1, passage BhSv_1.12. IAST transcription: GRETIL.",
+          "source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAsa-svapnavAsavadatta.htm"
+        }
+      ]
+    },
+    {
+      "id": "learner-graded-sanskrit",
+      "title": "अभ्यासगद्यांशाः",
+      "title_en": "Graded Sanskrit Practice · original learner compositions",
+      "veda": "learner-practice",
+      "structure": "Three short passages · beginner to intermediate",
+      "status": "Original teaching examples; not classical quotations",
+      "mantras": [
+        {
+          "ref": "Practice 1 · Simple sentence",
+          "sa": "बालकः पुस्तकं पठति।",
+          "iast": "bālakaḥ pustakaṃ paṭhati.",
+          "translation": "The boy reads a book.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "बालकः",
+              "g": "boy; masculine nominative singular, subject"
+            },
+            {
+              "w": "पुस्तकम्",
+              "g": "book; neuter accusative singular, object"
+            },
+            {
+              "w": "पठति",
+              "g": "reads; present, third person singular"
+            }
+          ],
+          "anvaya": "बालकः पुस्तकं पठति।",
+          "anvayartha": "The boy reads a book.",
+          "grammar": [
+            [
+              "बालकः",
+              "Nominative singular; subject of पठति."
+            ],
+            [
+              "पुस्तकम्",
+              "Accusative singular; object of पठति."
+            ],
+            [
+              "पठति",
+              "Present active, third-person singular."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        },
+        {
+          "ref": "Practice 2 · Location and action",
+          "sa": "बालिका उद्याने पुष्पाणि पश्यति।",
+          "iast": "bālikā udyāne puṣpāṇi paśyati.",
+          "translation": "The girl sees flowers in the garden.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "बालिका",
+              "g": "girl; feminine nominative singular, subject"
+            },
+            {
+              "w": "उद्याने",
+              "g": "in the garden; locative singular"
+            },
+            {
+              "w": "पुष्पाणि",
+              "g": "flowers; neuter accusative plural, object"
+            },
+            {
+              "w": "पश्यति",
+              "g": "sees; present, third person singular"
+            }
+          ],
+          "anvaya": "बालिका उद्याने पुष्पाणि पश्यति।",
+          "anvayartha": "The girl sees flowers in the garden.",
+          "grammar": [
+            [
+              "बालिका",
+              "Nominative singular feminine; subject."
+            ],
+            [
+              "उद्याने",
+              "Locative singular; location."
+            ],
+            [
+              "पुष्पाणि",
+              "Neuter accusative plural; object."
+            ],
+            [
+              "पश्यति",
+              "Present active, third-person singular."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        },
+        {
+          "ref": "Practice 3 · Two participants",
+          "sa": "द्वौ सखायौ उद्याने क्रीडतः।",
+          "iast": "dvau sakhāyau udyāne krīḍataḥ.",
+          "translation": "Two friends play in the garden.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "द्वौ",
+              "g": "two; masculine nominative dual"
+            },
+            {
+              "w": "सखायौ",
+              "g": "two friends; masculine nominative dual of सखि"
+            },
+            {
+              "w": "उद्याने",
+              "g": "in the garden; locative singular"
+            },
+            {
+              "w": "क्रीडतः",
+              "g": "play; present, third person dual"
+            }
+          ],
+          "anvaya": "द्वौ सखायौ उद्याने क्रीडतः।",
+          "anvayartha": "Two friends play in the garden.",
+          "grammar": [
+            [
+              "द्वौ सखायौ",
+              "Masculine nominative dual; subject of the sentence."
+            ],
+            [
+              "उद्याने",
+              "Locative singular; location."
+            ],
+            [
+              "क्रीडतः",
+              "Present active, third-person dual; agrees with the two-person subject."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        },
+        {
+          "ref": "Practice 4 · Dative and giving",
+          "sa": "गुरुः शिष्याय पुस्तकम् ददाति।",
+          "iast": "guruḥ śiṣyāya pustakam dadāti.",
+          "translation": "The teacher gives a book to the student.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "गुरुः",
+              "g": "teacher; masculine nominative singular, agent"
+            },
+            {
+              "w": "शिष्याय",
+              "g": "to the student; dative singular, recipient"
+            },
+            {
+              "w": "पुस्तकम्",
+              "g": "book; neuter accusative singular, object"
+            },
+            {
+              "w": "ददाति",
+              "g": "gives; present, third person singular"
+            }
+          ],
+          "anvaya": "गुरुः शिष्याय पुस्तकम् ददाति।",
+          "anvayartha": "The teacher gives a book to the student.",
+          "grammar": [
+            [
+              "गुरुः",
+              "Nominative singular; agent/subject."
+            ],
+            [
+              "शिष्याय",
+              "Dative singular; recipient."
+            ],
+            [
+              "पुस्तकम्",
+              "Accusative singular; thing given."
+            ],
+            [
+              "ददाति",
+              "Present active, third-person singular."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        },
+        {
+          "ref": "Practice 5 · Past action",
+          "sa": "बालकः उद्याने क्रीडितवान्।",
+          "iast": "bālakaḥ udyāne krīḍitavān.",
+          "translation": "The boy played in the garden.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "बालकः",
+              "g": "boy; masculine nominative singular, subject"
+            },
+            {
+              "w": "उद्याने",
+              "g": "in the garden; locative singular"
+            },
+            {
+              "w": "क्रीडितवान्",
+              "g": "played; perfect active participle, masculine nominative singular"
+            }
+          ],
+          "anvaya": "बालकः उद्याने क्रीडितवान्।",
+          "anvayartha": "The boy played in the garden.",
+          "grammar": [
+            [
+              "बालकः",
+              "Nominative singular; subject."
+            ],
+            [
+              "उद्याने",
+              "Locative singular; location."
+            ],
+            [
+              "क्रीडितवान्",
+              "Perfect active participle; agrees with masculine nominative singular बालकः and expresses completed past action."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        },
+        {
+          "ref": "Practice 6 · Subordinate clause",
+          "sa": "यदा वर्षा भवति तदा बालकाः गृहे तिष्ठन्ति।",
+          "iast": "yadā varṣā bhavati tadā bālakāḥ gṛhe tiṣṭhanti.",
+          "translation": "When it rains, the boys stay at home.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "यदा",
+              "g": "when; temporal conjunction"
+            },
+            {
+              "w": "वर्षा",
+              "g": "rain; feminine nominative singular, subject of भवति"
+            },
+            {
+              "w": "भवति",
+              "g": "occurs / is; present, third person singular"
+            },
+            {
+              "w": "तदा",
+              "g": "then; correlative adverb"
+            },
+            {
+              "w": "बालकाः",
+              "g": "boys; masculine nominative plural, subject of तिष्ठन्ति"
+            },
+            {
+              "w": "गृहे",
+              "g": "in the house; locative singular"
+            },
+            {
+              "w": "तिष्ठन्ति",
+              "g": "stay; present, third person plural"
+            }
+          ],
+          "anvaya": "यदा वर्षा भवति तदा बालकाः गृहे तिष्ठन्ति।",
+          "anvayartha": "When rain occurs, the boys stay in the house.",
+          "grammar": [
+            [
+              "यदा … तदा",
+              "Temporal correlative construction: when … then."
+            ],
+            [
+              "वर्षा भवति",
+              "वर्षा is nominative singular subject; भवति is third-person singular."
+            ],
+            [
+              "बालकाः",
+              "Masculine nominative plural; subject of तिष्ठन्ति."
+            ],
+            [
+              "गृहे",
+              "Locative singular; location."
+            ],
+            [
+              "तिष्ठन्ति",
+              "Present active, third-person plural."
+            ]
+          ],
+          "source_note": "Original learner-created practice sentence for the Sanskrit Study Hub. It is not a quotation from a classical text."
+        }
+      ]
+    },
+    {
+      "id": "pancatantra-mitrabheda",
+      "title": "पञ्चतन्त्रम्",
+      "title_en": "Pañcatantra · Mitrabheda",
+      "veda": "classical-narrative",
+      "structure": "Mitrabheda 1.1",
+      "status": "selected study passage; IAST source text",
+      "mantras": [
+        {
+          "ref": "Mitrabheda 1.1",
+          "sa": "",
+          "iast": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane |\npiśunenātilubdhena jambukena vināśitaḥ ||",
+          "translation": "A great friendship between a lion and a bull, growing in the forest, was destroyed by a malicious and greedy jackal.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "vardhamānaḥ",
+              "g": "growing, increasing; nominative singular masculine"
+            },
+            {
+              "w": "mahān snehaḥ",
+              "g": "great affection/friendship; nominative singular"
+            },
+            {
+              "w": "siṃha-go-vṛṣayoḥ",
+              "g": "of the lion and the bull; genitive dual compound"
+            },
+            {
+              "w": "vane",
+              "g": "in the forest; locative singular"
+            },
+            {
+              "w": "piśunena",
+              "g": "by a slanderous person; instrumental singular"
+            },
+            {
+              "w": "atilubdhena",
+              "g": "by an exceedingly greedy one; instrumental singular"
+            },
+            {
+              "w": "jambukena",
+              "g": "by a jackal; instrumental singular"
+            },
+            {
+              "w": "vināśitaḥ",
+              "g": "destroyed; past passive participle, nominative singular"
+            }
+          ],
+          "anvaya": "वने सिंहगोवृषयोः महान् स्नेहः वर्धमानः आसीत्; सः पिशुनेन अतिलुब्धेन जम्बुकेन विनाशितः।",
+          "anvayartha": "In the forest a great friendship between the lion and bull was growing; it was destroyed by a malicious, exceedingly greedy jackal.",
+          "grammar": [
+            [
+              "siṃha-go-vṛṣayoḥ",
+              "Genitive dual: the friendship belongs to / exists between the lion and bull."
+            ],
+            [
+              "vane",
+              "Locative singular gives the setting."
+            ],
+            [
+              "piśunena ... jambukena",
+              "Instrumental singulars identify the agent in a passive construction."
+            ],
+            [
+              "vināśitaḥ",
+              "Past passive participle agrees with snehaḥ."
+            ],
+            [
+              "vardhamānaḥ",
+              "Present active participle used adjectivally; agrees with snehaḥ."
+            ]
+          ],
+          "source_note": "Pañcatantra, Mitrabheda, opening verse. Electronic text based on Ramchandra Jha, Vidyabhavan Sanskrit Grantha Mala 17, 6th ed. (1991); variants occur across editions.",
+          "source_url": "https://ignca.gov.in/sanskrit/pancatantra.pdf"
+        }
+      ]
+    },
+    {
+      "id": "hitopadesha-mitralabha",
+      "title": "हितोपदेशः",
+      "title_en": "Hitopadeśa · Mitralābha",
+      "veda": "classical-narrative",
+      "structure": "Mitralābha 1.1",
+      "status": "selected study passage; IAST source text",
+      "mantras": [
+        {
+          "ref": "Mitralābha 1.1",
+          "sa": "",
+          "iast": "kāvya-śāstra-vinodena kālo gacchati dhīmatām |\nvyasanena tu mūrkhāṇāṃ nidrayā kalahena vā ||",
+          "translation": "The time of the wise passes in the enjoyment of poetry and treatises; that of fools, however, passes in vice, sleep, or quarrel.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "kāvya-śāstra-vinodena",
+              "g": "through enjoyment of poetry and treatises; instrumental singular"
+            },
+            {
+              "w": "kālaḥ",
+              "g": "time; nominative singular"
+            },
+            {
+              "w": "gacchati",
+              "g": "goes, passes; present, 3rd singular"
+            },
+            {
+              "w": "dhīmatām",
+              "g": "of the wise; genitive plural"
+            },
+            {
+              "w": "vyasanena",
+              "g": "through vice / addiction; instrumental singular"
+            },
+            {
+              "w": "mūrkhāṇām",
+              "g": "of fools; genitive plural"
+            },
+            {
+              "w": "nidrayā",
+              "g": "by sleep; instrumental singular"
+            },
+            {
+              "w": "kalahena",
+              "g": "by quarrel; instrumental singular"
+            }
+          ],
+          "anvaya": "धीमतां कालः काव्यशास्त्रविनोदेन गच्छति; मूर्खाणां तु व्यसनेन निद्रया वा कलहेन वा।",
+          "anvayartha": "The time of the wise passes in literary and learned enjoyment; that of fools in vice, sleep or quarrel.",
+          "grammar": [
+            [
+              "kālaḥ gacchati",
+              "Subject–verb agreement: nominative singular subject and 3rd person singular verb."
+            ],
+            [
+              "dhīmatām / mūrkhāṇām",
+              "Genitive plurals: ‘of the wise’ and ‘of fools’."
+            ],
+            [
+              "vinodena / vyasanena / nidrayā / kalahena",
+              "Instrumental forms express the means or manner by which time passes."
+            ],
+            [
+              "tu",
+              "Contrastive particle: ‘however’."
+            ],
+            [
+              "vā",
+              "Alternative particle: ‘or’; here it coordinates nidrayā and kalahena."
+            ]
+          ],
+          "source_note": "Nārāyaṇa, Hitopadeśa, Mitralābha 1.1. Text and translation reference: Pramāṇa digital text; compare GRETIL’s Hitopadeśa listing.",
+          "source_url": "https://indike.org/pramana/in.lit.short_stories.pancatantra-works.hitopadesa.1"
+        }
+      ]
+    },
+    {
+      "id": "dandin-dashakumara",
+      "title": "दशकुमारचरितम्",
+      "title_en": "Daṇḍin · Daśakumāracarita",
+      "veda": "classical-narrative",
+      "structure": "Pūrvapīṭhikā 1.1",
+      "status": "selected study passage; IAST source text",
+      "mantras": [
+        {
+          "ref": "Pūrvapīṭhikā 1.1",
+          "sa": "",
+          "iast": "asti samastanagarīnikaṣāyamāṇā śaśvadagaṇyapaṇyavistāritamaṇigaṇādivastujātavyākhyātaratnākaramāhātmyā magadhadeśaśekharībhūtā puṣpapurī nāma nagarī ||",
+          "translation": "There was a city named Puṣpapurī, foremost among the cities of the Magadha region, whose splendour proclaimed the greatness of the ocean through its abundant varieties of precious objects and jewels displayed in countless markets.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "asti",
+              "g": "there is / was; 3rd singular present of √as"
+            },
+            {
+              "w": "puṣpapurī nāma nagarī",
+              "g": "a city named Puṣpapurī; nominative singular"
+            },
+            {
+              "w": "magadhadeśaśekharībhūtā",
+              "g": "become the crest/jewel of the Magadha region; feminine nominative singular compound adjective"
+            },
+            {
+              "w": "maṇigaṇa",
+              "g": "groups / collections of jewels"
+            },
+            {
+              "w": "vastujāta",
+              "g": "varieties of objects / goods"
+            },
+            {
+              "w": "ratnākaramāhātmya",
+              "g": "the greatness of the ocean; compound"
+            },
+            {
+              "w": "nagarī",
+              "g": "city; feminine nominative singular"
+            }
+          ],
+          "anvaya": "पुष्पपुरी नाम नगरी अस्ति।",
+          "anvayartha": "There is a city named Puṣpapurī.",
+          "grammar": [
+            [
+              "asti ... nagarī",
+              "The clause is existential: ‘there is/was a city’. The noun nagarī is the head."
+            ],
+            [
+              "puṣpapurī nāma nagarī",
+              "nāma (‘by name’) introduces the city's name."
+            ],
+            [
+              "magadhadeśaśekharībhūtā",
+              "A long compound adjective qualifying nagarī; analyse its members before translating."
+            ],
+            [
+              "samastanagarī...",
+              "The opening compound is highly compressed ornate prose; do not force a one-word-to-one-word English order."
+            ],
+            [
+              "Source segmentation",
+              "The electronic source warns that word boundaries are not consistently marked; this excerpt is presented as a continuous compound-rich phrase."
+            ]
+          ],
+          "source_note": "Daṇḍin, Daśakumāracarita, Pūrvapīṭhikā, 1.1. GRETIL electronic text; the source notes that its text is converted from an earlier encoding and that word boundaries are not consistently marked.",
+          "source_url": "https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_daNDin-dazakumAracarita.htm"
+        }
+      ]
+    },
+    {
+      "id": "bana-harshacharita",
+      "title": "हर्षचरितम्",
+      "title_en": "Bāṇa · Harṣacarita",
+      "veda": "classical-narrative",
+      "structure": "Prathama Ucchvāsa, opening prose",
+      "status": "selected study passage; IAST source text",
+      "mantras": [
+        {
+          "ref": "Prathama Ucchvāsa, opening prose",
+          "sa": "",
+          "iast": "evam anuśrūyate: purā kila bhagavān sva-lokam adhitiṣṭhan paramêṣṭhī vikāsini-padma-viṣṭhare samupaviṣṭaḥ sunāsīr a-pramukhair gīrvāṇaiḥ parivṛto brahmôdyāḥ kathāḥ kurvann anyāś ca nir-avadyā vidyā-goṣṭhīr bhāvayan kadācid āsāṃ-cakre.",
+          "translation": "Thus it is traditionally heard: Once, the venerable supreme being, while presiding over his own world, was seated upon a blossoming lotus-seat, surrounded by the gods led by Indra. He was discussing themes concerning Brahman and reflecting on other faultless assemblies of learning; on one occasion he sat in this manner.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "evam anuśrūyate",
+              "g": "thus it is heard / related; narrative formula"
+            },
+            {
+              "w": "purā",
+              "g": "formerly, once; indeclinable"
+            },
+            {
+              "w": "adhitiṣṭhan",
+              "g": "presiding over; present active participle, nominative singular masculine"
+            },
+            {
+              "w": "samupaviṣṭaḥ",
+              "g": "seated; past passive participle, nominative singular masculine"
+            },
+            {
+              "w": "parivṛtaḥ",
+              "g": "surrounded; past passive participle, nominative singular masculine"
+            },
+            {
+              "w": "gīrvāṇaiḥ",
+              "g": "by/with the gods; instrumental plural"
+            },
+            {
+              "w": "kurvan",
+              "g": "doing, conducting; present active participle"
+            },
+            {
+              "w": "vidyā-goṣṭhīḥ",
+              "g": "assemblies/discussions of learning; accusative plural"
+            },
+            {
+              "w": "āsāṃ-cakre",
+              "g": "sat / took his seat; perfect middle form"
+            }
+          ],
+          "anvaya": "भगवान् ... समुपविष्टः ... कथाः कुर्वन् ... आसांचक्रे।",
+          "anvayartha": "The supreme being was seated, conducting discussions.",
+          "grammar": [
+            [
+              "adhitiṣṭhan ... samupaviṣṭaḥ",
+              "A participial phrase sets the circumstance for the main narrative predicate."
+            ],
+            [
+              "sunāsīr a-pramukhaiḥ gīrvāṇaiḥ",
+              "Instrumental plural phrase describing those accompanying the deity; sunāsīr (Indra) is their leader."
+            ],
+            [
+              "parivṛtaḥ",
+              "Past passive participle agreeing with the implied subject bhagavān / paramēṣṭhī."
+            ],
+            [
+              "kurvan ... bhāvayan",
+              "Two present active participles describe simultaneous activities."
+            ],
+            [
+              "vidyā-goṣṭhīḥ",
+              "Accusative plural object of bhāvayan."
+            ],
+            [
+              "Compound density",
+              "Bāṇa's prose compresses relations into compounds and participles; first identify finite verbs, then participles, then compound heads."
+            ]
+          ],
+          "source_note": "Bāṇabhaṭṭa, Harṣacarita, Prathama Ucchvāsa. GRETIL text based on Parab, 7th ed., Nirnaya-Sagar Press (1946); source text is IAST and retains its editorial segmentation.",
+          "source_url": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bANa-harSacarita.htm"
+        }
+      ]
+    },
+    {
+      "id": "panchatantra-guided",
+      "title": "Pañcatantra · guided narrative",
+      "title_en": "Pañcatantra · guided narrative",
+      "veda": "Classical narrative practice",
+      "structure": "Connected prose · guided reading",
+      "status": "Teaching composition / adaptation",
+      "mantras": [
+        {
+          "ref": "Mitrabheda · teaching adaptation",
+          "sa": "एकस्मिन् वने पिङ्गलको नाम सिंहः निवसति स्म। तस्य वने अनेकानि मृगाणि आसन्। एकदा सः नदीतीरं गतवान्। तत्र सः वृषभस्य गम्भीरं शब्दम् अशृणोत्। सिंहः तं शब्दं श्रुत्वा भयम् अनुभवति स्म।\nतस्य समीपे करटकः दमनकश्च नाम्ना द्वौ शृगालौ आस्ताम्। दमनकः स्वामिनः भयस्य कारणं ज्ञातुम् इच्छति स्म। सः करटकम् अवदत्—“आवां गच्छावः। कारणं ज्ञात्वा स्वामिनः साहाय्यं कुर्यावः।”\nकरटकः अवदत्—“अनाहूतः परकार्ये प्रवेष्टुं न उचितम्।” दमनकः तथापि सिंहस्य समीपम् अगच्छत्। सः विनयेन अभिवाद्य अवदत्—“देव, किमर्थं भवान् चिन्तितः?” सिंहः सर्वं वृत्तान्तम् अकथयत्। दमनकः वृषभस्य शब्दस्य कारणं ज्ञातुं नदीतीरम् अगच्छत्।",
+          "iast": "",
+          "translation": "A lion named Piṅgalaka lived in a forest. Many animals lived in his forest. One day he went to the riverbank. There he heard the deep sound of a bull. Hearing that sound, the lion became afraid.\nNear him were two jackals named Karaṭaka and Damanaka. Damanaka wished to discover the cause of his master’s fear. He said to Karaṭaka, “Let us both go. Having discovered the cause, let us help our master.”\nKaraṭaka said, “It is not proper to enter another matter when one has not been invited.” Nevertheless, Damanaka went near the lion. Having respectfully greeted him, he asked, “My lord, why are you troubled?” The lion told him the whole story. Damanaka went to the riverbank to discover the cause of the bull’s sound.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "एकस्मिन् वने",
+              "g": "in a certain forest; locative singular"
+            },
+            {
+              "w": "निवसति स्म",
+              "g": "used to live; present verb with स्म expressing past habitual action"
+            },
+            {
+              "w": "नदीतीरम्",
+              "g": "riverbank; accusative singular, goal of motion"
+            },
+            {
+              "w": "गम्भीरं शब्दम्",
+              "g": "deep / resonant sound; accusative singular"
+            },
+            {
+              "w": "अशृणोत्",
+              "g": "heard; imperfect, 3rd person singular of √श्रु"
+            },
+            {
+              "w": "भयम् अनुभवति स्म",
+              "g": "experienced fear; habitual past construction"
+            },
+            {
+              "w": "द्वौ शृगालौ",
+              "g": "two jackals; nominative dual"
+            },
+            {
+              "w": "ज्ञातुम्",
+              "g": "to know / discover; infinitive"
+            },
+            {
+              "w": "गच्छावः",
+              "g": "let us two go; 1st person dual"
+            },
+            {
+              "w": "अनाहूतः",
+              "g": "not invited; past passive participle"
+            },
+            {
+              "w": "अभिवाद्य",
+              "g": "having greeted; absolutive"
+            },
+            {
+              "w": "अकथयत्",
+              "g": "told; imperfect, 3rd person singular"
+            },
+            {
+              "w": "ज्ञातुं ... अगच्छत्",
+              "g": "went in order to discover; infinitive of purpose"
+            }
+          ],
+          "anvaya": "पिङ्गलकः नाम सिंहः वने निवसति स्म। सः शब्दम् अशृणोत्। दमनकः कारणं ज्ञातुम् अगच्छत्।",
+          "anvayartha": "A lion named Piṅgalaka lived in a forest. Many animals lived in his forest. One day he went to the riverbank. There he heard the deep sound of a bull. Hearing that sound, the lion became afraid.\nNear him were two jackals named Karaṭaka and Damanaka. Damanaka wished to discover the cause of his master’s fear. He said to Karaṭaka, “Let us both go. Having discovered the cause, let us help our master.”\nKaraṭaka said, “It is not proper to enter another matter when one has not been invited.” Nevertheless, Damanaka went near the lion. Having respectfully greeted him, he asked, “My lord, why are you troubled?” The lion told him the whole story. Damanaka went to the riverbank to discover the cause of the bull’s sound.",
+          "grammar": [
+            [
+              "निवसति स्म",
+              "The particle स्म with a present form commonly conveys a past habitual sense in narrative prose."
+            ],
+            [
+              "तत्र ... अशृणोत्",
+              "तत्र is an adverb of place; अशृणोत् is the finite verb governing शब्दम्."
+            ],
+            [
+              "द्वौ शृगालौ आस्ताम्",
+              "Dual number: the subject and verb are dual."
+            ],
+            [
+              "गच्छावः / कुर्यावः",
+              "First-person dual forms refer to “we two”."
+            ],
+            [
+              "अनाहूतः ... प्रवेष्टुम्",
+              "The participle अनाहूतः qualifies the understood person; प्रवेष्टुम् is an infinitive."
+            ],
+            [
+              "अभिवाद्य",
+              "An absolutive (ल्यबन्त) indicates an action completed before the main verb."
+            ],
+            [
+              "ज्ञातुं ... अगच्छत्",
+              "The infinitive expresses purpose: “went in order to find out”."
+            ]
+          ],
+          "source_note": "Original teaching adaptation based on the character and narrative situation of the Pañcatantra, Mitrabheda. Not a verbatim quotation from the Sanskrit edition.",
+          "source_url": "https://www.panchatantra-sanskrit.com/mitrabheda"
+        }
+      ]
+    },
+    {
+      "id": "narrative-independent",
+      "title": "Independent narrative · travellers",
+      "title_en": "Independent narrative · travellers",
+      "veda": "Classical narrative practice",
+      "structure": "Connected prose · guided reading",
+      "status": "Teaching composition / adaptation",
+      "mantras": [
+        {
+          "ref": "Advanced prose · teaching composition",
+          "sa": "वर्षाकालः समीपम् आगच्छति स्म। द्वौ यात्रिकौ पर्वतमार्गेण ग्रामं प्रति गच्छतः स्म। आकाशे मेघाः शनैः शनैः समागताः। मार्गः अपि वर्षाजलेन आर्द्रः अभवत्। तदा ते दूरस्थं वृक्षसमूहं दृष्टवन्तौ।\n“अत्र रात्रिं यापयावः,” इति एकः अवदत्। अपरः प्रत्युवाच—“प्रथमं स्थानस्य सुरक्षितत्वं परीक्षावः। वनमध्ये सर्वत्र विश्वासः न करणीयः।”\nतौ वृक्षाणां समीपं गत्वा भूमिं निरीक्षितवन्तौ। तत्र पूर्वं कश्चित् अग्निं प्रज्वालयित्वा गतः इति चिह्नानि अपश्यताम्। समीपे शुष्कानि काष्ठानि अपि आसन्। तौ तानि सङ्गृह्य लघुं अग्निं प्रज्वालयामासतुः। रात्रौ वर्षा आरब्धा, किन्तु वृक्षच्छायायां तौ सुरक्षितौ अतिष्ठताम्। प्रभाते ग्रामवासिनः तौ दृष्ट्वा मार्गं दर्शितवन्तः। यात्रिकौ कृतज्ञतया तान् अभिवाद्य स्वमार्गेण प्रस्थितवन्तौ।",
+          "iast": "",
+          "translation": "The rainy season was approaching. Two travellers were going towards a village by a mountain path. Clouds gradually gathered in the sky. The path too became wet with rainwater. Then the two saw a group of trees in the distance.\n“Let us spend the night here,” said one. The other replied, “First let us examine whether the place is safe. One should not trust everything in a forest.”\nThe two went near the trees and inspected the ground. There they saw signs that someone had earlier lit a fire and departed. Dry pieces of wood were also nearby. They gathered them and kindled a small fire. At night rain began, but they remained safe under the shade of the trees. In the morning the villagers saw them and showed them the way. The travellers respectfully greeted them with gratitude and set out on their way.",
+          "speaker": "",
+          "pada": [
+            {
+              "w": "वर्षाकालः",
+              "g": "rainy season; nominative singular"
+            },
+            {
+              "w": "समीपम् आगच्छति स्म",
+              "g": "was approaching; habitual past construction"
+            },
+            {
+              "w": "द्वौ यात्रिकौ",
+              "g": "two travellers; nominative dual"
+            },
+            {
+              "w": "पर्वतमार्गेण",
+              "g": "by a mountain path; instrumental singular"
+            },
+            {
+              "w": "दृष्टवन्तौ",
+              "g": "the two saw; past active participle, nominative dual masculine"
+            },
+            {
+              "w": "यापयावः",
+              "g": "let us two spend / pass; 1st person dual"
+            },
+            {
+              "w": "सुरक्षितत्वम्",
+              "g": "safety / condition of being safe; abstract noun"
+            },
+            {
+              "w": "निरीक्षितवन्तौ",
+              "g": "the two inspected; past active participle, nominative dual"
+            },
+            {
+              "w": "प्रज्वालयित्वा",
+              "g": "having kindled; absolutive in त्वा"
+            },
+            {
+              "w": "अपश्यताम्",
+              "g": "the two saw; imperfect, 3rd person dual"
+            },
+            {
+              "w": "अतिष्ठताम्",
+              "g": "the two remained; imperfect, 3rd person dual"
+            },
+            {
+              "w": "प्रस्थितवन्तौ",
+              "g": "the two set out; past active participle, nominative dual"
+            }
+          ],
+          "anvaya": "द्वौ यात्रिकौ ग्रामं प्रति गच्छतः स्म। ते सुरक्षितं स्थानं दृष्ट्वा तत्र रात्रिम् अतिष्ठताम्।",
+          "anvayartha": "The rainy season was approaching. Two travellers were going towards a village by a mountain path. Clouds gradually gathered in the sky. The path too became wet with rainwater. Then the two saw a group of trees in the distance.\n“Let us spend the night here,” said one. The other replied, “First let us examine whether the place is safe. One should not trust everything in a forest.”\nThe two went near the trees and inspected the ground. There they saw signs that someone had earlier lit a fire and departed. Dry pieces of wood were also nearby. They gathered them and kindled a small fire. At night rain began, but they remained safe under the shade of the trees. In the morning the villagers saw them and showed them the way. The travellers respectfully greeted them with gratitude and set out on their way.",
+          "grammar": [
+            [
+              "द्वौ यात्रिकौ ... गच्छतः स्म",
+              "Dual subject with a dual verb; स्म marks the narrative past."
+            ],
+            [
+              "पर्वतमार्गेण",
+              "Instrumental singular expresses the route or means."
+            ],
+            [
+              "दृष्टवन्तौ / निरीक्षितवन्तौ / प्रस्थितवन्तौ",
+              "Past active participles in masculine nominative dual agree with तौ."
+            ],
+            [
+              "यापयावः",
+              "First-person dual imperative-like form used as a proposal: “let us two spend”."
+            ],
+            [
+              "प्रज्वालयित्वा",
+              "त्वान्त absolutive; the kindling precedes the next action."
+            ],
+            [
+              "अपश्यताम् / अतिष्ठताम्",
+              "Imperfect, third-person dual forms referring to the two travellers."
+            ],
+            [
+              "वर्षाजलेन आर्द्रः",
+              "Instrumental phrase gives the cause or means by which the path became wet."
+            ]
+          ],
+          "source_note": "Original teaching composition. It is not a quotation from a classical author; it is designed to practise connected narrative prose and dual-number forms.",
+          "source_url": "https://sanskritdocuments.org/"
+        }
+      ]
+    }
+  ]
+}

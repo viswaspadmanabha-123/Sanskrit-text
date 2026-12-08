@@ -1,0 +1,304 @@
+{
+  "title": "Sanskrit Grammar Reference · व्याकरणसहायिका",
+  "intro": "A practical reference to identify word types, distinguish nouns from finite verbs, recognise gender and number, choose vibhakti, and reframe the same idea in more than one grammatical construction.",
+  "word_types": [
+    {
+      "name": "सुबन्तम् · Subanta",
+      "what": "A nominal form: noun, pronoun, adjective or participle declined for case, number and (where applicable) gender.",
+      "test": "Ask whether the form belongs to a nominal stem and carries a सुप् ending. A word naming an action is not automatically a finite verb.",
+      "examples": [
+        [
+          "रामः",
+          "rāmaḥ",
+          "masculine noun, nominative singular"
+        ],
+        [
+          "फलम्",
+          "phalam",
+          "neuter noun, nominative/accusative singular"
+        ],
+        [
+          "सुन्दरः",
+          "sundaraḥ",
+          "masculine adjective, nominative singular"
+        ],
+        [
+          "गच्छन्",
+          "gacchan",
+          "present participle, masculine nominative singular"
+        ]
+      ]
+    },
+    {
+      "name": "तिङन्तम् · Tiṅanta",
+      "what": "A finite verb form built from a verbal root (धातु) and a finite ending; it expresses person and number, and belongs to a lakāra/voice pattern.",
+      "test": "Find the predicate. Check its ending for person and number; identify the dhātu and lakāra when possible.",
+      "examples": [
+        [
+          "गच्छति",
+          "gacchati",
+          "he/she/it goes · third person singular"
+        ],
+        [
+          "गच्छतः",
+          "gacchataḥ",
+          "two go · third person dual"
+        ],
+        [
+          "गच्छन्ति",
+          "gacchanti",
+          "they go · third person plural"
+        ],
+        [
+          "पठामि",
+          "paṭhāmi",
+          "I read · first person singular"
+        ]
+      ]
+    },
+    {
+      "name": "अव्ययम् · Avyaya",
+      "what": "An indeclinable form that does not change for case, gender or number.",
+      "test": "Look for words such as न, च, अपि, अत्र, तत्र, यदा, तदा, इति.",
+      "examples": [
+        [
+          "न",
+          "na",
+          "not"
+        ],
+        [
+          "च",
+          "ca",
+          "and"
+        ],
+        [
+          "अत्र",
+          "atra",
+          "here"
+        ],
+        [
+          "यदा…तदा",
+          "yadā…tadā",
+          "when…then"
+        ]
+      ]
+    }
+  ],
+  "noun_detection": {
+    "steps": [
+      "Locate the finite predicate first; it is often the clearest anchor of a sentence.",
+      "Ask which word or phrase supplies the subject: who/what performs or is described by the predicate?",
+      "Find other nominal forms and ask their relation to the action: object, instrument, recipient, source, possession or location.",
+      "Check the word ending against a known stem pattern; then determine gender, number and case from form plus context.",
+      "Do not classify every action-related word as a finite verb: infinitives, absolutives and participles are non-finite forms with different behaviour."
+    ],
+    "example": {
+      "sentence": "बालकः फलम् खादति।",
+      "iast": "bālakaḥ phalam khādati.",
+      "translation": "The boy eats a fruit.",
+      "analysis": [
+        [
+          "बालकः",
+          "subanta · masculine · nominative singular · subject"
+        ],
+        [
+          "फलम्",
+          "subanta · neuter · accusative singular · object (same form as nominative singular for this neuter a-stem pattern)"
+        ],
+        [
+          "खादति",
+          "tiṅanta · खा/खाद् root family · present · third person singular"
+        ]
+      ]
+    }
+  },
+  "genders": [
+    {
+      "name": "पुल्लिङ्गम् · Masculine",
+      "clue": "Gender is grammatical, not always biological. Learn each noun with its gender; do not infer it from meaning alone.",
+      "examples": [
+        [
+          "देवः",
+          "devaḥ",
+          "god"
+        ],
+        [
+          "बालकः",
+          "bālakaḥ",
+          "boy"
+        ],
+        [
+          "गुरुः",
+          "guruḥ",
+          "teacher"
+        ]
+      ]
+    },
+    {
+      "name": "स्त्रीलिङ्गम् · Feminine",
+      "clue": "Common feminine patterns include ā-stems and ī-stems, but there are other classes and exceptions.",
+      "examples": [
+        [
+          "लता",
+          "latā",
+          "creeper"
+        ],
+        [
+          "बालिका",
+          "bālikā",
+          "girl"
+        ],
+        [
+          "नदी",
+          "nadī",
+          "river"
+        ]
+      ]
+    },
+    {
+      "name": "नपुंसकलिङ्गम् · Neuter",
+      "clue": "Many neuter a-stems have identical nominative and accusative forms in the singular and plural; learn the full paradigm.",
+      "examples": [
+        [
+          "फलम्",
+          "phalam",
+          "fruit"
+        ],
+        [
+          "वनम्",
+          "vanam",
+          "forest"
+        ],
+        [
+          "मित्रम्",
+          "mitram",
+          "friend"
+        ]
+      ]
+    }
+  ],
+  "vibhaktis": [
+    [
+      "प्रथमा",
+      "Nominative",
+      "subject / what is being described",
+      "रामः पठति।",
+      "Rāma reads."
+    ],
+    [
+      "द्वितीया",
+      "Accusative",
+      "direct object / goal of motion",
+      "रामः पुस्तकम् पठति।",
+      "Rāma reads a book."
+    ],
+    [
+      "तृतीया",
+      "Instrumental",
+      "means, instrument, accompaniment; agent in some constructions",
+      "रामः लेखन्या लिखति।",
+      "Rāma writes with a pen."
+    ],
+    [
+      "चतुर्थी",
+      "Dative",
+      "recipient, beneficiary, purpose",
+      "रामः बालकाय फलम् ददाति।",
+      "Rāma gives a fruit to the boy."
+    ],
+    [
+      "पञ्चमी",
+      "Ablative",
+      "source, separation, cause",
+      "बालकः ग्रामात् आगच्छति।",
+      "The boy comes from the village."
+    ],
+    [
+      "षष्ठी",
+      "Genitive",
+      "possession or relation",
+      "रामस्य पुस्तकम्।",
+      "Rāma’s book."
+    ],
+    [
+      "सप्तमी",
+      "Locative",
+      "location, time or setting",
+      "गृहे बालकः पठति।",
+      "The boy reads in the house."
+    ],
+    [
+      "सम्बोधन",
+      "Vocative",
+      "direct address",
+      "हे राम, आगच्छ।",
+      "O Rāma, come."
+    ]
+  ],
+  "sentence_frames": [
+    {
+      "meaning": "The boy reads a book.",
+      "forms": [
+        [
+          "बालकः पुस्तकम् पठति।",
+          "bālakaḥ pustakam paṭhati.",
+          "Neutral subject–object–verb order."
+        ],
+        [
+          "पुस्तकं बालकः पठति।",
+          "pustakaṃ bālakaḥ paṭhati.",
+          "Object first; the case ending keeps the roles clear."
+        ],
+        [
+          "पठति बालकः पुस्तकम्।",
+          "paṭhati bālakaḥ pustakam.",
+          "Verb first; possible when context or emphasis supports it."
+        ]
+      ],
+      "note": "Sanskrit word order is relatively flexible because case endings mark relationships. Word order still affects emphasis, information flow and style; these are not always perfectly interchangeable."
+    },
+    {
+      "meaning": "Rāma goes to the village.",
+      "forms": [
+        [
+          "रामः ग्रामं गच्छति।",
+          "rāmaḥ grāmaṃ gacchati.",
+          "Accusative marks the goal of motion in this construction."
+        ],
+        [
+          "ग्रामं रामः गच्छति।",
+          "grāmaṃ rāmaḥ gacchati.",
+          "Same core roles with the goal foregrounded."
+        ]
+      ],
+      "note": "The accusative marks the destination in this motion construction. Word order can foreground the goal; do not substitute dative mechanically."
+    },
+    {
+      "meaning": "The teacher teaches the students.",
+      "forms": [
+        [
+          "गुरुः छात्रान् पाठयति।",
+          "guruḥ chātrān pāṭhayati.",
+          "Teacher as subject; students as object."
+        ],
+        [
+          "छात्रान् गुरुः पाठयति।",
+          "chātrān guruḥ pāṭhayati.",
+          "Object is foregrounded; endings still identify roles."
+        ],
+        [
+          "गुरुणा छात्राः पाठिताः।",
+          "guruṇā chātrāḥ pāṭhitāḥ.",
+          "Passive/participial framing: ‘The students were taught by the teacher.’"
+        ]
+      ],
+      "note": "The third example changes voice and structure, not merely word order."
+    }
+  ],
+  "study_cautions": [
+    "Gender, case and number are properties of grammatical forms; semantic meaning alone is not a reliable guide.",
+    "A finite verb (tiṅanta) is different from an infinitive, absolutive, participle or verbal noun.",
+    "A single surface ending can have more than one analysis. Use syntax and context, not endings alone.",
+    "The tables are reference patterns, not a claim that all nouns or verbs follow one paradigm."
+  ]
+}

@@ -326,5 +326,62 @@
       "Identify the absolutive.",
       "What does she learn?"
     ]
+  },
+  "l7p1": {
+    "id": "l7p1",
+    "title": "A visit to the library",
+    "level": "Intermediate · original learner prose",
+    "text": "एकः छात्रः पुस्तकालयं गच्छति। तत्र सः अनेकानि पुस्तकानि पश्यति। सः संस्कृतव्याकरणस्य पुस्तकं गृह्णाति। ततः मित्रेण सह उपविश्य पठति।",
+    "iast": "ekaḥ chātraḥ pustakālayaṃ gacchati. tatra saḥ anekāni pustakāni paśyati. saḥ saṃskṛtavyākaraṇasya pustakaṃ gṛhṇāti. tataḥ mitreṇa saha upaviśya paṭhati.",
+    "translation": "A student goes to the library. There he sees many books. He takes a book on Sanskrit grammar. Then, sitting with a friend, he studies.",
+    "vocabulary": [
+      [
+        "पुस्तकालयम्",
+        "library; accusative singular"
+      ],
+      [
+        "अनेकानि",
+        "many; neuter accusative plural"
+      ],
+      [
+        "व्याकरणस्य",
+        "of grammar; genitive singular"
+      ],
+      [
+        "गृह्णाति",
+        "takes; present, third person singular"
+      ],
+      [
+        "उपविश्य",
+        "having sat down; absolutive"
+      ],
+      [
+        "मित्रेण सह",
+        "with a friend; instrumental + सह"
+      ]
+    ],
+    "grammar": [
+      [
+        "तत्र",
+        "indeclinable adverb: there"
+      ],
+      [
+        "पुस्तकानि",
+        "neuter accusative plural, object of पश्यति"
+      ],
+      [
+        "संस्कृतव्याकरणस्य",
+        "genitive compound expression modifying पुस्तकम्"
+      ],
+      [
+        "उपविश्य",
+        "prior action expressed by an absolutive"
+      ]
+    ],
+    "questions": [
+      "What does the student take?",
+      "Which form indicates “having sat down”?"
+    ],
+    "source": "Original learner-created prose for graded reading; not a quotation from a classical work."
   }
 }

@@ -1,10 +1,10 @@
 /* Source-linked Sanskrit learning lab. All lesson text and meanings are read from the extracted UP_LIB data. */
 (async function(){
  const byId=id=>document.getElementById(id);
- const els=['sourceTextSelect','sourceVerseSelect','sourceSearch','sourceSearchResults','sourceStatus','sourceMantraCard','sourceTextTitle','sourceVerseRef','sourceSpeaker','sourceSanskrit','sourceIAST','sourceRevealAnvaya','sourceRevealTranslation','sourcePracticeMode','sourceAnvayaPanel','sourceTranslationPanel','sourceWordCount','sourceWords','sourceWordMeaning','sourceGrammarPanel','sourceWheelsSection','sourceWheels','sourceFieldNotice','sourceNewQuiz','sourceQuizCard','sourceStageSelect','sourceStartStage','sourceStageActivity','sourcePathwayProgress'];
+ const els=['sourceTextSelect','sourceVerseSelect','sourceSearch','sourceSearchResults','sourceStatus','sourceMantraCard','sourceTextTitle','sourceVerseRef','sourceSpeaker','sourceSanskrit','sourceIAST','sourceRevealAnvaya','sourceRevealTranslation','sourceRevealGrammar','sourceGrammarNotesPanel','sourceAttribution','sourceCollectionSelect','sourcePracticeMode','sourceAnvayaPanel','sourceTranslationPanel','sourceWordCount','sourceWords','sourceWordMeaning','sourceGrammarPanel','sourceWheelsSection','sourceWheels','sourceFieldNotice','sourceNewQuiz','sourceQuizCard','sourceStageSelect','sourceStartStage','sourceStageActivity','sourcePathwayProgress'];
  if(!byId('upanishadLearning'))return;
  const e=Object.fromEntries(els.map(id=>[id,byId(id)]));
- let library=[],paradigms=null,stage9Data=null,stage10Data=null,stage11Data=null,stage12Data=null,stage13Data=null,stage14Data=null,stage15Data=null,stage16Data=null,currentText=null,currentMantra=null,practice=false,quiz=[],qIndex=0,score=0,answered=false;
+ let library=[],classicalLibrary=null,paradigms=null,stage9Data=null,stage10Data=null,stage11Data=null,stage12Data=null,stage13Data=null,stage14Data=null,stage15Data=null,stage16Data=null,currentText=null,currentMantra=null,practice=false,quiz=[],qIndex=0,score=0,answered=false;
  const clean=s=>String(s??'');
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
  const has=(obj,key)=>obj && obj[key]!==undefined && obj[key]!==null && obj[key]!=='';
@@ -13,6 +13,7 @@
   const response=await fetch('data/upanishads-learning-library.json');
   if(!response.ok)throw new Error('Could not load the source library ('+response.status+').');
   library=await response.json();
+  try{const cr=await fetch('data/classical-reading-library.json');if(cr.ok){classicalLibrary=await cr.json();library.catalog.push(...(classicalLibrary.catalog||[]));}}catch(classicalError){console.warn('Classical text catalogue unavailable',classicalError);}
   const grammarResponse=await fetch('data/grammar-paradigms.json');
   if(!grammarResponse.ok)throw new Error('Could not load the curated grammar paradigm tables.');
   paradigms=await grammarResponse.json();
@@ -40,20 +41,29 @@
   const stage16Response=await fetch('data/stage16-shiksha.json');
   if(!stage16Response.ok)throw new Error('Could not load the Sanskrit Phonetics learning data.');
   stage16Data=await stage16Response.json();
-  e.sourceTextSelect.replaceChildren();
-  library.catalog.forEach((t,i)=>{const o=el('option','',`${t.title_en} · ${t.mantras.length} entries`);o.value=t.id;e.sourceTextSelect.append(o);});
-  e.sourceStatus.textContent=`Loaded ${library.catalog.length} texts and ${library.catalog.reduce((n,t)=>n+t.mantras.length,0).toLocaleString()} mantra / verse entries from the Upanishads source library.`;
+  filterCollections();
+  e.sourceStatus.textContent=`Loaded ${library.catalog.length} texts and ${library.catalog.reduce((n,t)=>n+t.mantras.length,0).toLocaleString()} source entries, including selected classical literature extracts.`;
   e.sourceTextSelect.addEventListener('change',()=>selectText(e.sourceTextSelect.value));
+  if(e.sourceCollectionSelect)e.sourceCollectionSelect.addEventListener('change',()=>filterCollections());
   e.sourceVerseSelect.addEventListener('change',()=>selectMantra(Number(e.sourceVerseSelect.value)));
   e.sourceSearch.addEventListener('input',search);
   e.sourceRevealAnvaya.addEventListener('click',()=>togglePanel('sourceAnvayaPanel','sourceRevealAnvaya','Show anvaya','Hide anvaya'));
   e.sourceRevealTranslation.addEventListener('click',()=>togglePanel('sourceTranslationPanel','sourceRevealTranslation','Show translation','Hide translation'));
+  e.sourceRevealGrammar.addEventListener('click',()=>togglePanel('sourceGrammarNotesPanel','sourceRevealGrammar','Show grammar notes','Hide grammar notes'));
   e.sourcePracticeMode.addEventListener('click',()=>{practice=!practice;e.sourcePracticeMode.textContent=practice?'Turn off practice mode':'Turn on practice mode';renderWords();});
   e.sourceNewQuiz.addEventListener('click',startQuiz);
   e.sourceStartStage.addEventListener('click',startStage);
   e.sourceStageSelect.addEventListener('change',renderStageProgress);
-  selectText(library.catalog[0].id);
+  if(!e.sourceTextSelect.value&&library.catalog.length)filterCollections();
  }catch(err){e.sourceStatus.textContent='The Upanishads learning data could not be loaded. Please deploy the complete folder, including sanskrit-learning/data/upanishads-learning-library.json. '+err.message;}
+ function filterCollections(){
+  const mode=e.sourceCollectionSelect?.value||'all';
+  const items=library.catalog.filter(t=>mode==='all'||(mode==='classical'?String(t.id).startsWith('kalidasa-')||String(t.id).startsWith('bhasa-'):!String(t.id).startsWith('kalidasa-')&&!String(t.id).startsWith('bhasa-')));
+  const previous=e.sourceTextSelect.value;
+  e.sourceTextSelect.replaceChildren();
+  items.forEach(t=>{const o=el('option','',`${t.title_en} · ${t.mantras.length} entries`);o.value=t.id;e.sourceTextSelect.append(o);});
+  if(items.length){const chosen=items.find(t=>t.id===previous)||items[0];e.sourceTextSelect.value=chosen.id;selectText(chosen.id);}
+ }
  function selectText(id){currentText=library.catalog.find(t=>t.id===id);if(!currentText)return;e.sourceVerseSelect.replaceChildren();currentText.mantras.forEach((m,i)=>{const o=el('option','',`${m.ref||'Entry '+(i+1)}${m.section?' · '+m.section:''}`);o.value=String(i);e.sourceVerseSelect.append(o);});e.sourceVerseSelect.disabled=!currentText.mantras.length;e.sourceSearch.value='';e.sourceSearchResults.replaceChildren();selectMantra(0);e.sourceNewQuiz.disabled=!currentText.mantras.some(m=>Array.isArray(m.pada)&&m.pada.length);renderStageProgress();e.sourceStageActivity.replaceChildren(el('p','','Choose a learning stage and start. Exercises will use the currently selected mantra or verse.'));}
  function selectMantra(i){if(!currentText)return;currentMantra=currentText.mantras[i];if(!currentMantra)return;e.sourceVerseSelect.value=String(i);renderMantra();if(e.sourceStageActivity)e.sourceStageActivity.replaceChildren(el('p','','A new source entry is selected. Start or repeat the chosen learning stage to study it.'));}
  function togglePanel(panelId,buttonId,show,hide){const p=byId(panelId);p.hidden=!p.hidden;byId(buttonId).textContent=p.hidden?show:hide;}
@@ -62,7 +72,17 @@
   if(has(m,'anvaya'))e.sourceAnvayaPanel.append(el('h4','', 'Anvaya · अन्वयः'),el('p','source-anvaya',m.anvaya));else e.sourceAnvayaPanel.append(el('p','', 'Anvaya is not supplied for this entry in the source file.'));
   if(has(m,'anvayartha'))e.sourceAnvayaPanel.append(el('h4','', 'Anvayārtha · अन्वयार्थः'),el('p','',m.anvayartha));
   if(has(m,'translation'))e.sourceTranslationPanel.append(el('h4','','Translation'),el('p','',m.translation));else e.sourceTranslationPanel.append(el('p','','A translation is not supplied for this entry in the source file.'));
-  e.sourceAnvayaPanel.hidden=true;e.sourceTranslationPanel.hidden=true;e.sourceRevealAnvaya.textContent='Show anvaya';e.sourceRevealTranslation.textContent='Show translation';
+  e.sourceGrammarNotesPanel.replaceChildren();
+  if(Array.isArray(m.grammar)&&m.grammar.length){
+   e.sourceGrammarNotesPanel.append(el('h4','','Grammar notes · व्याकरणविचारः'));
+   m.grammar.forEach(([form,note])=>{const row=el('div','source-grammar-note');row.append(el('strong','',form),el('p','',note));e.sourceGrammarNotesPanel.append(row);});
+  }else e.sourceGrammarNotesPanel.append(el('p','','No source-specific grammar notes are supplied for this entry.'));
+  e.sourceAnvayaPanel.hidden=true;e.sourceTranslationPanel.hidden=true;e.sourceGrammarNotesPanel.hidden=true;e.sourceRevealAnvaya.textContent='Show anvaya';e.sourceRevealTranslation.textContent='Show translation';e.sourceRevealGrammar.textContent='Show grammar notes';
+  e.sourceAttribution.replaceChildren();
+  const attribution=m.source_note||m.source||t.source_note||'';
+  if(attribution)e.sourceAttribution.append(el('span','',attribution));
+  if(m.source_url){const link=el('a','','Open source edition ↗');link.href=m.source_url;link.target='_blank';link.rel='noopener';e.sourceAttribution.append(link);}
+  
   e.sourceWordCount.textContent=Array.isArray(m.pada)?`${m.pada.length} word entries`:'No padapāṭha supplied';renderWords();
   e.sourceWheels.replaceChildren();if(Array.isArray(m.wheels)&&m.wheels.length){m.wheels.forEach(w=>{const row=el('div','source-wheel-row');[['Kriyā · क्रिया',w.kriya],['Kartṛ · कर्तृ',w.kartr],['Karma · कर्म',w.karma],['Karaṇa · करण',w.karana],['Sampradāna · सम्प्रदान',w.sampradana],['Apādāna · अपादान',w.apadana],['Adhikaraṇa · अधिकरण',w.adhikarana]].forEach(([label,value])=>{if(has(w,valueKey(label))){row.append(el('strong','',label),el('span','',clean(value)));}});if(has(w,'note'))row.append(el('small','source-note',w.note));e.sourceWheels.append(row);});e.sourceWheelsSection.hidden=false;}else e.sourceWheelsSection.hidden=true;
   const absent=[];if(!has(m,'iast'))absent.push('IAST');if(!available(m,'pada'))absent.push('padapāṭha');if(!has(m,'anvaya'))absent.push('anvaya');if(!has(m,'translation'))absent.push('translation');e.sourceFieldNotice.textContent=absent.length?'Not present in this source entry: '+absent.join(', ')+'.':'This entry contains IAST, padapāṭha, anvaya and translation.';

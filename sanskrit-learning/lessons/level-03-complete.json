@@ -510,6 +510,36 @@
       "title": "Apply case forms in sentences",
       "intro": "Bring together cases, numbers and noun patterns.",
       "html": "\n<p>When you analyse a sentence, do not guess a case from an English preposition alone. Look at the form, the verb and the relationship between the words.</p>\n<div class=\"l3-example\"><div class=\"dev\">बालकः गुरवे पुस्तकम् ददाति।</div><div class=\"iast\">bālakaḥ gurave pustakam dadāti.</div><b>The boy gives a book to the teacher.</b><div class=\"l3-word-pair\"><span class=\"dev\">बालकः</span><span>nominative singular — giver / subject</span></div><div class=\"l3-word-pair\"><span class=\"dev\">गुरवे</span><span>dative singular — recipient</span></div><div class=\"l3-word-pair\"><span class=\"dev\">पुस्तकम्</span><span>accusative singular — thing given</span></div></div>\n<p>Try to identify gender, number and case for each noun. Then explain its function in the sentence. This is the foundation for later kāraka analysis and anvaya.</p>\n"
+    },
+    {
+      "id": "l3-extra-1",
+      "title": "Case endings in short contexts",
+      "intro": "See how a noun form changes with its role.",
+      "html": "<h4>Compare the forms · constructed examples</h4><div class=\"l3-example\"><div class=\"dev\">रामः फलम् खादति।</div><div class=\"iast\">rāmaḥ phalam khādati.</div><p>रामः — nominative, subject; फलम् — accusative, object.</p></div><div class=\"l3-example\"><div class=\"dev\">सीता रामेण सह गच्छति।</div><div class=\"iast\">sītā rāmeṇa saha gacchati.</div><p>रामेण — instrumental singular; सह means “with”.</p></div><div class=\"l3-example\"><div class=\"dev\">बालकाय पुस्तकम् ददाति।</div><div class=\"iast\">bālakāya pustakam dadāti.</div><p>बालकाय — dative singular, recipient.</p></div><p>Do not identify a case by English word order alone; inspect the Sanskrit ending and context.</p>"
+    },
+    {
+      "id": "l3-extra-2",
+      "title": "Pronouns in context",
+      "intro": "Practise अहम्, त्वम्, सः, सा and तत्.",
+      "html": "<h4>Pronoun examples · constructed practice</h4><ul><li><span class=\"dev\">अहं पठामि।</span> <span class=\"iast\">ahaṃ paṭhāmi.</span> — I read.</li><li><span class=\"dev\">त्वं लिखसि।</span> <span class=\"iast\">tvaṃ likhasi.</span> — You write.</li><li><span class=\"dev\">सः गच्छति।</span> <span class=\"iast\">saḥ gacchati.</span> — He goes.</li><li><span class=\"dev\">सा हसति।</span> <span class=\"iast\">sā hasati.</span> — She laughs.</li><li><span class=\"dev\">तत् फलम् अस्ति।</span> <span class=\"iast\">tat phalam asti.</span> — That is a fruit.</li></ul><p>Pronouns have their own forms; learn them as paradigms rather than assuming they follow अ-stem noun endings.</p>"
+    },
+    {
+      "id": "l3-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l3-conversation",
+      "title": "Conversational Sanskrit · प्रश्नाः उत्तराणि च",
+      "intro": "Ask who, what, where and how; answer with noun forms in context.",
+      "html": "<h4>संवादः · Asking about people and things</h4><div class=\"l2-example\"><p class=\"dev\">एषः कः?</p><p class=\"iast\">eṣaḥ kaḥ?</p><b>Who is this? (masculine)</b><p class=\"dev\">एषः गुरुः।</p><b>This is the teacher.</b></div><div class=\"l2-example\"><p class=\"dev\">एषा का?</p><p class=\"iast\">eṣā kā?</p><b>Who is this? (feminine)</b><p class=\"dev\">एषा शिक्षिका।</p><b>This is the teacher (woman).</b></div><div class=\"l2-example\"><p class=\"dev\">पुस्तकं कुत्र अस्ति?</p><p class=\"iast\">pustakaṃ kutra asti?</p><b>Where is the book?</b><p class=\"dev\">पुस्तकं मेजस्य उपरि अस्ति।</p><b>The book is on the table.</b></div><p><b>Grammar link:</b> कः/का/किम् agree with grammatical gender in these forms. कुत्र is indeclinable. मेजस्य is genitive in this constructed example; उपरि is an indeclinable postposition/adverbial.</p><h4>Same idea, different focus</h4><p class=\"dev\">गुरुः छात्रं पृच्छति। · छात्रं गुरुः पृच्छति।</p><p>Both can mean “The teacher asks the student”; the accusative छात्रम् marks the object. The second order foregrounds the student.</p>"
+    },
+    {
+      "id": "l3-reading-expansion",
+      "title": "A short description with three genders",
+      "intro": "लिङ्गपरिचयः · gender in context",
+      "html": "<p><b>Constructed practice:</b></p><p class=\"dev\">सुन्दरः बालकः। सुन्दरी बालिका। सुन्दरं पुष्पम्।</p><p class=\"iast\">sundaraḥ bālakaḥ. sundarī bālikā. sundaraṃ puṣpam.</p><p><b>Meaning:</b> A handsome boy. A beautiful girl. A beautiful flower.</p><p>The adjective changes to agree with the noun: masculine सुन्दरः, feminine सुन्दरी, neuter सुन्दरम्. Gender belongs to the noun and controls agreement; it is not determined only by the biological sex of the referent.</p>"
     }
   ]
 }

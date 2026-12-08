@@ -62,6 +62,36 @@
       "title": "Independent reading practice",
       "intro": "Use a complete workflow to analyse a longer passage and answer comprehension questions.",
       "html": "<p>Read the passage once without stopping. On the second reading, underline finite verbs, circle participles and absolutives, and mark relative-correlative pairs.</p><div class=\"l7-reading\"><div class=\"dev\">पुरा एकस्मिन् ग्रामे विद्वान् गुरुः अवसत्। तस्य आश्रमे अनेकाः छात्राः वसन्ति स्म। ते प्रतिदिनं प्रातः उत्थाय स्नानं कृत्वा गुरुम् उपगच्छन्ति स्म। गुरुः वेदान् पठन् तान् अर्थं बोधयति स्म। यः छात्रः सावधानतया शृणोति स्म सः शीघ्रं विषयम् अवगच्छत्। अध्ययनं समाप्य छात्राः गुरवे प्रणमन्ति स्म।</div><div class=\"iast\">purā ekasmin grāme vidvān guruḥ avasat. tasya āśrame anekāḥ chātrāḥ vasanti sma. te pratidinaṃ prātaḥ utthāya snānaṃ kṛtvā gurum upagacchanti sma. guruḥ vedān paṭhan tān arthaṃ bodhayati sma. yaḥ chātraḥ sāvadhānatayā śṛṇoti sma saḥ śīghraṃ viṣayam avagacchat. adhyayanaṃ samāpya chātrāḥ gurave praṇamanti sma.</div><p><b>Meaning:</b> Long ago, a learned teacher lived in a village. Many students lived in his āśrama. Every day they rose in the morning, bathed and approached the teacher. The teacher, reciting the Vedas, explained their meaning to them. The student who listened attentively understood the subject quickly. Having completed their study, the students bowed to the teacher.</p></div><h4>Comprehension and grammar tasks</h4><ol><li>Where did the learned teacher live?</li><li>What did the students do before approaching the teacher?</li><li>Identify the absolutives in the passage.</li><li>Identify the participle that describes the teacher.</li><li>Explain the यः … सः relationship.</li><li>Write the anvaya of the final sentence.</li></ol><p><b>Suggested final anvaya:</b> छात्राः अध्ययनं समाप्य गुरवे प्रणमन्ति स्म।</p>"
+    },
+    {
+      "id": "l7-extra-1",
+      "title": "Track reference across a paragraph",
+      "intro": "Follow pronouns and repeated nouns through connected prose.",
+      "html": "<h4>Mini paragraph · original learner prose</h4><div class=\"l7-example\"><div class=\"dev\">एकः छात्रः गुरुकुलं गच्छति। सः तत्र गुरुम् नमति। गुरुः तस्मै पुस्तकं ददाति। छात्रः तत् पुस्तकं पठति।</div><div class=\"iast\">ekaḥ chātraḥ gurukulaṃ gacchati. saḥ tatra gurum namati. guruḥ tasmai pustakaṃ dadāti. chātraḥ tat pustakaṃ paṭhati.</div><p><b>Reference chain:</b> सः = छात्रः; तत्र = at the gurukula; तस्मै = to the student; तत् = the book (नपुंसकलिङ्ग).</p><p>Before translating pronouns, identify their antecedents in the preceding sentence.</p></div>"
+    },
+    {
+      "id": "l7-extra-2",
+      "title": "Read a paragraph for sequence",
+      "intro": "Use time words and verb forms to reconstruct events.",
+      "html": "<h4>Mini paragraph · original learner prose</h4><div class=\"l7-example\"><div class=\"dev\">प्रातः बालिका उद्याने गच्छति। सा पुष्पाणि पश्यति। ततः सा मातरं आह्वयति। माता आगच्छति, उभे पुष्पाणि चिनुतः।</div><div class=\"iast\">prātaḥ bālikā udyāne gacchati. sā puṣpāṇi paśyati. tataḥ sā mātaraṃ āhvayati. mātā āgacchati, ubhe puṣpāṇi cinutaḥ.</div><p><b>Sequence:</b> goes to the garden → sees flowers → calls her mother → both gather flowers.</p><p>Notice उभे and the dual verb चिनुतः: the final action has two participants.</p></div>"
+    },
+    {
+      "id": "l7-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l7-conversation",
+      "title": "Conversational Sanskrit · कथनं श्रवणं च",
+      "intro": "Practise narrating a short event and asking follow-up questions.",
+      "html": "<h4>संवादः · A short account</h4><div class=\"l2-example\"><p class=\"dev\">मार्गे किं अभवत्?</p><b>What happened on the way?</b><p class=\"dev\">वृष्टिः अभवत्, अतः वयं वृक्षस्य अधः अतिष्ठाम।</p><b>It rained, so we stood under a tree.</b></div><div class=\"l2-example\"><p class=\"dev\">ततः किम् अकुर्वत?</p><b>What did they do then?</b><p class=\"dev\">ते समीपस्थं गृहं गत्वा जलम् अपिबन्।</p><b>They went to a nearby house and drank water.</b></div><p><b>Grammar focus:</b> गत्वा is an absolutive (“having gone”); अपिबन् is third-person plural imperfect. वृष्टिः is feminine nominative singular; वृक्षस्य is genitive singular governed by अधः in this expression.</p><p><b>Speaking task:</b> Retell the event in three sentences. Use प्रथमम् (first), ततः (then), अन्ते (finally).</p>"
+    },
+    {
+      "id": "l7-reading-expansion",
+      "title": "A short prose passage: the rain",
+      "intro": "वर्णनात्मकगद्यं · connected clauses",
+      "html": "<p><b>Constructed graded prose:</b></p><p class=\"dev\">आकाशे मेघाः सन्ति। शनैः वर्षा आरभते। पथिकाः वृक्षस्य अधः तिष्ठन्ति। वर्षा समाप्ता भवति, ततः ते ग्रामं गच्छन्ति।</p><p><b>Meaning:</b> There are clouds in the sky. Slowly, rain begins. Travellers stand under a tree. The rain ends, and then they go to the village.</p><p><b>Analyse:</b> मेघाः (masculine nominative plural), वर्षा (feminine nominative singular), पथिकाः (masculine nominative plural), ग्रामम् (accusative goal).</p>"
     }
   ]
 }

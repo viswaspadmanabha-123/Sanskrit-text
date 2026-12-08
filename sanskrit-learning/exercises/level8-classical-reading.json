@@ -478,5 +478,137 @@
     ],
     "answer": 1,
     "explanation": "Compound interpretation must fit the syntax and meaning of the passage."
+  },
+  {
+    "id": "l8q41",
+    "question": "In Meghadūta 1.1, which expression gives the main action of the yakṣa?",
+    "options": [
+      "कान्ताविरहगुरुणा",
+      "वसतिं चक्रे",
+      "शापेन",
+      "रामगिर्याश्रमेषु"
+    ],
+    "answer": 1,
+    "explanation": "वसतिं चक्रे ('made a dwelling') is the main verbal expression."
+  },
+  {
+    "id": "l8q42",
+    "question": "In Meghadūta 1.1, रामगिर्याश्रमेषु expresses:",
+    "options": [
+      "Instrumental means",
+      "Ablative cause",
+      "Locative place",
+      "Accusative object"
+    ],
+    "answer": 2,
+    "explanation": "The locative plural indicates where the yakṣa made his dwelling."
+  },
+  {
+    "id": "l8q43",
+    "question": "In Abhijñānaśākuntalam 1.11, प्रतिसंहर is:",
+    "options": [
+      "A past tense, third person",
+      "An imperative, second person singular",
+      "An infinitive",
+      "A past passive participle"
+    ],
+    "answer": 1,
+    "explanation": "प्रतिसंहर is a लोट् imperative addressed to Duṣyanta."
+  },
+  {
+    "id": "l8q44",
+    "question": "What is the function of आर्तत्राणाय in Abhijñānaśākuntalam 1.11?",
+    "options": [
+      "Locative of place",
+      "Genitive possession",
+      "Dative of purpose",
+      "Instrumental agent"
+    ],
+    "answer": 2,
+    "explanation": "The dative expresses the purpose for which the weapon exists: protection of those in distress."
+  },
+  {
+    "id": "l8q45",
+    "question": "Which source form is supplied for the selected Svapnavāsavadattam passage in this reader?",
+    "options": [
+      "Devanāgarī only",
+      "IAST transliteration",
+      "A modern Sanskrit paraphrase",
+      "A reconstructed Vedic text"
+    ],
+    "answer": 1,
+    "explanation": "The cited GRETIL record supplies this passage in IAST transliteration; the reader explicitly preserves that and does not fabricate a Devanāgarī conversion."
+  },
+  {
+    "id": "l8q46",
+    "question": "In the Bhāsa passage, which plural verb agrees with hariṇaḥ?",
+    "options": [
+      "caranti",
+      "samṛddhaviṭapāḥ",
+      "bahvāśrayaḥ",
+      "dhūmaḥ"
+    ],
+    "answer": 0,
+    "explanation": "hariṇaḥ is the plural subject of caranti."
+  },
+  {
+    "id": "l8-extra-q1",
+    "question": "नीलोत्पलम् means what?",
+    "options": [
+      "Blue lotus",
+      "White horse",
+      "King’s son",
+      "Moon-faced"
+    ],
+    "answer": 0,
+    "explanation": "नीलोत्पलम् is blue lotus."
+  },
+  {
+    "id": "l8-extra-q2",
+    "question": "What is a key clue in poetic word order?",
+    "options": [
+      "Agreement endings",
+      "English word order",
+      "Line length alone",
+      "Punctuation only"
+    ],
+    "answer": 0,
+    "explanation": "Agreement helps connect separated modifiers and nouns."
+  },
+  {
+    "id": "l8-extra-q3",
+    "question": "राजपुत्रः means what?",
+    "options": [
+      "King’s son",
+      "Blue lotus",
+      "Forest path",
+      "Cloud messenger"
+    ],
+    "answer": 0,
+    "explanation": "राजपुत्रः is king’s son."
+  },
+  {
+    "id": "l8-extra-q4",
+    "question": "In the constructed example, what is the finite verb?",
+    "options": [
+      "अपश्यत्",
+      "सुन्दराणि",
+      "वनमध्ये",
+      "बालः"
+    ],
+    "answer": 0,
+    "explanation": "अपश्यत् is the finite past verb."
+  },
+  {
+    "id": "l8-extra-q5",
+    "question": "Should compound type be assigned from surface form alone?",
+    "options": [
+      "No, context matters",
+      "Yes, always",
+      "Only by syllable count",
+      "Only by translation"
+    ],
+    "answer": 0,
+    "explanation": "Compound analysis depends on syntax and semantics in context."
   }
 ]

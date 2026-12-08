@@ -318,5 +318,316 @@
       "What does मा do in the final quarter?",
       "Why should the phrase ईशावास्यमिदम् be treated cautiously in translation?"
     ]
+  },
+  "l9p1": {
+    "id": "l9p1",
+    "title": "Short analytical passage: the student and the teacher",
+    "level": "Advanced · original study prose",
+    "text": "शिष्यः गुरुम् उपसृत्य विनयेन अपृच्छत्—“भगवन्, कथं शास्त्रार्थः अवगन्तव्यः?” गुरुः अवदत्—“प्रथमं पदानि परीक्षस्व, ततः वाक्यस्य सम्बन्धान् विचारय, अनन्तरं प्रसङ्गम् अवलोकय।”",
+    "iast": "śiṣyaḥ gurum upasṛtya vinayena apṛcchat—“bhagavan, kathaṃ śāstrārthaḥ avagantavyaḥ?” guruḥ avadat—“prathamaṃ padāni parīkṣasva, tataḥ vākyasya sambandhān vicāraya, anantaraṃ prasaṅgam avalokaya.”",
+    "translation": "Having approached the teacher, the student respectfully asked: “Revered sir, how should the meaning of a treatise be understood?” The teacher said: “First examine the words, then consider the relations within the sentence, and afterwards observe the context.”",
+    "vocabulary": [
+      [
+        "उपसृत्य",
+        "having approached; absolutive"
+      ],
+      [
+        "विनयेन",
+        "respectfully; instrumental singular"
+      ],
+      [
+        "अपृच्छत्",
+        "asked; imperfect, third person singular"
+      ],
+      [
+        "अवगन्तव्यः",
+        "to be understood; gerundive, nominative singular masculine"
+      ],
+      [
+        "परीक्षस्व",
+        "examine; imperative, 2nd singular middle"
+      ],
+      [
+        "सम्बन्धान्",
+        "relations; accusative plural"
+      ],
+      [
+        "प्रसङ्गम्",
+        "context; accusative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "शिष्यः",
+        "nominative singular, subject of अपृच्छत्"
+      ],
+      [
+        "गुरुम्",
+        "accusative singular, object of उपसृत्य"
+      ],
+      [
+        "कथम्",
+        "interrogative adverb"
+      ],
+      [
+        "अवगन्तव्यः",
+        "gerundive agreeing with शास्त्रार्थः"
+      ],
+      [
+        "पदानि",
+        "neuter accusative plural, object of परीक्षस्व"
+      ],
+      [
+        "विचारय / अवलोकय",
+        "imperative forms addressing one person"
+      ]
+    ],
+    "questions": [
+      "What three stages of reading does the teacher recommend?",
+      "Which form expresses obligation or something to be understood?"
+    ],
+    "source": "Original advanced learner prose composed for this course; not an attributed classical quotation."
+  },
+  "pancatantra11": {
+    "title": "Pañcatantra · Mitrabheda 1.1",
+    "level": "Authentic narrative literature · Pañcatantra",
+    "text": "",
+    "iast": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane |\npiśunenātilubdhena jambukena vināśitaḥ ||",
+    "translation": "A great friendship between a lion and a bull, growing in the forest, was destroyed by a malicious and greedy jackal.",
+    "source": "Pañcatantra, Mitrabheda, opening verse. Electronic text based on Ramchandra Jha, Vidyabhavan Sanskrit Grantha Mala 17, 6th ed. (1991); variants occur across editions.",
+    "sourceUrl": "https://ignca.gov.in/sanskrit/pancatantra.pdf",
+    "vocabulary": [
+      [
+        "vardhamānaḥ",
+        "growing, increasing; nominative singular masculine"
+      ],
+      [
+        "mahān snehaḥ",
+        "great affection/friendship; nominative singular"
+      ],
+      [
+        "siṃha-go-vṛṣayoḥ",
+        "of the lion and the bull; genitive dual compound"
+      ],
+      [
+        "vane",
+        "in the forest; locative singular"
+      ],
+      [
+        "piśunena",
+        "by a slanderous person; instrumental singular"
+      ],
+      [
+        "atilubdhena",
+        "by an exceedingly greedy one; instrumental singular"
+      ],
+      [
+        "jambukena",
+        "by a jackal; instrumental singular"
+      ],
+      [
+        "vināśitaḥ",
+        "destroyed; past passive participle, nominative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "siṃha-go-vṛṣayoḥ",
+        "Genitive dual: the friendship belongs to / exists between the lion and bull."
+      ],
+      [
+        "vane",
+        "Locative singular gives the setting."
+      ],
+      [
+        "piśunena ... jambukena",
+        "Instrumental singulars identify the agent in a passive construction."
+      ],
+      [
+        "vināśitaḥ",
+        "Past passive participle agrees with snehaḥ."
+      ],
+      [
+        "vardhamānaḥ",
+        "Present active participle used adjectivally; agrees with snehaḥ."
+      ]
+    ],
+    "questions": [
+      "What is the grammatical number of siṃha-go-vṛṣayoḥ?",
+      "Which word gives the location?",
+      "Identify the agent of vināśitaḥ.",
+      "Which noun does vardhamānaḥ qualify?"
+    ]
+  },
+  "hitopadesha11": {
+    "title": "Hitopadeśa · Mitralābha 1.1",
+    "level": "Authentic narrative literature · Hitopadeśa",
+    "text": "",
+    "iast": "kāvya-śāstra-vinodena kālo gacchati dhīmatām |\nvyasanena tu mūrkhāṇāṃ nidrayā kalahena vā ||",
+    "translation": "The time of the wise passes in the enjoyment of poetry and treatises; that of fools, however, passes in vice, sleep, or quarrel.",
+    "source": "Nārāyaṇa, Hitopadeśa, Mitralābha 1.1. Text and translation reference: Pramāṇa digital text; compare GRETIL’s Hitopadeśa listing.",
+    "sourceUrl": "https://indike.org/pramana/in.lit.short_stories.pancatantra-works.hitopadesa.1",
+    "vocabulary": [
+      [
+        "kāvya-śāstra-vinodena",
+        "through enjoyment of poetry and treatises; instrumental singular"
+      ],
+      [
+        "kālaḥ",
+        "time; nominative singular"
+      ],
+      [
+        "gacchati",
+        "goes, passes; present, 3rd singular"
+      ],
+      [
+        "dhīmatām",
+        "of the wise; genitive plural"
+      ],
+      [
+        "vyasanena",
+        "through vice / addiction; instrumental singular"
+      ],
+      [
+        "mūrkhāṇām",
+        "of fools; genitive plural"
+      ],
+      [
+        "nidrayā",
+        "by sleep; instrumental singular"
+      ],
+      [
+        "kalahena",
+        "by quarrel; instrumental singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "kālaḥ gacchati",
+        "Subject–verb agreement: nominative singular subject and 3rd person singular verb."
+      ],
+      [
+        "dhīmatām / mūrkhāṇām",
+        "Genitive plurals: ‘of the wise’ and ‘of fools’."
+      ],
+      [
+        "vinodena / vyasanena / nidrayā / kalahena",
+        "Instrumental forms express the means or manner by which time passes."
+      ],
+      [
+        "tu",
+        "Contrastive particle: ‘however’."
+      ],
+      [
+        "vā",
+        "Alternative particle: ‘or’; here it coordinates nidrayā and kalahena."
+      ]
+    ],
+    "questions": [
+      "Find the subject and finite verb.",
+      "What is the function of dhīmatām?",
+      "List the instrumental singular forms.",
+      "What contrast is expressed by tu?"
+    ]
+  },
+  "panchatantra-guided": {
+    "title": "The lion, the bull and the two jackals — guided narrative",
+    "level": "Teaching adaptation · based on the Mitrabheda narrative pattern",
+    "text": "एकस्मिन् वने पिङ्गलको नाम सिंहः निवसति स्म। तस्य वने अनेकानि मृगाणि आसन्। एकदा सः नदीतीरं गतवान्। तत्र सः वृषभस्य गम्भीरं शब्दम् अशृणोत्। सिंहः तं शब्दं श्रुत्वा भयम् अनुभवति स्म।\nतस्य समीपे करटकः दमनकश्च नाम्ना द्वौ शृगालौ आस्ताम्। दमनकः स्वामिनः भयस्य कारणं ज्ञातुम् इच्छति स्म। सः करटकम् अवदत्—“आवां गच्छावः। कारणं ज्ञात्वा स्वामिनः साहाय्यं कुर्यावः।”\nकरटकः अवदत्—“अनाहूतः परकार्ये प्रवेष्टुं न उचितम्।” दमनकः तथापि सिंहस्य समीपम् अगच्छत्। सः विनयेन अभिवाद्य अवदत्—“देव, किमर्थं भवान् चिन्तितः?” सिंहः सर्वं वृत्तान्तम् अकथयत्। दमनकः वृषभस्य शब्दस्य कारणं ज्ञातुं नदीतीरम् अगच्छत्।",
+    "iast": "",
+    "translation": "A lion named Piṅgalaka lived in a forest. Many animals lived in his forest. One day he went to the riverbank. There he heard the deep sound of a bull. Hearing that sound, the lion became afraid.\nNear him were two jackals named Karaṭaka and Damanaka. Damanaka wished to discover the cause of his master’s fear. He said to Karaṭaka, “Let us both go. Having discovered the cause, let us help our master.”\nKaraṭaka said, “It is not proper to enter another matter when one has not been invited.” Nevertheless, Damanaka went near the lion. Having respectfully greeted him, he asked, “My lord, why are you troubled?” The lion told him the whole story. Damanaka went to the riverbank to discover the cause of the bull’s sound.",
+    "vocabulary": [
+      [
+        "एकस्मिन् वने",
+        "in a certain forest; locative singular"
+      ],
+      [
+        "निवसति स्म",
+        "used to live; present verb with स्म expressing past habitual action"
+      ],
+      [
+        "नदीतीरम्",
+        "riverbank; accusative singular, goal of motion"
+      ],
+      [
+        "गम्भीरं शब्दम्",
+        "deep / resonant sound; accusative singular"
+      ],
+      [
+        "अशृणोत्",
+        "heard; imperfect, 3rd person singular of √श्रु"
+      ],
+      [
+        "भयम् अनुभवति स्म",
+        "experienced fear; habitual past construction"
+      ],
+      [
+        "द्वौ शृगालौ",
+        "two jackals; nominative dual"
+      ],
+      [
+        "ज्ञातुम्",
+        "to know / discover; infinitive"
+      ],
+      [
+        "गच्छावः",
+        "let us two go; 1st person dual"
+      ],
+      [
+        "अनाहूतः",
+        "not invited; past passive participle"
+      ],
+      [
+        "अभिवाद्य",
+        "having greeted; absolutive"
+      ],
+      [
+        "अकथयत्",
+        "told; imperfect, 3rd person singular"
+      ],
+      [
+        "ज्ञातुं ... अगच्छत्",
+        "went in order to discover; infinitive of purpose"
+      ]
+    ],
+    "grammar": [
+      [
+        "निवसति स्म",
+        "The particle स्म with a present form commonly conveys a past habitual sense in narrative prose."
+      ],
+      [
+        "तत्र ... अशृणोत्",
+        "तत्र is an adverb of place; अशृणोत् is the finite verb governing शब्दम्."
+      ],
+      [
+        "द्वौ शृगालौ आस्ताम्",
+        "Dual number: the subject and verb are dual."
+      ],
+      [
+        "गच्छावः / कुर्यावः",
+        "First-person dual forms refer to “we two”."
+      ],
+      [
+        "अनाहूतः ... प्रवेष्टुम्",
+        "The participle अनाहूतः qualifies the understood person; प्रवेष्टुम् is an infinitive."
+      ],
+      [
+        "अभिवाद्य",
+        "An absolutive (ल्यबन्त) indicates an action completed before the main verb."
+      ],
+      [
+        "ज्ञातुं ... अगच्छत्",
+        "The infinitive expresses purpose: “went in order to find out”."
+      ]
+    ],
+    "questions": [
+      "Who is afraid, and what causes the fear?",
+      "Identify the two jackals and explain their relationship to the lion.",
+      "Find two dual forms and explain why the dual is used.",
+      "Identify the absolutive and the finite verb in the sentence containing अभिवाद्य.",
+      "Translate the final sentence without looking at the supplied translation."
+    ],
+    "source": "Original teaching adaptation based on the character and narrative situation of the Pañcatantra, Mitrabheda. Not a verbatim quotation from the Sanskrit edition.",
+    "sourceUrl": "https://www.panchatantra-sanskrit.com/mitrabheda"
   }
 }

@@ -478,5 +478,65 @@
     ],
     "answer": 0,
     "explanation": "Context and agreement resolve reference."
+  },
+  {
+    "id": "l7-extra-q1",
+    "question": "In the mini paragraph, सः refers to whom?",
+    "options": [
+      "छात्रः",
+      "गुरुः",
+      "पुस्तकम्",
+      "गुरुकुलम्"
+    ],
+    "answer": 0,
+    "explanation": "सः refers back to छात्रः."
+  },
+  {
+    "id": "l7-extra-q2",
+    "question": "तस्मै means what in the paragraph?",
+    "options": [
+      "To the student",
+      "From the teacher",
+      "In the book",
+      "With the friend"
+    ],
+    "answer": 0,
+    "explanation": "तस्मै is dative singular, referring to the student."
+  },
+  {
+    "id": "l7-extra-q3",
+    "question": "What does उपविश्य express?",
+    "options": [
+      "Having sat down",
+      "While sitting tomorrow",
+      "Will sit",
+      "Sits"
+    ],
+    "answer": 0,
+    "explanation": "उपविश्य is an absolutive, a prior action."
+  },
+  {
+    "id": "l7-extra-q4",
+    "question": "Which word signals “then/afterwards”?",
+    "options": [
+      "ततः",
+      "कः",
+      "न",
+      "अपि"
+    ],
+    "answer": 0,
+    "explanation": "ततः marks sequence."
+  },
+  {
+    "id": "l7-extra-q5",
+    "question": "Why track pronoun antecedents?",
+    "options": [
+      "To know which participant is meant",
+      "To identify meter",
+      "To find vowel length",
+      "To count syllables"
+    ],
+    "answer": 0,
+    "explanation": "Reference tracking maintains coherence across sentences."
   }
 ]

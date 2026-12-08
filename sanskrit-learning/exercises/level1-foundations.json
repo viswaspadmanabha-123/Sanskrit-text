@@ -358,5 +358,65 @@
     ],
     "answer": 2,
     "explanation": "च is an indeclinable conjunction meaning and."
+  },
+  {
+    "id": "l1-extra-q1",
+    "question": "Which word means “river”?",
+    "options": [
+      "नदी",
+      "गजः",
+      "गृहम्",
+      "रात्रिः"
+    ],
+    "answer": 0,
+    "explanation": "नदी (nadī) means river."
+  },
+  {
+    "id": "l1-extra-q2",
+    "question": "Which is the IAST form of पुष्पम्?",
+    "options": [
+      "puṣpam",
+      "puṣpaḥ",
+      "puṣpā",
+      "puṣpe"
+    ],
+    "answer": 0,
+    "explanation": "पुष्पम् is puṣpam."
+  },
+  {
+    "id": "l1-extra-q3",
+    "question": "What does नमस्ते commonly express?",
+    "options": [
+      "Greeting / salutation",
+      "Good night",
+      "A question",
+      "A command"
+    ],
+    "answer": 0,
+    "explanation": "नमस्ते is a greeting or salutation."
+  },
+  {
+    "id": "l1-extra-q4",
+    "question": "Which mark is the double daṇḍa?",
+    "options": [
+      "॥",
+      "।",
+      "ं",
+      "ः"
+    ],
+    "answer": 0,
+    "explanation": "॥ is the double daṇḍa."
+  },
+  {
+    "id": "l1-extra-q5",
+    "question": "Which word contains a long ā vowel?",
+    "options": [
+      "माता",
+      "मति",
+      "फलम्",
+      "जलम्"
+    ],
+    "answer": 0,
+    "explanation": "माता is mātā, with long ā."
   }
 ]

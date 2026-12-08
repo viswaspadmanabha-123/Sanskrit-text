@@ -580,6 +580,36 @@
       "title": "Read and analyse finite verbs",
       "intro": "Combine root, pada, lakāra, person and number in sentence analysis.",
       "html": "\n<p>When you analyse a finite verb, ask five questions:</p>\n<ol><li>Which dhātu is it based on?</li><li>Which present or derived stem is used?</li><li>Which pada pattern does it follow?</li><li>Which lakāra (tense/mood) is used?</li><li>Which person and number are shown by the ending?</li></ol>\n<div class=\"l4-example\"><div class=\"dev\">बालकौ उद्याने क्रीडतः।</div><div class=\"iast\">bālakau udyāne krīḍataḥ.</div><b>Two boys play in the garden.</b><p>क्रीडतः is third-person dual, present, parasmaipada. बालकौ is the dual subject.</p></div>\n<p>In the later levels, you will learn to connect this verb analysis to kārakas, sentence structure, anvaya and independent reading.</p>\n"
+    },
+    {
+      "id": "l4-extra-1",
+      "title": "Present-tense verb families",
+      "intro": "Compare common present forms across persons and numbers.",
+      "html": "<h4>भू · भवति (become / be)</h4><div class=\"l4-example\"><table class=\"learning-table\"><tbody><tr><th>पुरुष / वचन</th><th>रूपम्</th><th>IAST</th></tr><tr><td>प्रथम, एक</td><td class=\"dev\">भवति</td><td>bhavati</td></tr><tr><td>प्रथम, द्वि</td><td class=\"dev\">भवतः</td><td>bhavataḥ</td></tr><tr><td>प्रथम, बहु</td><td class=\"dev\">भवन्ति</td><td>bhavanti</td></tr><tr><td>मध्यम, एक</td><td class=\"dev\">भवसि</td><td>bhavasi</td></tr><tr><td>उत्तम, एक</td><td class=\"dev\">भवामि</td><td>bhavāmi</td></tr></tbody></table></div><p>These are present active (लट्) forms. Keep person terminology in the Sanskrit grammatical sense: प्रथमपुरुष means “he/she/they”.</p>"
+    },
+    {
+      "id": "l4-extra-2",
+      "title": "Negation and commands",
+      "intro": "Read न with verbs and recognise simple imperative forms.",
+      "html": "<h4>Short contrasts · constructed practice</h4><ul><li><span class=\"dev\">सः न गच्छति।</span> <span class=\"iast\">saḥ na gacchati.</span> — He does not go.</li><li><span class=\"dev\">अहं न जानामि।</span> <span class=\"iast\">ahaṃ na jānāmi.</span> — I do not know.</li><li><span class=\"dev\">पठ।</span> <span class=\"iast\">paṭha.</span> — Read! (to one person)</li><li><span class=\"dev\">लिखत।</span> <span class=\"iast\">likhata.</span> — Write! (to more than one / respectful plural)</li></ul><p>न normally precedes the word or phrase it negates. Imperative forms vary by person and number.</p>"
+    },
+    {
+      "id": "l4-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l4-conversation",
+      "title": "Conversational Sanskrit · दिनचर्या",
+      "intro": "Talk about daily routines using present-tense verbs and time expressions.",
+      "html": "<h4>संवादः · A daily routine</h4><div class=\"l2-example\"><p class=\"dev\">भवान् प्रातः कदा उत्तिष्ठति?</p><p class=\"iast\">bhavān prātaḥ kadā uttiṣṭhati?</p><b>When do you get up in the morning? (polite masculine)</b><p class=\"dev\">अहं प्रातः षड्वादने उत्तिष्ठामि।</p><b>I get up at six in the morning.</b></div><div class=\"l2-example\"><p class=\"dev\">ततः अहं स्नानं करोमि, भोजनं च खादामि।</p><p class=\"iast\">tataḥ ahaṃ snānaṃ karomi, bhojanaṃ ca khādāmi.</p><b>Then I bathe and eat a meal.</b></div><div class=\"l2-example\"><p class=\"dev\">भवान् कुत्र गच्छति?</p><b>Where do you go?</b><p class=\"dev\">अहं विद्यालयं गच्छामि।</p><b>I go to school.</b></div><p><b>Verb drill:</b> उत्तिष्ठामि (I rise), उत्तिष्ठसि (you rise), उत्तिष्ठति (he/she rises); करोमि (I do), करोषि (you do), करोति (he/she does). Learn each as a form in its own paradigm.</p>"
+    },
+    {
+      "id": "l4-reading-expansion",
+      "title": "A short action sequence",
+      "intro": "क्रियापदानि · finite verbs",
+      "html": "<p><b>Constructed practice:</b></p><p class=\"dev\">सः उदेति। सूर्यः प्रकाशते। जनाः कार्यं कुर्वन्ति।</p><p><b>Meaning:</b> He rises. The sun shines. People do their work.</p><p>Identify finite verbs: उदेति (third singular), प्रकाशते (third singular, ātmanepada form), कुर्वन्ति (third plural). A finite verb is not the same as an infinitive or participle.</p>"
     }
   ]
 }

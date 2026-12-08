@@ -478,5 +478,65 @@
     ],
     "answer": 1,
     "explanation": "A complete beginner analysis identifies these core grammatical features."
+  },
+  {
+    "id": "l4-extra-q1",
+    "question": "भवति is which tense/mood form in this lesson?",
+    "options": [
+      "Present active (लट्)",
+      "Past passive",
+      "Future passive",
+      "Imperative"
+    ],
+    "answer": 0,
+    "explanation": "भवति is present active, third-person singular."
+  },
+  {
+    "id": "l4-extra-q2",
+    "question": "What does न गच्छति mean?",
+    "options": [
+      "Does not go",
+      "Will go",
+      "Went",
+      "Go!"
+    ],
+    "answer": 0,
+    "explanation": "न negates गच्छति."
+  },
+  {
+    "id": "l4-extra-q3",
+    "question": "पठ is addressed to whom?",
+    "options": [
+      "One person",
+      "Two people",
+      "Many people",
+      "First person"
+    ],
+    "answer": 0,
+    "explanation": "पठ is a singular imperative."
+  },
+  {
+    "id": "l4-extra-q4",
+    "question": "भवन्ति is which number?",
+    "options": [
+      "Plural",
+      "Singular",
+      "Dual",
+      "Infinitive"
+    ],
+    "answer": 0,
+    "explanation": "भवन्ति is third-person plural."
+  },
+  {
+    "id": "l4-extra-q5",
+    "question": "Which form means “I become / am”?",
+    "options": [
+      "भवामि",
+      "भवसि",
+      "भवति",
+      "भवतः"
+    ],
+    "answer": 0,
+    "explanation": "भवामि is first-person singular."
   }
 ]

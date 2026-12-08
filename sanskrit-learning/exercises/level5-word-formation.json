@@ -478,5 +478,65 @@
     ],
     "answer": 1,
     "explanation": "A staged analysis uses form, morphology and context."
+  },
+  {
+    "id": "l5-extra-q1",
+    "question": "देव + इन्द्रः gives which form?",
+    "options": [
+      "देवेन्द्रः",
+      "देविन्द्रः",
+      "देवन्द्रः",
+      "देवइन्द्रः"
+    ],
+    "answer": 0,
+    "explanation": "अ + इ combine as ए."
+  },
+  {
+    "id": "l5-extra-q2",
+    "question": "What is sandhi-viccheda?",
+    "options": [
+      "Separating a joined form",
+      "Changing tense",
+      "Declining a noun",
+      "Translating freely"
+    ],
+    "answer": 0,
+    "explanation": "Sandhi-viccheda separates a sandhied form."
+  },
+  {
+    "id": "l5-extra-q3",
+    "question": "गमनम् is related to which root?",
+    "options": [
+      "गम्",
+      "कृ",
+      "ज्ञा",
+      "पठ्"
+    ],
+    "answer": 0,
+    "explanation": "गमनम् is a nominal form associated with गम्, to go."
+  },
+  {
+    "id": "l5-extra-q4",
+    "question": "ज्ञानम् belongs to which lexical family here?",
+    "options": [
+      "ज्ञा",
+      "गम्",
+      "पठ्",
+      "भू"
+    ],
+    "answer": 0,
+    "explanation": "ज्ञानम् is associated with ज्ञा, to know."
+  },
+  {
+    "id": "l5-extra-q5",
+    "question": "Why check context after splitting sandhi?",
+    "options": [
+      "More than one analysis may be possible",
+      "Sandhi has no rules",
+      "Every split is correct",
+      "Context changes spelling only"
+    ],
+    "answer": 0,
+    "explanation": "Sound rules and meaning together help select an analysis."
   }
 ]

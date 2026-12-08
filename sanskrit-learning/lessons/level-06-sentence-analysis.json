@@ -62,6 +62,36 @@
       "title": "Integrated prose reading and comprehension",
       "intro": "Use all the tools from Levels 1–6 to read a short passage.",
       "html": "<p>Read this short passage. First identify the verbs, then connect the nouns and modifiers, and finally write the anvaya and meaning.</p><div class=\"l6-reading\"><div class=\"dev\">एकस्मिन् ग्रामे रामः नाम बालकः वसति। सः प्रतिदिनं विद्यालयं गच्छति। विद्यालये सः संस्कृतं पठति। तस्य गुरुः सरलानि वाक्यानि लिखति। रामः तानि वाक्यानि पठित्वा अर्थं जानाति।</div><div class=\"iast\">ekasmin grāme rāmaḥ nāma bālakaḥ vasati. saḥ pratidinaṃ vidyālayaṃ gacchati. vidyālaye saḥ saṃskṛtaṃ paṭhati. tasya guruḥ saralāni vākyāni likhati. rāmaḥ tāni vākyāni paṭhitvā arthaṃ jānāti.</div><p><b>Meaning:</b> In a certain village lives a boy named Rāma. He goes to school every day. At school he studies Sanskrit. His teacher writes simple sentences. Having read those sentences, Rāma understands the meaning.</p></div><h4>Comprehension prompts</h4><ol><li>Where does Rāma live?</li><li>Where does he go every day?</li><li>What does he study?</li><li>Who writes simple sentences?</li><li>What does Rāma understand after reading?</li></ol><p><b>Grammar focus:</b> ग्रामे and विद्यालये are locative forms; विद्यालयम् is the destination; संस्कृतम् is the object of पठति; तस्य expresses “his”; तानि agrees with neuter plural वाक्यानि; पठित्वा is an absolutive form meaning “having read”.</p>"
+    },
+    {
+      "id": "l6-extra-1",
+      "title": "Analyse a sentence with two clauses",
+      "intro": "Identify verbs, participants and clause boundaries.",
+      "html": "<h4>Worked sentence · constructed practice</h4><div class=\"l6-example\"><div class=\"dev\">यदा वर्षा भवति तदा कृषकः क्षेत्रे कार्यं करोति।</div><div class=\"iast\">yadā varṣā bhavati tadā kṛṣakaḥ kṣetre kāryaṃ karoti.</div><p><b>Verbs:</b> भवति, करोति. <b>Time relation:</b> यदा … तदा … (“when … then …”). <b>Subject of main clause:</b> कृषकः. <b>Location:</b> क्षेत्रे.</p><p>Read each clause first, then connect them through the paired adverbs.</p></div>"
+    },
+    {
+      "id": "l6-extra-2",
+      "title": "Participles as sentence modifiers",
+      "intro": "Recognise a participle agreeing with a noun.",
+      "html": "<h4>Worked examples · constructed practice</h4><div class=\"l6-example\"><div class=\"dev\">हसन् बालकः धावति।</div><div class=\"iast\">hasan bālakaḥ dhāvati.</div><p>The laughing boy runs. हसन् is a present active participle agreeing with बालकः.</p></div><div class=\"l6-example\"><div class=\"dev\">लिखितं पत्रं पठामि।</div><div class=\"iast\">likhitaṃ patraṃ paṭhāmi.</div><p>I read the written letter. लिखितम् is a past passive participle agreeing with पत्रम्.</p></div><p>Check gender, number and case agreement between the participle and the noun it qualifies.</p></div>"
+    },
+    {
+      "id": "l6-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l6-conversation",
+      "title": "Conversational Sanskrit · अनुभववर्णनम्",
+      "intro": "Describe what happened and explain actions using connected sentences.",
+      "html": "<h4>संवादः · Talking about yesterday</h4><div class=\"l2-example\"><p class=\"dev\">ह्यः त्वं कुत्र अगच्छः?</p><p class=\"iast\">hyaḥ tvaṃ kutra agacchaḥ?</p><b>Where did you go yesterday?</b><p class=\"dev\">ह्यः अहं पुस्तकालयम् अगच्छम्।</p><b>Yesterday I went to the library.</b></div><div class=\"l2-example\"><p class=\"dev\">तत्र अहं मित्रेण सह पुस्तकं अपठम्।</p><b>There I read a book with a friend.</b></div><p><b>Grammar focus:</b> अगच्छम् is first-person singular imperfect; अगच्छः is second-person singular imperfect. मित्रेण is instrumental singular and सह expresses accompaniment. पुस्तकालयम् is accusative as goal of motion.</p><p><b>Reframe:</b> मित्रेण सह अहं पुस्तकालयम् अगच्छम्। — “With a friend, I went to the library.” The constituent order changes emphasis; case marking preserves roles.</p>"
+    },
+    {
+      "id": "l6-reading-expansion",
+      "title": "Read a finite verb and a non-finite form",
+      "intro": "तिङन्त-कृदन्तभेदः · verbal forms",
+      "html": "<p><b>Constructed pair:</b> <span class=\"dev\">रामः वनं गच्छति। वनं गत्वा सः विश्राम्यति।</span></p><p><b>Meaning:</b> Rāma goes to the forest. Having gone to the forest, he rests.</p><p>गच्छति is finite (tiṅanta); गत्वा is an absolutive (avyaya-like non-finite verbal form), not the finite verb. विश्राम्यति is finite. Use this distinction when parsing narrative prose.</p>"
     }
   ]
 }

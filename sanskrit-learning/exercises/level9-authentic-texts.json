@@ -478,5 +478,65 @@
     ],
     "answer": 1,
     "explanation": "A defensible translation is readable and accountable to the Sanskrit."
+  },
+  {
+    "id": "l9-extra-q1",
+    "question": "What should be kept distinct in textual analysis?",
+    "options": [
+      "Text, grammar and interpretation",
+      "Only text and translation",
+      "Only grammar",
+      "Only author biography"
+    ],
+    "answer": 0,
+    "explanation": "The wording, grammatical analysis and interpretation are separate layers."
+  },
+  {
+    "id": "l9-extra-q2",
+    "question": "What does padaccheda provide?",
+    "options": [
+      "Word division",
+      "Free translation",
+      "Meter only",
+      "Historical context"
+    ],
+    "answer": 0,
+    "explanation": "Padaccheda separates the words."
+  },
+  {
+    "id": "l9-extra-q3",
+    "question": "In गुरुः शिष्याय ज्ञानं ददाति, शिष्याय is what?",
+    "options": [
+      "Dative recipient",
+      "Nominative agent",
+      "Accusative object",
+      "Locative place"
+    ],
+    "answer": 0,
+    "explanation": "शिष्याय is dative singular, the recipient."
+  },
+  {
+    "id": "l9-extra-q4",
+    "question": "What does a gerundive often express?",
+    "options": [
+      "Obligation / what is to be done",
+      "Past habitual action only",
+      "A question",
+      "A location"
+    ],
+    "answer": 0,
+    "explanation": "Gerundives commonly express obligation or necessity."
+  },
+  {
+    "id": "l9-extra-q5",
+    "question": "What is a safe approach to ambiguous readings?",
+    "options": [
+      "Preserve alternatives until context resolves them",
+      "Silently choose one",
+      "Delete the difficult word",
+      "Replace it with a synonym"
+    ],
+    "answer": 0,
+    "explanation": "Record uncertainty and resolve it with evidence."
   }
 ]

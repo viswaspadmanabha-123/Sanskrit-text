@@ -358,5 +358,65 @@
     ],
     "answer": 1,
     "explanation": "किं introduces the yes/no question; त्वं पठसि means you read / study."
+  },
+  {
+    "id": "l2-extra-q1",
+    "question": "In बालिका लिखति, which word is the subject?",
+    "options": [
+      "बालिका",
+      "लिखति",
+      "Both are verbs",
+      "Neither"
+    ],
+    "answer": 0,
+    "explanation": "बालिका is the nominative subject."
+  },
+  {
+    "id": "l2-extra-q2",
+    "question": "बालकौ क्रीडतः uses which number?",
+    "options": [
+      "Dual",
+      "Singular",
+      "Plural",
+      "No number"
+    ],
+    "answer": 0,
+    "explanation": "बालकौ and क्रीडतः are dual."
+  },
+  {
+    "id": "l2-extra-q3",
+    "question": "What does कः पठति? ask?",
+    "options": [
+      "Who reads?",
+      "What is read?",
+      "Where is the book?",
+      "Who writes?"
+    ],
+    "answer": 0,
+    "explanation": "कः is the masculine nominative interrogative “who?”."
+  },
+  {
+    "id": "l2-extra-q4",
+    "question": "Which verb agrees with बालकाः?",
+    "options": [
+      "धावन्ति",
+      "धावति",
+      "धावतः",
+      "धावसि"
+    ],
+    "answer": 0,
+    "explanation": "धावन्ति is third-person plural."
+  },
+  {
+    "id": "l2-extra-q5",
+    "question": "What does न do before a verb?",
+    "options": [
+      "Negates it",
+      "Makes it plural",
+      "Marks location",
+      "Forms a question"
+    ],
+    "answer": 0,
+    "explanation": "न is the common negative particle."
   }
 ]

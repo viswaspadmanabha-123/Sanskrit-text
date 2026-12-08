@@ -623,3 +623,177 @@ button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{
 @media(max-width:900px){.topbar{padding-inline:14px}.topbar .compact-nav{gap:10px}.topbar .compact-nav a{font-size:11px}.top-actions .level-pill{display:none}.hero{min-height:260px}.hero-art{transform:scale(.7)}}
 @media(max-width:680px){.topbar{height:auto;min-height:62px;flex-wrap:wrap;padding:9px 12px;gap:8px}.topbar .compact-nav{order:3;flex:1 0 100%;justify-content:flex-start;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}.topbar .compact-nav::-webkit-scrollbar{display:none}.topbar .compact-nav a{font-size:11px}.quick-jump-label{min-width:105px}.quick-jump-label select{max-width:150px;padding:7px}.top-actions{margin-left:auto}.hero{display:block;min-height:0;padding:28px 18px}.hero-art{display:none}.hero h1{font-size:38px}.hero-lede{max-width:none}.hero-actions{gap:14px;flex-wrap:wrap}.progress-section{padding:20px 18px}.lesson-layout{grid-template-columns:1fr}.lesson-sidebar{position:static;max-height:none}.lesson-sidebar #lessonNav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}.lesson-sidebar #lessonNav>*{flex:0 0 165px}.ux-disclosure{margin:9px 10px;border-radius:11px}.ux-disclosure>summary{padding:11px 12px;font-size:12px}.course-accordion{scroll-margin-top:110px}.source-learning-section{margin:12px 8px;padding:12px;border-radius:15px}.source-learning-hero{padding:14px}.source-learning-hero h2{font-size:1.35rem}.source-learning-symbol{display:none}.source-sanskrit{line-height:1.75}.source-word-grid{max-height:160px}.ux-back-top{right:12px;bottom:12px;padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* =========================================================
+   UPANISHADS DESIGN SYSTEM — shared theme tokens
+   Source: the original Upanishads page's :root and dark-mode
+   variables. Keep both applications visually identical.
+   ========================================================= */
+:root {
+  color-scheme: light dark !important;
+  --bg:#f5f5f7;
+  --surface:#ffffff;
+  --surface2:#fafafc;
+  --fg:#1d1d1f;
+  --fg2:#424245;
+  --mut:#86868b;
+  --line:rgba(0,0,0,.08);
+  --acc:#bf5a1f;
+  --acc-soft:rgba(191,90,31,.09);
+  --acc2:#5e5ce6;
+  --sh:0 1px 1px rgba(0,0,0,.02),0 4px 18px rgba(0,0,0,.05);
+  --r:18px;
+  --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",Inter,Roboto,"Helvetica Neue",sans-serif;
+  --serif:"New York","Iowan Old Style","Charter","Georgia",serif;
+  --dev:"Noto Serif Devanagari","Kohinoor Devanagari","Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Mangal",sans-serif;
+  /* Legacy course stylesheet aliases mapped to the Upanishads tokens */
+  --ink:var(--fg); --muted:var(--mut); --paper:var(--bg);
+  --white:var(--surface); --green:var(--acc); --green2:var(--acc-soft);
+  --gold:var(--acc); --accent:var(--acc); --accent-soft:var(--acc-soft);
+}
+:root.dark {
+  color-scheme:dark !important;
+  --bg:#121214; --surface:#1c1c1e; --surface2:#232326;
+  --fg:#ececee; --fg2:#c7c7cc; --mut:#8e8e93;
+  --line:rgba(255,255,255,.08); --acc:#f0a46b;
+  --acc-soft:rgba(240,164,107,.12); --acc2:#a5a4ff;
+  --sh:0 0 0 1px rgba(255,255,255,.03),0 8px 30px rgba(0,0,0,.35);
+}
+@media(prefers-color-scheme:dark) {
+  :root:not(.light) {
+    color-scheme:dark !important;
+    --bg:#121214; --surface:#1c1c1e; --surface2:#232326;
+    --fg:#ececee; --fg2:#c7c7cc; --mut:#8e8e93;
+    --line:rgba(255,255,255,.08); --acc:#f0a46b;
+    --acc-soft:rgba(240,164,107,.12); --acc2:#a5a4ff;
+    --sh:0 0 0 1px rgba(255,255,255,.03),0 8px 30px rgba(0,0,0,.35);
+  }
+}
+:root.light {
+  color-scheme:light !important;
+  --bg:#f5f5f7; --surface:#ffffff; --surface2:#fafafc;
+  --fg:#1d1d1f; --fg2:#424245; --mut:#86868b;
+  --line:rgba(0,0,0,.08); --acc:#bf5a1f;
+  --acc-soft:rgba(191,90,31,.09); --acc2:#5e5ce6;
+  --sh:0 1px 1px rgba(0,0,0,.02),0 4px 18px rgba(0,0,0,.05);
+}
+html,body { background:var(--bg) !important; color:var(--fg) !important; }
+body,button,input,select,textarea { font-family:var(--ui) !important; }
+.study-topbar {
+  background:color-mix(in srgb,var(--bg) 72%,transparent) !important;
+  color:var(--fg) !important; border-color:var(--line) !important;
+  box-shadow:none !important;
+}
+.study-sidebar {
+  background:var(--surface) !important; color:var(--fg) !important;
+  border-color:var(--line) !important;
+}
+.study-workspace { background:var(--bg) !important; color:var(--fg) !important; }
+.study-brand,.workspace-heading h1,.workspace-tab-panel h1,
+.workspace-tab-panel h2,.workspace-tab-panel h3,
+.workspace-tab-panel h4,.workspace-tab-panel h5,
+.workspace-tab-panel h6,.workspace-tab-panel p,
+.workspace-tab-panel li,.workspace-tab-panel label,
+.workspace-tab-panel legend,.sidebar-stage {
+  color:var(--fg) !important; -webkit-text-fill-color:var(--fg) !important;
+  opacity:1 !important; text-shadow:none !important;
+}
+.workspace-crumb,.sidebar-section-label,.sidebar-stage small,
+.workspace-heading p,.workspace-tab-panel small,
+.workspace-tab-panel .muted,.workspace-tab-panel .group-heading small {
+  color:var(--mut) !important; -webkit-text-fill-color:var(--mut) !important;
+  opacity:1 !important;
+}
+.workspace-tab-panel .hero,
+.workspace-tab-panel .progress-section,
+.workspace-tab-panel .level2-hero,.workspace-tab-panel .level3-hero,
+.workspace-tab-panel .level4-hero,.workspace-tab-panel .level5-hero,
+.workspace-tab-panel .level6-hero,.workspace-tab-panel .level7-hero,
+.workspace-tab-panel .progress-card,
+.workspace-tab-panel .level2-progress-card,.workspace-tab-panel .level3-progress-card,
+.workspace-tab-panel .level4-progress-card,.workspace-tab-panel .level5-progress-card,
+.workspace-tab-panel .level6-progress-card,.workspace-tab-panel .level7-progress-card,
+.workspace-tab-panel .lesson-sidebar,.workspace-tab-panel .l2-sidebar,
+.workspace-tab-panel .l3-sidebar,.workspace-tab-panel .l4-sidebar,
+.workspace-tab-panel .l5-sidebar,.workspace-tab-panel .l6-sidebar,
+.workspace-tab-panel .l7-sidebar,.workspace-tab-panel .lesson-content,
+.workspace-tab-panel .l2-lesson-card,.workspace-tab-panel .l3-lesson-card,
+.workspace-tab-panel .l4-lesson-card,.workspace-tab-panel .l5-lesson-card,
+.workspace-tab-panel .l6-lesson-card,.workspace-tab-panel .l7-lesson-card,
+.workspace-tab-panel .quiz-card,.workspace-tab-panel .passage-reader,
+.workspace-tab-panel .l7-passage-card,.workspace-tab-panel .lab-card,
+.workspace-tab-panel .source-mantra-card,.workspace-tab-panel .source-pathway,
+.workspace-tab-panel .completion-section,.workspace-tab-panel .level2-finish,
+.workspace-tab-panel .level3-finish,.workspace-tab-panel .level4-finish,
+.workspace-tab-panel .level5-finish,.workspace-tab-panel .level6-finish,
+.workspace-tab-panel .level7-finish,.workspace-tab-panel .consonant-group,
+.workspace-tab-panel .consonant-row,.workspace-tab-panel .unit-card,
+.workspace-tab-panel .vowel-card,.workspace-tab-panel .phonetics-card,
+.workspace-tab-panel .example-card,.workspace-tab-panel .info-strip,
+.workspace-tab-panel .reveal-box,.workspace-tab-panel .source-reveal-panel,
+.workspace-tab-panel .source-word-meaning,.workspace-tab-panel .source-quiz,
+.workspace-tab-panel .exercise-card,.workspace-tab-panel .grammar-card {
+  background:var(--surface) !important; color:var(--fg) !important;
+  border-color:var(--line) !important; box-shadow:none;
+}
+.workspace-tab-panel .consonant-letters>div,
+.workspace-tab-panel .vowel-grid>div,
+.workspace-tab-panel .phonetics-vowel-grid>div,
+.workspace-tab-panel .matra-examples>div,
+.workspace-tab-panel .practice-chip,
+.workspace-tab-panel .table-wrap,
+.workspace-tab-panel .source-word {
+  background:var(--surface2) !important; color:var(--fg) !important;
+  border-color:var(--line) !important;
+}
+.workspace-tab-panel .dev,
+.workspace-tab-panel .big-akshara,
+.workspace-tab-panel .lab-sentence,
+.workspace-tab-panel .source-sanskrit,
+.workspace-tab-panel .source-word,
+.workspace-tab-panel td.dev,
+.workspace-tab-panel .consonant-letters .dev {
+  color:var(--acc) !important; -webkit-text-fill-color:var(--acc) !important;
+  opacity:1 !important; text-shadow:none !important;
+  font-family:var(--dev) !important;
+}
+.workspace-tab-panel .consonant-letters small,
+.workspace-tab-panel .matra-examples small,
+.workspace-tab-panel .learning-table td,
+.workspace-tab-panel .learning-table th,
+.workspace-tab-panel .table-wrap td,
+.workspace-tab-panel .table-wrap th {
+  color:var(--fg2) !important; -webkit-text-fill-color:var(--fg2) !important;
+  opacity:1 !important;
+}
+.workspace-tab-panel input,.workspace-tab-panel select,
+.workspace-tab-panel textarea {
+  background:var(--surface) !important; color:var(--fg) !important;
+  border:1px solid var(--line) !important;
+}
+.workspace-tabs { background:var(--line) !important; }
+.workspace-tab { color:var(--fg2) !important; }
+.workspace-tab.active { background:var(--surface) !important; color:var(--acc) !important; }
+.sidebar-stage.active { background:var(--acc-soft) !important; color:var(--acc) !important; }
+.sidebar-lesson-nav { background:var(--surface2) !important; border-color:var(--line) !important; }
+.sidebar-lesson-items button { color:var(--fg) !important; }
+.sidebar-lesson-items button.active { background:var(--acc-soft) !important; color:var(--acc) !important; }
+.workspace-tab-panel .progress-track { background:var(--line) !important; }
+.workspace-tab-panel .progress-track div { background:var(--acc) !important; }
+.workspace-tab-panel a { color:var(--acc) !important; }
+.workspace-tab-panel table { color:var(--fg) !important; }
+.workspace-tab-panel th { background:var(--surface2) !important; color:var(--fg2) !important; }
+.workspace-tab-panel td { color:var(--fg) !important; }
+
+/* Phase 7 · shared grammar reference */
+.grammar-reference-section{padding:clamp(1rem,3vw,2.5rem);margin:2rem auto;max-width:1200px}.grammar-reference-content{margin-top:1.2rem}.grammar-ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem}.grammar-ref-card{background:var(--surface,#fff);border:1px solid var(--border,rgba(0,0,0,.12));border-radius:16px;padding:1rem;min-width:0}.grammar-ref-card h3{margin-top:0}.grammar-ref-card section{margin:1rem 0}.grammar-ref-card .table-wrap{max-width:100%;overflow-x:auto}.grammar-ref-card table{width:100%;border-collapse:collapse}.grammar-ref-card td,.grammar-ref-card th{padding:.45rem;border-bottom:1px solid var(--border,rgba(0,0,0,.1));text-align:left;vertical-align:top}.grammar-ref-card .l2-example{margin:.7rem 0;padding:.8rem;border-radius:12px;background:var(--background,#f5f5f7)}.grammar-ref-card .dev{font-size:1.12em;overflow-wrap:anywhere}.grammar-reference-section a{color:var(--accent,#bf5a1f)}
+
+/* Phase 11: lakara selector and classical grammar bridge */
+.classical-grammar-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin:18px 0}
+.classical-grammar-card{background:var(--surface, #fff);border:1px solid var(--line, #ddd);border-radius:14px;padding:16px;min-width:0}
+.classical-grammar-card b{display:block;font-family:serif;font-size:1.25rem;color:var(--text, #222);overflow-wrap:anywhere}
+.classical-grammar-card span{display:block;color:var(--muted, #666);font-size:.88rem;margin:4px 0 9px}
+.classical-grammar-card p{margin:0 0 10px;line-height:1.55}
+.classical-grammar-card small{display:block;color:var(--accent, #a54f20);line-height:1.45}
+#verbLakaraWrap[hidden]{display:none}

@@ -314,5 +314,583 @@
       "Who welcomed the travellers?",
       "What did they do after the rain stopped?"
     ]
+  },
+  "meghaduta11": {
+    "title": "Meghadūta 1.1 · The exiled yakṣa",
+    "level": "Kālidāsa · Classical mahākāvya · Pūrvamegha 1.1",
+    "text": "कश्चित् कान्ताविरहगुरुणा स्वाधिकारात्प्रमत्तः\nशापेनास्तङ्गमितमहिमा वर्षभोग्येण भर्तुः ।\nयक्षश्चक्रे जनकतनयास्नानपुण्योदकेषु\nस्निग्धच्छायातरुषु वसतिं रामगिर्याश्रमेषु ॥",
+    "iast": "kaścit kāntāvirahaguruṇā svādhikārāt pramattaḥ\nśāpenāstaṅgamitamahimā varṣabhogyeṇa bhartuḥ |\nyakṣaś cakre janakatanayāsnānapuṇyodakeṣu\nsnigdhacchāyātaruṣu vasatiṃ rāmagiryāśrameṣu ||",
+    "translation": "A certain yakṣa, negligent in his duty because of the weight of separation from his beloved, had his splendour diminished by his lord's curse, which was to be endured for a year. He made his dwelling in the hermitages of Rāmagiri, among trees with pleasant shade and waters made sacred by the bathing of Janaka's daughter.",
+    "vocabulary": [
+      [
+        "कश्चित्",
+        "a certain one; nominative singular masculine"
+      ],
+      [
+        "कान्ताविरहगुरुणा",
+        "by the heaviness of separation from his beloved; instrumental singular"
+      ],
+      [
+        "स्वाधिकारात्",
+        "from his own duty / charge; ablative singular"
+      ],
+      [
+        "प्रमत्तः",
+        "negligent, heedless; past passive participle, nominative singular"
+      ],
+      [
+        "शापेन",
+        "by a curse; instrumental singular"
+      ],
+      [
+        "अस्तङ्गमितमहिमा",
+        "whose glory had been brought low; compound"
+      ],
+      [
+        "वर्षभोग्येण",
+        "to be endured for a year; instrumental singular agreeing with शापेन"
+      ],
+      [
+        "भर्तुः",
+        "of the lord / master; genitive singular"
+      ],
+      [
+        "यक्षः",
+        "yakṣa; nominative singular"
+      ],
+      [
+        "वसतिम्",
+        "dwelling; accusative singular"
+      ],
+      [
+        "रामगिर्याश्रमेषु",
+        "in the hermitages of Rāmagiri; locative plural"
+      ]
+    ],
+    "grammar": [
+      [
+        "कश्चित् यक्षः",
+        "The main subject is कश्चित् यक्षः; the adjective कश्चित् agrees with यक्षः."
+      ],
+      [
+        "कान्ताविरहगुरुणा",
+        "Instrumental singular; expresses the cause or burden associated with the yakṣa's negligence."
+      ],
+      [
+        "स्वाधिकारात् प्रमत्तः",
+        "प्रमत्तः is a participial adjective; स्वाधिकारात् is an ablative complement."
+      ],
+      [
+        "शापेन ... वर्षभोग्येण",
+        "Instrumental phrase describing the curse; वर्षभोग्येण agrees with शापेन."
+      ],
+      [
+        "यक्षः ... वसतिं चक्रे",
+        "The main verbal expression is वसतिं चक्रे, literally 'made a dwelling'."
+      ],
+      [
+        "रामगिर्याश्रमेषु",
+        "Locative plural indicating the place of residence."
+      ]
+    ],
+    "questions": [
+      "Identify the main subject and the main verbal expression.",
+      "Which words express the cause or burden behind the yakṣa's negligence?",
+      "Explain the case and function of रामगिर्याश्रमेषु.",
+      "Which participial expression describes the yakṣa?"
+    ],
+    "source": "Kālidāsa, Meghadūta, Pūrvamegha 1.1; Sanskrit text checked against Sanskrit Documents.",
+    "sourceUrl": "https://sanskritdocuments.org/doc_z_misc_major_works/meghanew.html"
+  },
+  "meghaduta12": {
+    "title": "Meghadūta 1.2 · The cloud appears",
+    "level": "Kālidāsa · Classical mahākāvya · Pūrvamegha 1.2",
+    "text": "तस्मिन्नद्रौ कतिचिदबलाविप्रयुक्तः स कामी\nनीत्वा मासान् कनकवलयभ्रंशरिक्तप्रकोष्ठः ।\nआषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं\nवप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥",
+    "iast": "tasminn adrau katicid abalāviprayuktaḥ sa kāmī\nnītvā māsān kanakavalayabhraṃśariktaprakoṣṭhaḥ |\nāṣāḍhasya prathamadivase megham āśliṣṭasānuṃ\nvaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||",
+    "translation": "On that mountain, the lovesick yakṣa, separated from his wife for some months and with his wrist empty because his golden bracelet had slipped away, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, looking like an elephant playfully rubbing against an embankment.",
+    "vocabulary": [
+      [
+        "तस्मिन् अद्रौ",
+        "on that mountain; locative singular"
+      ],
+      [
+        "अबलाविप्रयुक्तः",
+        "separated from his wife; nominative singular masculine"
+      ],
+      [
+        "कामी",
+        "the lovesick one; nominative singular"
+      ],
+      [
+        "नीत्वा",
+        "having spent / passed; absolutive"
+      ],
+      [
+        "मासान्",
+        "months; accusative plural"
+      ],
+      [
+        "कनकवलयभ्रंशरिक्तप्रकोष्ठः",
+        "whose wrist was empty due to the loss of a golden bracelet; compound"
+      ],
+      [
+        "आषाढस्य प्रथमदिवसे",
+        "on the first day of Āṣāḍha; locative expression"
+      ],
+      [
+        "मेघम्",
+        "cloud; accusative singular"
+      ],
+      [
+        "ददर्श",
+        "saw; perfect, third person singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "स कामी",
+        "Subject of ददर्श; सः is represented by स before क."
+      ],
+      [
+        "नीत्वा मासान्",
+        "क्त्वान्त absolutive नीत्वा relates the preceding period of separation to the main action."
+      ],
+      [
+        "मेघम् ... ददर्श",
+        "Accusative object followed by the finite verb ददर्श."
+      ],
+      [
+        "आषाढस्य प्रथमदिवसे",
+        "Locative time expression: 'on the first day of Āṣāḍha'."
+      ],
+      [
+        "अबलाविप्रयुक्तः",
+        "Past passive participial adjective describing the yakṣa."
+      ]
+    ],
+    "questions": [
+      "What is the finite verb, and what is its subject?",
+      "Identify the absolutive and explain the action sequence.",
+      "Which compound describes the yakṣa's wrist?",
+      "What visual comparison is made in the final compound?"
+    ],
+    "source": "Kālidāsa, Meghadūta, Pūrvamegha 1.2; reading follows the Sanskrit Documents text, with normalised spacing.",
+    "sourceUrl": "https://sanskritdocuments.org/doc_z_misc_major_works/meghanew.html"
+  },
+  "shakuntala11": {
+    "title": "Abhijñānaśākuntalam · Act 1, verse 11",
+    "level": "Kālidāsa · Sanskrit drama · Prathamo'ṅkaḥ",
+    "text": "तत्साधुकृतसन्धानं प्रतिसंहर सायकम् ।\nआर्तत्राणाय वः शस्त्रं न प्रहर्तुमनागसि ॥",
+    "iast": "tat sādhukṛtasaṃdhānaṃ pratisaṃhara sāyakam |\nārtatrāṇāya vaḥ śastraṃ na prahartum anāgasi ||",
+    "translation": "Therefore, withdraw the arrow that has been carefully fitted to the bow. Your weapon is meant to protect the distressed, not to strike the guiltless.",
+    "vocabulary": [
+      [
+        "तत्",
+        "therefore / then; discourse connector"
+      ],
+      [
+        "साधुकृतसन्धानम्",
+        "well-fitted / carefully prepared; compound adjective"
+      ],
+      [
+        "प्रतिसंहर",
+        "withdraw; imperative, second person singular"
+      ],
+      [
+        "सायकम्",
+        "arrow; accusative singular"
+      ],
+      [
+        "आर्तत्राणाय",
+        "for the protection of the distressed; dative singular"
+      ],
+      [
+        "वः",
+        "your / for you; enclitic pronoun"
+      ],
+      [
+        "शस्त्रम्",
+        "weapon; nominative singular neuter"
+      ],
+      [
+        "प्रहर्तुम्",
+        "to strike; infinitive"
+      ],
+      [
+        "अनागसि",
+        "on the guiltless / one who is not at fault; locative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "प्रतिसंहर",
+        "लोट्, मध्यमपुरुष, एकवचन; an imperative command."
+      ],
+      [
+        "सायकम्",
+        "Accusative object of प्रतिसंहर."
+      ],
+      [
+        "आर्तत्राणाय",
+        "Dative of purpose: 'for the protection of those in distress'."
+      ],
+      [
+        "प्रहर्तुम्",
+        "तुमुनन्त infinitive expressing the action that the weapon is not intended to perform."
+      ],
+      [
+        "न ... प्रहर्तुम्",
+        "Negation applies to the infinitive construction."
+      ]
+    ],
+    "questions": [
+      "Identify the imperative verb and its person and number.",
+      "What is the object of प्रतिसंहर?",
+      "Explain the function of आर्तत्राणाय.",
+      "What contrast is expressed by the two infinitive-purpose ideas?"
+    ],
+    "source": "Kālidāsa, Abhijñānaśākuntalam, Act 1, verse 11; Sanskrit Documents transcription.",
+    "sourceUrl": "https://sanskritdocuments.org/doc_z_misc_major_works/shaakuntala.html"
+  },
+  "bhasa_svapna": {
+    "title": "Svapnavāsavadattam · Act 1, verse 12",
+    "level": "Bhāsa · Sanskrit drama · First act · IAST source transcription",
+    "text": "",
+    "iast": "visrabdhaṃ hariṇāś caranty acakitā deśāgatapratyayā vṛkṣāḥ puṣpaphalaiḥ samṛddhaviṭapāḥ sarve dayārakṣitāḥ |\nbhūyiṣṭhaṃ kapilāni gokuladhanāny akṣetravatyo diśo niḥsandigdham idaṃ dhūmo hi bahvāśrayaḥ ||",
+    "translation": "The deer move about without fear; the trees, reassured by the place, are richly laden with flowers and fruits, all protected by compassion. The cattle herds are mostly tawny; the directions show no cultivated fields; and the smoke is unmistakably supported by many fires. These are signs of a hermitage.",
+    "vocabulary": [
+      [
+        "visrabdham",
+        "confidently, without fear"
+      ],
+      [
+        "hariṇaḥ",
+        "deer; nominative plural"
+      ],
+      [
+        "acakitāḥ",
+        "unafraid; nominative plural"
+      ],
+      [
+        "vṛkṣāḥ",
+        "trees; nominative plural"
+      ],
+      [
+        "puṣpaphalaiḥ",
+        "with flowers and fruits; instrumental plural"
+      ],
+      [
+        "samṛddhaviṭapāḥ",
+        "having richly flourishing branches; nominative plural"
+      ],
+      [
+        "dayārakṣitāḥ",
+        "protected by compassion; nominative plural"
+      ],
+      [
+        "gokuladhanāni",
+        "whose wealth is cattle herds; neuter plural compound"
+      ],
+      [
+        "akṣetravatyaḥ diśaḥ",
+        "directions without fields; nominative plural feminine"
+      ],
+      [
+        "dhūmaḥ",
+        "smoke; nominative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "hariṇāḥ ... caranti",
+        "The passage opens with a plural subject and finite verb: 'deer move about'."
+      ],
+      [
+        "vṛkṣāḥ ... samṛddhaviṭapāḥ",
+        "Nominative plural agreement between the trees and their descriptive compound."
+      ],
+      [
+        "puṣpaphalaiḥ",
+        "Instrumental plural associated with abundance / flourishing."
+      ],
+      [
+        "dayārakṣitāḥ",
+        "Past passive participle in nominative plural, describing the trees / surroundings."
+      ],
+      [
+        "diśaḥ",
+        "Feminine nominative plural; the following adjective akṣetravatyaḥ agrees with it."
+      ],
+      [
+        "धूमो हि बह्वाश्रयः",
+        "The final clause uses smoke as evidence of many inhabited hermitage fires."
+      ]
+    ],
+    "questions": [
+      "List two signs that the speaker uses to identify a hermitage.",
+      "Find the plural finite verb and its subject.",
+      "Identify one participial or compound adjective and the noun it describes.",
+      "Why is this passage useful for learning descriptive prose in Sanskrit drama?"
+    ],
+    "source": "Bhāsa, Svapnavāsavadattam, Act 1, passage BhSv_1.12; IAST transcription from GRETIL. Devanāgarī has not been supplied here.",
+    "sourceUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bhAsa-svapnavAsavadatta.htm"
+  },
+  "pancatantra11": {
+    "title": "Pañcatantra · Mitrabheda 1.1",
+    "level": "Classical fable · source text (IAST)",
+    "text": "",
+    "iast": "vardhamāno mahān snehaḥ siṃha-go-vṛṣayor vane |\npiśunenātilubdhena jambukena vināśitaḥ ||",
+    "translation": "A great friendship between a lion and a bull, growing in the forest, was destroyed by a malicious and greedy jackal.",
+    "source": "Pañcatantra, Mitrabheda, opening verse. Electronic text based on Ramchandra Jha, Vidyabhavan Sanskrit Grantha Mala 17, 6th ed. (1991); variants occur across editions.",
+    "sourceUrl": "https://ignca.gov.in/sanskrit/pancatantra.pdf",
+    "vocabulary": [
+      [
+        "vardhamānaḥ",
+        "growing, increasing; nominative singular masculine"
+      ],
+      [
+        "mahān snehaḥ",
+        "great affection/friendship; nominative singular"
+      ],
+      [
+        "siṃha-go-vṛṣayoḥ",
+        "of the lion and the bull; genitive dual compound"
+      ],
+      [
+        "vane",
+        "in the forest; locative singular"
+      ],
+      [
+        "piśunena",
+        "by a slanderous person; instrumental singular"
+      ],
+      [
+        "atilubdhena",
+        "by an exceedingly greedy one; instrumental singular"
+      ],
+      [
+        "jambukena",
+        "by a jackal; instrumental singular"
+      ],
+      [
+        "vināśitaḥ",
+        "destroyed; past passive participle, nominative singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "siṃha-go-vṛṣayoḥ",
+        "Genitive dual: the friendship belongs to / exists between the lion and bull."
+      ],
+      [
+        "vane",
+        "Locative singular gives the setting."
+      ],
+      [
+        "piśunena ... jambukena",
+        "Instrumental singulars identify the agent in a passive construction."
+      ],
+      [
+        "vināśitaḥ",
+        "Past passive participle agrees with snehaḥ."
+      ],
+      [
+        "vardhamānaḥ",
+        "Present active participle used adjectivally; agrees with snehaḥ."
+      ]
+    ],
+    "questions": [
+      "What is the grammatical number of siṃha-go-vṛṣayoḥ?",
+      "Which word gives the location?",
+      "Identify the agent of vināśitaḥ.",
+      "Which noun does vardhamānaḥ qualify?"
+    ]
+  },
+  "hitopadesha11": {
+    "title": "Hitopadeśa · Mitralābha 1.1",
+    "level": "Classical fable literature · source text (IAST)",
+    "text": "",
+    "iast": "kāvya-śāstra-vinodena kālo gacchati dhīmatām |\nvyasanena tu mūrkhāṇāṃ nidrayā kalahena vā ||",
+    "translation": "The time of the wise passes in the enjoyment of poetry and treatises; that of fools, however, passes in vice, sleep, or quarrel.",
+    "source": "Nārāyaṇa, Hitopadeśa, Mitralābha 1.1. Text and translation reference: Pramāṇa digital text; compare GRETIL’s Hitopadeśa listing.",
+    "sourceUrl": "https://indike.org/pramana/in.lit.short_stories.pancatantra-works.hitopadesa.1",
+    "vocabulary": [
+      [
+        "kāvya-śāstra-vinodena",
+        "through enjoyment of poetry and treatises; instrumental singular"
+      ],
+      [
+        "kālaḥ",
+        "time; nominative singular"
+      ],
+      [
+        "gacchati",
+        "goes, passes; present, 3rd singular"
+      ],
+      [
+        "dhīmatām",
+        "of the wise; genitive plural"
+      ],
+      [
+        "vyasanena",
+        "through vice / addiction; instrumental singular"
+      ],
+      [
+        "mūrkhāṇām",
+        "of fools; genitive plural"
+      ],
+      [
+        "nidrayā",
+        "by sleep; instrumental singular"
+      ],
+      [
+        "kalahena",
+        "by quarrel; instrumental singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "kālaḥ gacchati",
+        "Subject–verb agreement: nominative singular subject and 3rd person singular verb."
+      ],
+      [
+        "dhīmatām / mūrkhāṇām",
+        "Genitive plurals: ‘of the wise’ and ‘of fools’."
+      ],
+      [
+        "vinodena / vyasanena / nidrayā / kalahena",
+        "Instrumental forms express the means or manner by which time passes."
+      ],
+      [
+        "tu",
+        "Contrastive particle: ‘however’."
+      ],
+      [
+        "vā",
+        "Alternative particle: ‘or’; here it coordinates nidrayā and kalahena."
+      ]
+    ],
+    "questions": [
+      "Find the subject and finite verb.",
+      "What is the function of dhīmatām?",
+      "List the instrumental singular forms.",
+      "What contrast is expressed by tu?"
+    ]
+  },
+  "meghaduta13": {
+    "title": "Kālidāsa · Meghadūta 1.3",
+    "level": "Authentic classical poetry · advanced guided reading",
+    "text": "",
+    "iast": "tasya sthitvā katham api puraḥ ketakādhānahetor\nantarbāṣpaś ciram anucaro rājarājasya dadhyau |\nmeghāloke bhavati sukhino 'py anyathāvṛtti cetaḥ\nkaṇṭhāśleṣapraṇayini jane kiṃ punar dūrasaṃsthe ||",
+    "translation": "Having somehow stood before the cloud, the attendant of the Lord of the Yakṣas pondered for a long time, holding back tears. At the sight of a cloud even the mind of a happy person changes; how much more so when the beloved, eager for an embrace, is far away.",
+    "vocabulary": [
+      [
+        "sthitvā",
+        "having stood · absolutive"
+      ],
+      [
+        "anucaraḥ",
+        "attendant · nominative singular"
+      ],
+      [
+        "dadhyau",
+        "pondered · perfect, third singular"
+      ],
+      [
+        "meghāloke",
+        "at the sight of a cloud · locative"
+      ],
+      [
+        "cetaḥ",
+        "mind · neuter"
+      ],
+      [
+        "dūrasaṃsthe",
+        "being far away · locative"
+      ]
+    ],
+    "grammar": [
+      [
+        "sthitvā",
+        "Absolutive; a non-finite form, not the main finite verb."
+      ],
+      [
+        "dadhyau",
+        "Perfect tense, third-person singular; main finite verb."
+      ],
+      [
+        "meghāloke",
+        "Locative singular compound."
+      ],
+      [
+        "dūrasaṃsthe jane",
+        "Locative phrase describing the distant beloved."
+      ]
+    ],
+    "questions": [
+      "Which form is the finite verb in this verse?",
+      "What is the grammatical form of sthitvā?",
+      "What contrast is made between a beloved nearby and one far away?"
+    ],
+    "source": "GRETIL text, based on S. K. De / V. Raghavan edition. IAST source transcription.",
+    "sourceUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
+  },
+  "meghaduta14": {
+    "title": "Kālidāsa · Meghadūta 1.4",
+    "level": "Authentic classical poetry · advanced guided reading",
+    "text": "",
+    "iast": "pratyāsanne nabhasi dayitājīvitālambanārthī\njīmūtena svakuśalamayīṃ hārayiṣyan pravṛttim |\nsa pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya tasmai\nprītaḥ prītipramukhavacanaṃ svāgataṃ vyājahāra ||",
+    "translation": "As the sky drew near, wishing to send through the cloud news that would sustain his beloved’s life, he gladly welcomed it with words beginning in affection, after preparing an offering of fresh kuṭaja flowers.",
+    "vocabulary": [
+      [
+        "pratyāsanne",
+        "having drawn near · locative form"
+      ],
+      [
+        "nabhasi",
+        "in the sky · locative singular"
+      ],
+      [
+        "jīmūtena",
+        "by/through the cloud · instrumental singular"
+      ],
+      [
+        "hārayiṣyan",
+        "intending to cause to be conveyed · future active participle"
+      ],
+      [
+        "pravṛttim",
+        "news/report · accusative singular"
+      ],
+      [
+        "vyājahāra",
+        "spoke/uttered · perfect, third singular"
+      ]
+    ],
+    "grammar": [
+      [
+        "pratyāsanne nabhasi",
+        "Locative framing; the sky is described as having drawn near."
+      ],
+      [
+        "hārayiṣyan",
+        "Future active participle agreeing with the masculine subject."
+      ],
+      [
+        "pravṛttim",
+        "Accusative singular object of the causative sense."
+      ],
+      [
+        "vyājahāra",
+        "Perfect tense, third-person singular; finite verb."
+      ]
+    ],
+    "questions": [
+      "Identify the main finite verb.",
+      "What does jīmūtena express?",
+      "What is the grammatical form of hārayiṣyan?"
+    ],
+    "source": "GRETIL text, based on S. K. De / V. Raghavan edition. IAST source transcription.",
+    "sourceUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm"
   }
 }

@@ -478,5 +478,65 @@
     ],
     "answer": 0,
     "explanation": "A valid analysis should fit all the grammatical clues and context."
+  },
+  {
+    "id": "l6-extra-q1",
+    "question": "In हसन् बालकः धावति, हसन् is what?",
+    "options": [
+      "Present active participle",
+      "Finite past verb",
+      "Infinitive",
+      "Indeclinable noun"
+    ],
+    "answer": 0,
+    "explanation": "हसन् is a present active participle agreeing with बालकः."
+  },
+  {
+    "id": "l6-extra-q2",
+    "question": "In लिखितं पत्रं, लिखितम् agrees with what?",
+    "options": [
+      "पत्रम्",
+      "अहम्",
+      "पठामि",
+      "No noun"
+    ],
+    "answer": 0,
+    "explanation": "लिखितम् is neuter accusative singular, agreeing with पत्रम्."
+  },
+  {
+    "id": "l6-extra-q3",
+    "question": "What should be located first in a complex sentence?",
+    "options": [
+      "Finite verbs",
+      "Only adjectives",
+      "Punctuation alone",
+      "English word order"
+    ],
+    "answer": 0,
+    "explanation": "Finite verbs help establish clause structure."
+  },
+  {
+    "id": "l6-extra-q4",
+    "question": "यदा … तदा expresses what?",
+    "options": [
+      "When … then",
+      "Although … because",
+      "If … unless",
+      "Neither … nor"
+    ],
+    "answer": 0,
+    "explanation": "यदा and तदा form a temporal pair."
+  },
+  {
+    "id": "l6-extra-q5",
+    "question": "Why is kāraka not identical to vibhakti?",
+    "options": [
+      "One is semantic relation; one is inflectional form",
+      "They are identical",
+      "Both are verb tenses",
+      "Both are meters"
+    ],
+    "answer": 0,
+    "explanation": "Kāraka describes relation to the action; vibhakti is case inflection."
   }
 ]

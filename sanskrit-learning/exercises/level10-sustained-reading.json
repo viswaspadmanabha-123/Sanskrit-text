@@ -478,5 +478,137 @@
     ],
     "answer": 1,
     "explanation": "The course consistently distinguishes source wording, grammar and interpretation."
+  },
+  {
+    "id": "l10-extra-q1",
+    "question": "What is the first step in sustained reading?",
+    "options": [
+      "Read the text accurately as a whole",
+      "Translate every word immediately",
+      "Skip variant readings",
+      "Begin with interpretation"
+    ],
+    "answer": 0,
+    "explanation": "First establish the text and read it accurately."
+  },
+  {
+    "id": "l10-extra-q2",
+    "question": "Why consult an edition when variants occur?",
+    "options": [
+      "To know the textual basis",
+      "To avoid grammar",
+      "To change the author’s wording",
+      "To remove context"
+    ],
+    "answer": 0,
+    "explanation": "The edition provides the basis for the reading adopted."
+  },
+  {
+    "id": "l10-extra-q3",
+    "question": "What does पुनः पुनः mean?",
+    "options": [
+      "Repeatedly",
+      "Immediately",
+      "Rarely",
+      "Silently"
+    ],
+    "answer": 0,
+    "explanation": "पुनः पुनः means again and again."
+  },
+  {
+    "id": "l10-extra-q4",
+    "question": "Which form in the passage means “should support”?",
+    "options": [
+      "समर्थयेत्",
+      "दृश्यन्ते",
+      "पठितव्यः",
+      "ज्ञातव्यः"
+    ],
+    "answer": 0,
+    "explanation": "समर्थयेत् is optative third-person singular."
+  },
+  {
+    "id": "l10-extra-q5",
+    "question": "How should conclusions be presented?",
+    "options": [
+      "Supported by textual evidence",
+      "As guesses without evidence",
+      "Without noting uncertainty",
+      "By ignoring context"
+    ],
+    "answer": 0,
+    "explanation": "The passage recommends supporting conclusions with evidence."
+  },
+  {
+    "id": "l10q46",
+    "question": "In the source-guided Pañcatantra opening, what does the locative phrase जनपदे contribute?",
+    "options": [
+      "It marks the setting",
+      "It marks the direct object",
+      "It marks the instrument",
+      "It marks possession"
+    ],
+    "answer": 0,
+    "explanation": "A locative phrase can establish the geographical setting."
+  },
+  {
+    "id": "l10q47",
+    "question": "In the form आहूय, which construction is being practised?",
+    "options": [
+      "Infinitive",
+      "Absolutive",
+      "Passive finite verb",
+      "Future participle"
+    ],
+    "answer": 1,
+    "explanation": "आहूय is an absolutive, marking an action prior to the main verb."
+  },
+  {
+    "id": "l10q48",
+    "question": "Why does the course link to the Pañcatantra edition instead of copying its full text?",
+    "options": [
+      "The text has no Devanāgarī",
+      "The edition notes restrictions on copying and reposting",
+      "The text is not Sanskrit",
+      "The source has no edition information"
+    ],
+    "answer": 1,
+    "explanation": "The source page requests that its prepared text not be copied or reposted without permission."
+  },
+  {
+    "id": "l10q49",
+    "question": "What should a learner do when editions differ?",
+    "options": [
+      "Silently choose one reading",
+      "Ignore the source note",
+      "Record the variant and identify the edition used",
+      "Replace it with a modern paraphrase"
+    ],
+    "answer": 2,
+    "explanation": "Edition awareness is part of responsible textual reading."
+  },
+  {
+    "id": "l10q50",
+    "question": "In a compound, what should be identified before proposing a vigraha?",
+    "options": [
+      "Only the number of syllables",
+      "The head word and syntactic relation",
+      "The English translation",
+      "The metre alone"
+    ],
+    "answer": 1,
+    "explanation": "A compound analysis must be supported by its syntax and context."
+  },
+  {
+    "id": "l10q51",
+    "question": "What is the recommended first translation of a dense prose sentence?",
+    "options": [
+      "A polished literary translation",
+      "A literal translation showing grammatical relations",
+      "A summary only",
+      "A free retelling"
+    ],
+    "answer": 1,
+    "explanation": "A literal draft makes grammatical decisions visible before producing fluent English."
   }
 ]

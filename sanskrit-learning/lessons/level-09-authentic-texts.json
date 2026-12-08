@@ -62,6 +62,41 @@
       "title": "Independent text study and translation",
       "intro": "Produce a defensible reading with evidence, not merely a fluent paraphrase.",
       "html": "<p>Your final reading record should allow another student to see how you reached the translation.</p><h4>Independent reading sheet</h4><ol><li>Source and passage reference</li><li>Original text, copied accurately</li><li>Sandhi split / padapāṭha</li><li>Word-by-word morphology and gloss</li><li>Anvaya</li><li>Literal translation</li><li>Fluent translation</li><li>Contextual or interpretive notes</li><li>Questions and alternative readings</li></ol><div class='l7-callout'>A good translation is both readable and accountable to the Sanskrit. Every important choice should be traceable to a form, construction or contextual clue.</div><p>For the passages below, attempt your own analysis before revealing the supplied translation and notes.</p>"
+    },
+    {
+      "id": "l9-extra-1",
+      "title": "Compare text, grammar and interpretation",
+      "intro": "Keep the received wording separate from your grammatical inference.",
+      "html": "<h4>Three-column reading discipline</h4><ol><li><b>Text:</b> copy the exact words and punctuation from the edition you are using.</li><li><b>Grammar:</b> record the form, case, number, gender, verbal category and syntactic relation.</li><li><b>Interpretation:</b> explain what the passage communicates in its literary or philosophical context.</li></ol><p>For a compound, record a possible vigraha separately from the text. For an ambiguous form, preserve alternatives until context resolves them.</p>"
+    },
+    {
+      "id": "l9-extra-2",
+      "title": "Build a padapāṭha and anvaya",
+      "intro": "Practise a repeatable analysis sequence on a short constructed verse-like sentence.",
+      "html": "<h4>Constructed practice sentence</h4><div class=\"l9-example\"><div class=\"dev\">गुरुः शिष्याय ज्ञानं ददाति।</div><div class=\"iast\">guruḥ śiṣyāya jñānaṃ dadāti.</div><p><b>Padapāṭha:</b> गुरुः । शिष्याय । ज्ञानम् । ददाति ।</p><p><b>Anvaya:</b> गुरुः शिष्याय ज्ञानं ददाति।</p><p><b>Grammar:</b> गुरुः — nominative singular, agent; शिष्याय — dative singular, recipient; ज्ञानम् — accusative singular, object; ददाति — present, third-person singular.</p></div><p>This is a learner-created example, not a quotation from a śāstra or kāvya.</p>"
+    },
+    {
+      "title": "Pañcatantra and Hitopadeśa: prose and verse together",
+      "intro": "Narrative collections alternate prose framing with verse maxims. Learn to switch reading strategies between the two.",
+      "html": "<p>The <em>Pañcatantra</em> and <em>Hitopadeśa</em> are not simply collections of isolated verses: prose introduces speakers and situations, while verse often condenses a judgement or principle.</p><p>In the reader, compare <strong>Mitrabheda 1.1</strong> with <strong>Mitralābha 1.1</strong>. In each, identify the finite verb first, then the case endings that explain who or what is related to it.</p><ol><li>Mark each nominative subject.</li><li>Circle each instrumental phrase.</li><li>Underline genitive forms and state what noun or idea they qualify.</li><li>Translate the verse only after identifying its syntax.</li></ol><p>Remember that the selected source editions may differ in readings; retain the cited edition when recording a textual observation.</p>"
+    },
+    {
+      "id": "l9-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l9-conversation",
+      "title": "Conversational Sanskrit · मतं प्रमाणं च",
+      "intro": "Express an opinion, give a reason and refer to a passage.",
+      "html": "<h4>संवादः · Giving an opinion</h4><div class=\"l2-example\"><p class=\"dev\">अस्य श्लोकस्य भावः कः?</p><b>What is the sense of this verse?</b><p class=\"dev\">मम मते, अत्र विरहस्य वर्णनम् अस्ति।</p><b>In my view, separation is being described here.</b></div><div class=\"l2-example\"><p class=\"dev\">कस्मात् एवं मन्यसे?</p><b>Why do you think so?</b><p class=\"dev\">यतः कविः मेघं दूतत्वेन कल्पयति।</p><b>Because the poet imagines the cloud as a messenger.</b></div><p><b>Useful discourse markers:</b> मम मते (in my opinion), यतः (because), अतः (therefore), तथापि (nevertheless), उदाहरणार्थम् (for example), अस्मिन् श्लोके (in this verse).</p><p><b>Speaking task:</b> State one interpretation, support it with a word or phrase from the passage, and acknowledge one alternative interpretation.</p>"
+    },
+    {
+      "id": "l9-reading-expansion",
+      "title": "Meghadūta 1.2: compounds and narrative time",
+      "intro": "मेघदूतम् १.२ · समासः",
+      "html": "<p><b>Authentic source text · same GRETIL edition:</b></p><p class=\"dev\">तस्मिन्नद्रौ कतिचिदबलाविप्रयुक्तः स कामी<br>नीत्वा मासान् कनकवलयभ्रंशरिक्तप्रकोष्ठः ।<br>आषाढस्य प्रथमदिवसे मेघमाश्लिष्टसानुं<br>वप्रक्रीडापरिणतगजप्रेक्षणीयं ददर्श ॥</p><p class=\"iast\">tasminn adrau kati cid abalāviprayuktaḥ sa kāmī<br>nītvā māsān kanakavalayabhraṃśariktaprakoṣṭhaḥ |<br>āṣāḍhasya prathamadivase megham āśliṣṭasānuṃ<br>vaprakrīḍāpariṇatagajaprekṣaṇīyaṃ dadarśa ||</p><p><b>Study gloss:</b> Having spent some months separated from his beloved on that mountain, the lovesick yakṣa, his wrist empty from the slipping off of his golden bracelet, saw on the first day of Āṣāḍha a cloud embracing the mountain peak, beautiful like an elephant at play on a slope.</p><p><b>Grammar focus:</b> नीत्वा is absolutive; मासान् is accusative plural; आषाढस्य and प्रथमदिवसे mark time; मेघम् is the object of ददर्श; ददर्श is perfect third singular. Long compounds are adjective forms agreeing with the noun they describe. <a href=\"https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm\" target=\"_blank\" rel=\"noopener\">Source edition</a>.</p>"
     }
   ]
 }

@@ -173,5 +173,77 @@
     "meaning": "thus; quotation marker",
     "type": "indeclinable",
     "note": "Often marks the end of quoted or reported words."
+  },
+  {
+    "dev": "गृहम्",
+    "iast": "gṛham",
+    "meaning": "house",
+    "note": "Neuter noun; locative singular गृहे means “in the house”."
+  },
+  {
+    "dev": "विद्यालयः",
+    "iast": "vidyālayaḥ",
+    "meaning": "school",
+    "note": "Masculine a-stem noun."
+  },
+  {
+    "dev": "नदी",
+    "iast": "nadī",
+    "meaning": "river",
+    "note": "Feminine ī-stem noun."
+  },
+  {
+    "dev": "वृक्षः",
+    "iast": "vṛkṣaḥ",
+    "meaning": "tree",
+    "note": "Masculine a-stem noun."
+  },
+  {
+    "dev": "मार्गः",
+    "iast": "mārgaḥ",
+    "meaning": "road, path",
+    "note": "Masculine a-stem noun."
+  },
+  {
+    "dev": "अश्वः",
+    "iast": "aśvaḥ",
+    "meaning": "horse",
+    "note": "Masculine a-stem noun."
+  },
+  {
+    "dev": "गजः",
+    "iast": "gajaḥ",
+    "meaning": "elephant",
+    "note": "Masculine a-stem noun."
+  },
+  {
+    "dev": "पुष्पम्",
+    "iast": "puṣpam",
+    "meaning": "flower",
+    "note": "Neuter a-stem noun."
+  },
+  {
+    "dev": "माता",
+    "iast": "mātā",
+    "meaning": "mother",
+    "note": "Irregular feminine kinship noun."
+  },
+  {
+    "dev": "पिता",
+    "iast": "pitā",
+    "meaning": "father",
+    "note": "Irregular masculine kinship noun."
+  },
+  {
+    "dev": "दिनम्",
+    "iast": "dinam",
+    "meaning": "day",
+    "note": "Neuter a-stem noun."
+  },
+  {
+    "dev": "रात्रिः",
+    "iast": "rātriḥ",
+    "meaning": "night",
+    "note": "Feminine i-stem noun."
   }
 ]

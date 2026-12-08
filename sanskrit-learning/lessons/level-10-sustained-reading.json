@@ -62,6 +62,81 @@
       "title": "Cumulative reading assessment and next steps",
       "intro": "Evaluate whether you can read unfamiliar connected Sanskrit with a transparent method.",
       "html": "<p>At the end of this level, attempt an unfamiliar passage without looking at a translation. Work for 45–60 minutes, then compare your analysis with a reliable reference if one is available.</p><h4>Self-assessment</h4><ul><li><b>Text handling:</b> preserve the source and resolve sandhi carefully.</li><li><b>Morphology:</b> justify forms from stems, roots and endings.</li><li><b>Syntax:</b> identify main and subordinate clauses.</li><li><b>Discourse:</b> track referents and logical connections.</li><li><b>Translation:</b> preserve meaning before improving style.</li><li><b>Scholarship:</b> distinguish text, grammar, interpretation and uncertainty.</li></ul><p>After Level 10, continue by selecting one author or genre—narrative, kāvya, drama, philosophical prose or śāstra—and read regularly with a grammar, dictionary and a trustworthy edition.</p>"
+    },
+    {
+      "id": "l10-extra-1",
+      "title": "Maintain coherence across a longer passage",
+      "intro": "Track topic, reference, time and logical progression over multiple sentences.",
+      "html": "<h4>Connected prose · original learner passage</h4><div class=\"l10-example\"><div class=\"dev\">एकस्मिन् ग्रामे वृद्धः आचार्यः वसति स्म। प्रतिदिनं सः बालकान् संस्कृतं पाठयति स्म। ते प्रथमं शब्दान् अपठन्, अनन्तरं वाक्यानि अरचयन्। शनैः शनैः ते लघूनि कथानकानि अपि अवगन्तुं समर्थाः अभवन्।</div><div class=\"iast\">ekasmin grāme vṛddhaḥ ācāryaḥ vasati sma. pratidinaṃ saḥ bālakān saṃskṛtaṃ pāṭhayati sma. te prathamaṃ śabdān apaṭhan, anantaraṃ vākyāni aracayan. śanaiḥ śanaiḥ te laghūni kathānakāni api avagantuṃ samarthāḥ abhavan.</div><p><b>Reading map:</b> setting → teacher’s daily activity → students’ first task → next task → resulting ability.</p><p><b>Grammar focus:</b> imperfect/periphrastic past constructions with स्म; infinitive अवगन्तुम्; adjective agreement in लघूनि कथानकानि.</p></div><p>Read once for the narrative arc before parsing every form.</p>"
+    },
+    {
+      "id": "l10-extra-2",
+      "title": "Write an independent reading commentary",
+      "intro": "Turn grammatical observations into a concise, evidence-based commentary.",
+      "html": "<h4>Commentary template</h4><ol><li><b>Text and source:</b> work, chapter/verse, edition and any variant readings.</li><li><b>Structure:</b> sentence boundaries, clauses and finite verbs.</li><li><b>Forms:</b> explain only the forms that affect the construction or meaning.</li><li><b>Anvaya:</b> give a grammatically justified prose order.</li><li><b>Translation:</b> distinguish literal sense from fluent rendering.</li><li><b>Interpretation:</b> connect the passage to its immediate context without claiming more than the text supports.</li></ol><p>Keep uncertain readings marked as uncertain; do not silently repair the source.</p>"
+    },
+    {
+      "title": "Daṇḍin: untangling compound-rich prose",
+      "intro": "Daṇḍin’s opening description is a compact exercise in identifying the head noun and unpacking long compounds.",
+      "html": "<p><strong>Text:</strong> Daṇḍin, <em>Daśakumāracarita</em>, Pūrvapīṭhikā 1.1.</p><p>The selected GRETIL text has uneven word segmentation. Do not assume every visible sequence is a separate word. Locate the head noun <em>nagarī</em>, then work backwards through its feminine agreeing modifiers.</p><ol><li>Find the finite verb <em>asti</em>.</li><li>Identify <em>puṣpapurī nāma nagarī</em> as the existential subject phrase.</li><li>Segment the long compounds into semantic units.</li><li>Check gender, case and number agreement before translating.</li></ol><p><a href=\"https://www.gretil.uni-goettingen.de/gretil/corpustei/transformations/html/sa_daNDin-dazakumAracarita.htm\" target=\"_blank\" rel=\"noopener\">Open GRETIL text</a>.</p>"
+    },
+    {
+      "title": "Bāṇa: participles and ornate narrative",
+      "intro": "Bāṇa’s prose layers simultaneous actions through participles and compounds. Build a clause map before translating.",
+      "html": "<p><strong>Text:</strong> Bāṇabhaṭṭa, <em>Harṣacarita</em>, Prathama Ucchvāsa.</p><p>In the selected passage, distinguish the main narrative predicate from participial descriptions. <em>adhitiṣṭhan</em>, <em>kurvan</em> and <em>bhāvayan</em> describe circumstances or simultaneous activities; <em>āsāṃ-cakre</em> carries the narrative forward.</p><ol><li>Mark the main finite verb.</li><li>Group the participles with the subject they describe.</li><li>Identify the instrumental phrase describing the divine retinue.</li><li>Find the object of <em>bhāvayan</em>.</li><li>Write a literal syntactic translation, then a readable literary translation.</li></ol><p>The passage is presented in IAST from the cited electronic edition; no Devanāgarī transcription has been invented.</p><p><a href=\"https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bANa-harSacarita.htm\" target=\"_blank\" rel=\"noopener\">Open GRETIL text</a>.</p>"
+    },
+    {
+      "title": "Independent story · Chapter 1: The lost manuscript",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "html": "<p><strong>Reader selection:</strong> Chapter 1 · The lost manuscript</p><ol><li>Read the Devanāgarī passage aloud.</li><li>Mark finite verbs and identify their subjects.</li><li>Find the non-finite forms and explain their function.</li><li>Map each noun to its case and syntactic role.</li><li>Write a literal translation before consulting the fluent translation.</li><li>Answer the comprehension prompts independently.</li></ol><p>Use the passage selector below and choose <em>Chapter 1 · The lost manuscript</em>. Reveal the panels only after making your own attempt.</p>"
+    },
+    {
+      "title": "Independent story · Chapter 2: The empty shelf",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "html": "<p><strong>Reader selection:</strong> Chapter 2 · The empty shelf</p><ol><li>Read the Devanāgarī passage aloud.</li><li>Mark finite verbs and identify their subjects.</li><li>Find the non-finite forms and explain their function.</li><li>Map each noun to its case and syntactic role.</li><li>Write a literal translation before consulting the fluent translation.</li><li>Answer the comprehension prompts independently.</li></ol><p>Use the passage selector below and choose <em>Chapter 2 · The empty shelf</em>. Reveal the panels only after making your own attempt.</p>"
+    },
+    {
+      "title": "Independent story · Chapter 3: Following the clue",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "html": "<p><strong>Reader selection:</strong> Chapter 3 · Following the clue</p><ol><li>Read the Devanāgarī passage aloud.</li><li>Mark finite verbs and identify their subjects.</li><li>Find the non-finite forms and explain their function.</li><li>Map each noun to its case and syntactic role.</li><li>Write a literal translation before consulting the fluent translation.</li><li>Answer the comprehension prompts independently.</li></ol><p>Use the passage selector below and choose <em>Chapter 3 · Following the clue</em>. Reveal the panels only after making your own attempt.</p>"
+    },
+    {
+      "title": "Independent story · Chapter 4: The careful examination",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "html": "<p><strong>Reader selection:</strong> Chapter 4 · The careful examination</p><ol><li>Read the Devanāgarī passage aloud.</li><li>Mark finite verbs and identify their subjects.</li><li>Find the non-finite forms and explain their function.</li><li>Map each noun to its case and syntactic role.</li><li>Write a literal translation before consulting the fluent translation.</li><li>Answer the comprehension prompts independently.</li></ol><p>Use the passage selector below and choose <em>Chapter 4 · The careful examination</em>. Reveal the panels only after making your own attempt.</p>"
+    },
+    {
+      "title": "Independent story · Chapter 5: Returning the book",
+      "intro": "Read this chapter before revealing its translation. Treat the vocabulary and grammar panels as evidence for your own analysis, not as a substitute for reading.",
+      "html": "<p><strong>Reader selection:</strong> Chapter 5 · Returning the book</p><ol><li>Read the Devanāgarī passage aloud.</li><li>Mark finite verbs and identify their subjects.</li><li>Find the non-finite forms and explain their function.</li><li>Map each noun to its case and syntactic role.</li><li>Write a literal translation before consulting the fluent translation.</li><li>Answer the comprehension prompts independently.</li></ol><p>Use the passage selector below and choose <em>Chapter 5 · Returning the book</em>. Reveal the panels only after making your own attempt.</p>"
+    },
+    {
+      "title": "Authentic text lab · Pañcatantra opening (Mitrabheda)",
+      "intro": "This lesson uses an identified electronic edition of the Pañcatantra. The source text remains on its host site; this course provides a reading route and grammatical tasks, not a republished copy.",
+      "html": "<p><strong>Reader selection:</strong> Pañcatantra · Mitrabheda · opening narrative</p><ol><li>Open the linked source edition from the reader card.</li><li>Read the paragraph beginning <em>tadyathānuśrūyate</em>.</li><li>Identify the setting phrase and the introduction of King Amarashakti.</li><li>Analyse अस्ति, बभूव, आहूय and प्रोवाच.</li><li>Mark the locative, genitive and accusative phrases.</li><li>Write your own translation before consulting another translation.</li></ol><p><strong>Edition caution:</strong> the electronic source identifies a 1991 printed base text and explicitly notes variant readings across editions. Treat this as one witness, not the only possible text.</p>"
+    },
+    {
+      "title": "Authentic text lab · Vardhamānaka narrative",
+      "intro": "Move from short clauses to connected prose. Use the source-linked reader card and work in small sentence groups.",
+      "html": "<p><strong>Reader selection:</strong> Pañcatantra · Mitrabheda · Vardhamānaka episode</p><ol><li>Read the merchant’s introduction and his thought at night.</li><li>Separate prose narration from embedded verses.</li><li>Track the merchant, the caravan and Sañjīvaka as discourse participants.</li><li>Split compounds and explain their grammatical relationships.</li><li>Analyse absolutives and participles before translating.</li><li>Write a literal translation, then a fluent narrative translation.</li></ol><p>Do not silently normalize variant readings. Record uncertain forms and compare another edition if available.</p>"
+    },
+    {
+      "id": "l10-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l10-conversation",
+      "title": "Conversational Sanskrit · स्वतन्त्रचर्चा",
+      "intro": "Hold a short discussion about a text, explain uncertainty and ask for clarification.",
+      "html": "<h4>संवादः · Discussing a difficult passage</h4><div class=\"l2-example\"><p class=\"dev\">अस्य वाक्यस्य अन्वयः स्पष्टः नास्ति।</p><b>The prose order of this sentence is not clear.</b><p class=\"dev\">कृपया पदच्छेदं पुनः दर्शयतु।</p><b>Please show the word division again.</b><p class=\"dev\">अत्र एतत् पदं तृतीयाविभक्तौ अस्ति इति मे प्रतिभाति।</p><b>It seems to me that this word is in the instrumental case.</b></div><div class=\"l2-example\"><p class=\"dev\">भवतः व्याख्या युक्ता, किन्तु अन्यः पाठभेदः अपि अस्ति।</p><b>Your explanation is reasonable, but another textual reading also exists.</b></div><p><b>Useful scholarly phrases:</b> इति मे प्रतिभाति (it seems to me); अत्र संशयः अस्ति (there is a doubt here); पाठभेदः (variant reading); प्रमाणम् (evidence); पुनर्विचारः आवश्यकः (reconsideration is needed).</p><p><b>Task:</b> Explain a grammatical analysis in four sentences, mark what is certain and what remains uncertain, and ask one precise question.</p>"
+    },
+    {
+      "id": "l10-reading-expansion",
+      "title": "Meghadūta 1.3–1.4: syntax in context",
+      "intro": "मेघदूतम् १.३–१.४ · स्वतन्त्रविश्लेषणम्",
+      "html": "<p><b>Authentic source text (IAST as transcribed in GRETIL):</b></p><p class=\"iast\">tasya sthitvā katham api puraḥ ketakādhānahetor<br>antarbāṣpaś ciram anucaro rājarājasya dadhyau |<br>meghāloke bhavati sukhino 'py anyathāvṛtti cetaḥ<br>kaṇṭhāśleṣapraṇayini jane kiṃ punar dūrasaṃsthe || 1.3 ||</p><p class=\"iast\">pratyāsanne nabhasi dayitājīvitālambanārthī<br>jīmūtena svakuśalamayīṃ hārayiṣyan pravṛttim |<br>sa pratyagraiḥ kuṭajakusumaiḥ kalpitārghāya tasmai<br>prītaḥ prītipramukhavacanaṃ svāgataṃ vyājahāra || 1.4 ||</p><p><b>Study focus:</b> 1.3 contrasts the effect of seeing a cloud on those whose beloved is near and far away. 1.4 shows the yakṣa preparing to address the cloud. Analyse the absolutive स्थित्वा, participle हārayiṣyan (future active participle), locative phrase मेघालोके, and the compounds कण्ठाश्लेषप्रणयिन् and स्वकुशलमयीम्.</p><p><b>Note:</b> IAST is retained here because the selected source transcription is being used directly; do not treat a newly generated Devanāgarī rendering as a verified edition. <a href=\"https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-meghadUta.htm\" target=\"_blank\" rel=\"noopener\">GRETIL source</a>.</p>"
     }
   ]
 }
