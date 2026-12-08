@@ -1,0 +1,387 @@
+{
+  "student": {
+    "title": "A student's day",
+    "level": "Intermediate",
+    "text": "एकः छात्रः प्रातः उत्तिष्ठति। सः स्नानं कृत्वा विद्यालयं गच्छति। मार्गे गच्छन् सः मित्रं पश्यति। मित्रेण सह सम्भाष्य सः समयेन विद्यालयं प्राप्नोति। विद्यालये पठन् सः नूतनं ज्ञानं लभते।",
+    "iast": "ekaḥ chātraḥ prātaḥ uttiṣṭhati. saḥ snānaṃ kṛtvā vidyālayaṃ gacchati. mārge gacchan saḥ mitraṃ paśyati. mitreṇa saha sambhāṣya saḥ samayena vidyālayaṃ prāpnoti. vidyālaye paṭhan saḥ nūtanaṃ jñānaṃ labhate.",
+    "translation": "A student gets up in the morning. Having bathed, he goes to school. While going on the road, he sees a friend. Having spoken with the friend, he reaches school on time. Studying at school, he gains new knowledge.",
+    "vocabulary": [
+      [
+        "एकः",
+        "one; a certain"
+      ],
+      [
+        "छात्रः",
+        "student"
+      ],
+      [
+        "प्रातः",
+        "in the morning"
+      ],
+      [
+        "उत्तिष्ठति",
+        "gets up"
+      ],
+      [
+        "स्नानम्",
+        "bath"
+      ],
+      [
+        "कृत्वा",
+        "having done"
+      ],
+      [
+        "मार्गे",
+        "on the road"
+      ],
+      [
+        "मित्रम्",
+        "friend"
+      ],
+      [
+        "सम्भाष्य",
+        "having spoken"
+      ],
+      [
+        "समयेन",
+        "on time"
+      ],
+      [
+        "ज्ञानम्",
+        "knowledge"
+      ],
+      [
+        "लभते",
+        "obtains"
+      ]
+    ],
+    "grammar": [
+      [
+        "कृत्वा",
+        "absolutive from कृ; prior action"
+      ],
+      [
+        "गच्छन्",
+        "present participle agreeing with सः"
+      ],
+      [
+        "सम्भाष्य",
+        "absolutive; action before reaching"
+      ],
+      [
+        "पठन्",
+        "present participle agreeing with सः"
+      ],
+      [
+        "मित्रेण सह",
+        "instrumental with सह"
+      ],
+      [
+        "विद्यालये",
+        "locative; at school"
+      ]
+    ],
+    "questions": [
+      "What does the student do before going to school?",
+      "Whom does he see on the road?",
+      "Identify two absolutives.",
+      "Identify two present participles.",
+      "Where does he gain new knowledge?"
+    ]
+  },
+  "teacher": {
+    "title": "The teacher and the students",
+    "level": "Intermediate",
+    "text": "गुरुः कक्षायां प्रविशति। छात्राः उत्थाय तं नमन्ति। गुरुः पुस्तकं उद्घाट्य पाठं पठति। यः छात्रः सावधानतया शृणोति सः प्रश्नान् सम्यक् उत्तरति। पाठं श्रुत्वा सर्वे छात्राः अभ्यासं कुर्वन्ति।",
+    "iast": "guruḥ kakṣāyāṃ praviśati. chātrāḥ utthāya taṃ namanti. guruḥ pustakaṃ udghāṭya pāṭhaṃ paṭhati. yaḥ chātraḥ sāvadhānatayā śṛṇoti saḥ praśnān samyak uttarati. pāṭhaṃ śrutvā sarve chātrāḥ abhyāsaṃ kurvanti.",
+    "translation": "The teacher enters the classroom. The students rise and bow to him. The teacher opens the book and reads the lesson. The student who listens attentively answers the questions correctly. Having heard the lesson, all the students practise.",
+    "vocabulary": [
+      [
+        "कक्षायाम्",
+        "in the classroom"
+      ],
+      [
+        "प्रविशति",
+        "enters"
+      ],
+      [
+        "उत्थाय",
+        "having risen"
+      ],
+      [
+        "नमन्ति",
+        "bow"
+      ],
+      [
+        "उद्घाट्य",
+        "having opened"
+      ],
+      [
+        "पाठः",
+        "lesson"
+      ],
+      [
+        "सावधानतया",
+        "attentively"
+      ],
+      [
+        "शृणोति",
+        "listens"
+      ],
+      [
+        "सम्यक्",
+        "correctly"
+      ],
+      [
+        "अभ्यासम्",
+        "practice"
+      ]
+    ],
+    "grammar": [
+      [
+        "उत्थाय",
+        "absolutive; prior to bowing"
+      ],
+      [
+        "उद्घाट्य",
+        "absolutive; prior to reading"
+      ],
+      [
+        "यः … सः",
+        "relative-correlative construction"
+      ],
+      [
+        "श्रुत्वा",
+        "absolutive; having heard"
+      ],
+      [
+        "कक्षायाम्",
+        "locative singular"
+      ],
+      [
+        "सर्वे छात्राः",
+        "masculine nominative plural"
+      ]
+    ],
+    "questions": [
+      "Where does the teacher enter?",
+      "What do the students do when he enters?",
+      "What does the teacher do after opening the book?",
+      "Explain the यः … सः pair.",
+      "Find three absolutives."
+    ]
+  },
+  "farmer": {
+    "title": "The diligent farmer",
+    "level": "Intermediate",
+    "text": "एकः कृषकः ग्रामे वसति। सः प्रतिदिनं प्रातः क्षेत्रं गच्छति। क्षेत्रे कार्यं कुर्वन् सः बीजानि वपति। वृष्टिं दृष्ट्वा कृषकः प्रसन्नः भवति। यः कृषकः परिश्रमं करोति सः उत्तमं फलम् लभते।",
+    "iast": "ekaḥ kṛṣakaḥ grāme vasati. saḥ pratidinaṃ prātaḥ kṣetraṃ gacchati. kṣetre kāryaṃ kurvan saḥ bījāni vapati. vṛṣṭiṃ dṛṣṭvā kṛṣakaḥ prasannaḥ bhavati. yaḥ kṛṣakaḥ pariśramaṃ karoti saḥ uttamaṃ phalam labhate.",
+    "translation": "A farmer lives in a village. Every day he goes to the field in the morning. While working in the field, he sows seeds. Seeing the rainfall, the farmer becomes happy. The farmer who works hard obtains a good result.",
+    "vocabulary": [
+      [
+        "कृषकः",
+        "farmer"
+      ],
+      [
+        "ग्रामे",
+        "in a village"
+      ],
+      [
+        "क्षेत्रम्",
+        "field"
+      ],
+      [
+        "कार्यं कुर्वन्",
+        "working"
+      ],
+      [
+        "बीजानि",
+        "seeds"
+      ],
+      [
+        "वपति",
+        "sows"
+      ],
+      [
+        "वृष्टिम्",
+        "rainfall"
+      ],
+      [
+        "दृष्ट्वा",
+        "having seen"
+      ],
+      [
+        "प्रसन्नः",
+        "pleased"
+      ],
+      [
+        "फलम्",
+        "result; fruit"
+      ]
+    ],
+    "grammar": [
+      [
+        "कुर्वन्",
+        "present participle from कृ"
+      ],
+      [
+        "दृष्ट्वा",
+        "absolutive from दृश्"
+      ],
+      [
+        "यः … सः",
+        "relative-correlative construction"
+      ],
+      [
+        "ग्रामे / क्षेत्रे",
+        "locative forms"
+      ],
+      [
+        "बीजानि",
+        "neuter accusative plural"
+      ]
+    ],
+    "questions": [
+      "Where does the farmer live?",
+      "What does he sow?",
+      "What makes him happy?",
+      "Identify the participle.",
+      "Translate the final sentence."
+    ]
+  },
+  "library": {
+    "title": "In the library",
+    "level": "Intermediate",
+    "text": "बालिका पुस्तकालयं गच्छति। तत्र सा मित्रेण सह पुस्तकानि पश्यति। यत् पुस्तकं सा इच्छति तत् सा गृहं नयति। पुस्तकं गृहीत्वा सा शान्तचित्ता उपविशति। पठन्ती सा नूतनान् विचारान् जानाति।",
+    "iast": "bālikā pustakālayaṃ gacchati. tatra sā mitreṇa saha pustakāni paśyati. yat pustakaṃ sā icchati tat sā gṛhaṃ nayati. pustakaṃ gṛhītvā sā śāntacittā upaviśati. paṭhantī sā nūtanān vicārān jānāti.",
+    "translation": "A girl goes to the library. There she looks at books with a friend. She takes home the book that she wants. Having taken the book, she sits with a calm mind. While reading, she learns new ideas.",
+    "vocabulary": [
+      [
+        "पुस्तकालयम्",
+        "library"
+      ],
+      [
+        "तत्र",
+        "there"
+      ],
+      [
+        "सा",
+        "she"
+      ],
+      [
+        "पुस्तकानि",
+        "books"
+      ],
+      [
+        "इच्छति",
+        "wants"
+      ],
+      [
+        "गृहम्",
+        "home"
+      ],
+      [
+        "नयति",
+        "takes; leads"
+      ],
+      [
+        "गृहीत्वा",
+        "having taken"
+      ],
+      [
+        "शान्तचित्ता",
+        "calm-minded"
+      ],
+      [
+        "विचारान्",
+        "ideas"
+      ]
+    ],
+    "grammar": [
+      [
+        "यत् … तत्",
+        "neuter relative-correlative pair"
+      ],
+      [
+        "मित्रेण सह",
+        "instrumental with सह"
+      ],
+      [
+        "गृहीत्वा",
+        "absolutive; having taken"
+      ],
+      [
+        "पठन्ती",
+        "feminine present participle agreeing with सा"
+      ],
+      [
+        "तत्र",
+        "indeclinable adverb; there"
+      ]
+    ],
+    "questions": [
+      "Where does the girl go?",
+      "With whom does she look at books?",
+      "Which book does she take home?",
+      "Identify the absolutive.",
+      "What does she learn?"
+    ]
+  },
+  "l7p1": {
+    "id": "l7p1",
+    "title": "A visit to the library",
+    "level": "Intermediate · original learner prose",
+    "text": "एकः छात्रः पुस्तकालयं गच्छति। तत्र सः अनेकानि पुस्तकानि पश्यति। सः संस्कृतव्याकरणस्य पुस्तकं गृह्णाति। ततः मित्रेण सह उपविश्य पठति।",
+    "iast": "ekaḥ chātraḥ pustakālayaṃ gacchati. tatra saḥ anekāni pustakāni paśyati. saḥ saṃskṛtavyākaraṇasya pustakaṃ gṛhṇāti. tataḥ mitreṇa saha upaviśya paṭhati.",
+    "translation": "A student goes to the library. There he sees many books. He takes a book on Sanskrit grammar. Then, sitting with a friend, he studies.",
+    "vocabulary": [
+      [
+        "पुस्तकालयम्",
+        "library; accusative singular"
+      ],
+      [
+        "अनेकानि",
+        "many; neuter accusative plural"
+      ],
+      [
+        "व्याकरणस्य",
+        "of grammar; genitive singular"
+      ],
+      [
+        "गृह्णाति",
+        "takes; present, third person singular"
+      ],
+      [
+        "उपविश्य",
+        "having sat down; absolutive"
+      ],
+      [
+        "मित्रेण सह",
+        "with a friend; instrumental + सह"
+      ]
+    ],
+    "grammar": [
+      [
+        "तत्र",
+        "indeclinable adverb: there"
+      ],
+      [
+        "पुस्तकानि",
+        "neuter accusative plural, object of पश्यति"
+      ],
+      [
+        "संस्कृतव्याकरणस्य",
+        "genitive compound expression modifying पुस्तकम्"
+      ],
+      [
+        "उपविश्य",
+        "prior action expressed by an absolutive"
+      ]
+    ],
+    "questions": [
+      "What does the student take?",
+      "Which form indicates “having sat down”?"
+    ],
+    "source": "Original learner-created prose for graded reading; not a quotation from a classical work."
+  }
+}

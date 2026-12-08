@@ -1,0 +1,93 @@
+{
+  "title": "Stage 12 · Sanskrit Translation Workshop — अनुवादाभ्यासः",
+  "description": "A source-led workshop for translating Sanskrit into English and reflecting on translation choices. The selected text's own source translation and anvayārtha are used only when present.",
+  "principles": [
+    {
+      "title": "Read the complete unit first",
+      "body": "Read the selected mantra or verse without translating word by word immediately. Identify its speaker, topic and sentence boundary where the source supplies them."
+    },
+    {
+      "title": "Establish the words",
+      "body": "Use the supplied padapāṭha and meanings. Distinguish a source gloss from a complete grammatical analysis; do not assume that every gloss gives case, number or syntactic function."
+    },
+    {
+      "title": "Use anvaya as a bridge",
+      "body": "Where available, compare the source's prose arrangement with the continuous text. Anvaya helps expose relationships, but it is not a replacement for grammatical reasoning."
+    },
+    {
+      "title": "Draft a close translation",
+      "body": "Preserve the source's main relations and important terms. Keep uncertain words or constructions visible in a note rather than silently guessing."
+    },
+    {
+      "title": "Make the English readable",
+      "body": "After the close draft, improve English flow without adding ideas that are not supported by the Sanskrit or the supplied source explanation."
+    },
+    {
+      "title": "Compare and revise",
+      "body": "Reveal the source anvayārtha and translation only after drafting. Record one agreement, one difference and one question for further study."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the best first step before translating a mantra?",
+      "options": [
+        "Immediately replace every word with an English word",
+        "Read the complete unit and establish its context and boundaries",
+        "Ignore the speaker and surrounding passage"
+      ],
+      "answer": 1,
+      "why": "A complete first reading helps establish the unit, speaker and context before word-level decisions."
+    },
+    {
+      "q": "What is the role of padapāṭha in this workshop?",
+      "options": [
+        "It supplies separated word entries and any meanings recorded in the source",
+        "It always gives a complete grammatical parse",
+        "It replaces the need to read the continuous text"
+      ],
+      "answer": 0,
+      "why": "Padapāṭha supports word recognition; a gloss should not be mistaken for a complete morphological or syntactic analysis."
+    },
+    {
+      "q": "How should you use anvaya?",
+      "options": [
+        "As a prose-order aid, checking its relationship to the original text",
+        "As an unrelated English translation",
+        "As proof that every word has only one possible meaning"
+      ],
+      "answer": 0,
+      "why": "Anvaya helps make sentence order and relationships easier to inspect, but still needs grammatical and contextual interpretation."
+    },
+    {
+      "q": "What should you do when a construction remains uncertain?",
+      "options": [
+        "Invent the most fluent meaning",
+        "Hide the uncertainty",
+        "Record the uncertainty and identify what evidence is missing"
+      ],
+      "answer": 2,
+      "why": "A responsible translation records uncertainty and distinguishes evidence from inference."
+    },
+    {
+      "q": "When making English more readable, what must remain true?",
+      "options": [
+        "The translation may add any explanatory idea",
+        "The wording should remain supported by the Sanskrit and source context",
+        "The Sanskrit word order must be copied mechanically"
+      ],
+      "answer": 1,
+      "why": "Readable English is desirable, but it must not introduce unsupported meaning."
+    },
+    {
+      "q": "When should the supplied source translation be revealed in the exercise?",
+      "options": [
+        "Before reading the Sanskrit",
+        "After making your own draft",
+        "Instead of attempting a translation"
+      ],
+      "answer": 1,
+      "why": "Drafting first makes the comparison meaningful and encourages active comprehension."
+    }
+  ],
+  "note": "The workshop does not automatically grade free-form translations. Source translations and anvayārtha are displayed only when those fields exist in the selected source entry. They are treated as the source project's supplied interpretation, not silently replaced with a new translation."
+}

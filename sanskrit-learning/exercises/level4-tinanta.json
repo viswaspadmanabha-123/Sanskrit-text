@@ -1,0 +1,542 @@
+[
+  {
+    "id": "l4q01",
+    "question": "What is a dhātu?",
+    "options": [
+      "A noun ending",
+      "A verbal root",
+      "A case",
+      "A prefix"
+    ],
+    "answer": 1,
+    "explanation": "A dhātu is a verbal root."
+  },
+  {
+    "id": "l4q02",
+    "question": "What is tiṅanta?",
+    "options": [
+      "A finite verb form with a tiṅ ending",
+      "A compound noun",
+      "An adjective",
+      "A punctuation mark"
+    ],
+    "answer": 0,
+    "explanation": "Tiṅanta refers to finite verbal forms."
+  },
+  {
+    "id": "l4q03",
+    "question": "Which is the root for 'read / study'?",
+    "options": [
+      "गम्",
+      "भू",
+      "पठ्",
+      "लभ्"
+    ],
+    "answer": 2,
+    "explanation": "पठ् is the root for read/study."
+  },
+  {
+    "id": "l4q04",
+    "question": "Which is the common present stem of गम्?",
+    "options": [
+      "गम",
+      "गच्छ",
+      "गमि",
+      "गन्त"
+    ],
+    "answer": 1,
+    "explanation": "The common present stem is गच्छ-, as in गच्छति."
+  },
+  {
+    "id": "l4q05",
+    "question": "How many traditional gaṇas (verb classes) are there?",
+    "options": [
+      "Five",
+      "Eight",
+      "Ten",
+      "Twelve"
+    ],
+    "answer": 2,
+    "explanation": "Traditional Sanskrit grammar groups roots into ten classes."
+  },
+  {
+    "id": "l4q06",
+    "question": "Which person means the speaker: I / we?",
+    "options": [
+      "प्रथमपुरुष",
+      "मध्यमपुरुष",
+      "उत्तमपुरुष",
+      "None"
+    ],
+    "answer": 2,
+    "explanation": "उत्तमपुरुष is first person."
+  },
+  {
+    "id": "l4q07",
+    "question": "Which Sanskrit grammatical person label means third person?",
+    "options": [
+      "प्रथमपुरुष",
+      "मध्यमपुरुष",
+      "उत्तमपुरुष",
+      "द्विवचन"
+    ],
+    "answer": 0,
+    "explanation": "प्रथमपुरुष is third person."
+  },
+  {
+    "id": "l4q08",
+    "question": "Which number refers to exactly two?",
+    "options": [
+      "एकवचन",
+      "द्विवचन",
+      "बहुवचन",
+      "लकार"
+    ],
+    "answer": 1,
+    "explanation": "दvivacana is dual."
+  },
+  {
+    "id": "l4q09",
+    "question": "Which pada pattern does the model root पठ् use here?",
+    "options": [
+      "Ātmanepada",
+      "Parasmaipada",
+      "Both equally",
+      "No pada"
+    ],
+    "answer": 1,
+    "explanation": "The model conjugation of पठ् shown here is parasmaipada."
+  },
+  {
+    "id": "l4q10",
+    "question": "Which model root is shown in ātmanepada?",
+    "options": [
+      "पठ्",
+      "भू",
+      "गम्",
+      "लभ्"
+    ],
+    "answer": 3,
+    "explanation": "लभ् is presented as an ātmanepada model."
+  },
+  {
+    "id": "l4q11",
+    "question": "What is the present-tense lakāra?",
+    "options": [
+      "लङ्",
+      "लृट्",
+      "लट्",
+      "लोट्"
+    ],
+    "answer": 2,
+    "explanation": "लट् is the present indicative."
+  },
+  {
+    "id": "l4q12",
+    "question": "What is the imperfect past lakāra?",
+    "options": [
+      "लङ्",
+      "लट्",
+      "विधिलिङ्",
+      "लोट्"
+    ],
+    "answer": 0,
+    "explanation": "लङ् is the imperfect."
+  },
+  {
+    "id": "l4q13",
+    "question": "What is the simple future lakāra?",
+    "options": [
+      "लट्",
+      "लृट्",
+      "लङ्",
+      "लोट्"
+    ],
+    "answer": 1,
+    "explanation": "लृट् is the simple future."
+  },
+  {
+    "id": "l4q14",
+    "question": "Which lakāra commonly expresses commands?",
+    "options": [
+      "विधिलिङ्",
+      "लङ्",
+      "लोट्",
+      "लृट्"
+    ],
+    "answer": 2,
+    "explanation": "लोट् is the imperative."
+  },
+  {
+    "id": "l4q15",
+    "question": "Which lakāra commonly expresses 'should / may'?",
+    "options": [
+      "लोट्",
+      "विधिलिङ्",
+      "लट्",
+      "लङ्"
+    ],
+    "answer": 1,
+    "explanation": "विधिलिङ् is the optative."
+  },
+  {
+    "id": "l4q16",
+    "question": "Which form means 'he reads'?",
+    "options": [
+      "पठसि",
+      "पठामि",
+      "पठति",
+      "पठन्ति"
+    ],
+    "answer": 2,
+    "explanation": "पठति is third-person singular present."
+  },
+  {
+    "id": "l4q17",
+    "question": "Which form means 'you read' (one person)?",
+    "options": [
+      "पठति",
+      "पठसि",
+      "पठामि",
+      "पठथ"
+    ],
+    "answer": 1,
+    "explanation": "पठसि is second-person singular."
+  },
+  {
+    "id": "l4q18",
+    "question": "Which form means 'I read'?",
+    "options": [
+      "पठति",
+      "पठसि",
+      "पठामि",
+      "पठन्ति"
+    ],
+    "answer": 2,
+    "explanation": "पठामि is first-person singular."
+  },
+  {
+    "id": "l4q19",
+    "question": "Which form means 'they read'?",
+    "options": [
+      "पठतः",
+      "पठन्ति",
+      "पठथ",
+      "पठामः"
+    ],
+    "answer": 1,
+    "explanation": "पठन्ति is third-person plural."
+  },
+  {
+    "id": "l4q20",
+    "question": "Which form means 'two read' (third person dual)?",
+    "options": [
+      "पठति",
+      "पठतः",
+      "पठन्ति",
+      "पठावः"
+    ],
+    "answer": 1,
+    "explanation": "पठतः is third-person dual."
+  },
+  {
+    "id": "l4q21",
+    "question": "What is the third-person singular present of भू?",
+    "options": [
+      "भवति",
+      "भवसि",
+      "भवामि",
+      "भवन्ति"
+    ],
+    "answer": 0,
+    "explanation": "भवति means he/she/it is or becomes."
+  },
+  {
+    "id": "l4q22",
+    "question": "What is the third-person singular present of गम्?",
+    "options": [
+      "गमति",
+      "गच्छति",
+      "गम्यति",
+      "गन्ति"
+    ],
+    "answer": 1,
+    "explanation": "गच्छति is the common present form."
+  },
+  {
+    "id": "l4q23",
+    "question": "What does लभते mean in the model example?",
+    "options": [
+      "reads",
+      "goes",
+      "obtains / receives",
+      "becomes"
+    ],
+    "answer": 2,
+    "explanation": "लभते is third-person singular present ātmanepada of लभ्."
+  },
+  {
+    "id": "l4q24",
+    "question": "What is the third-person singular imperfect of पठ्?",
+    "options": [
+      "पठति",
+      "अपठत्",
+      "पठिष्यति",
+      "पठेत्"
+    ],
+    "answer": 1,
+    "explanation": "अपठत् is the imperfect past."
+  },
+  {
+    "id": "l4q25",
+    "question": "What is the third-person singular future of पठ्?",
+    "options": [
+      "अपठत्",
+      "पठति",
+      "पठिष्यति",
+      "पठतु"
+    ],
+    "answer": 2,
+    "explanation": "पठिष्यति is the simple future."
+  },
+  {
+    "id": "l4q26",
+    "question": "Which form is a third-person singular imperative?",
+    "options": [
+      "पठतु",
+      "पठेत्",
+      "पठति",
+      "पठिष्यति"
+    ],
+    "answer": 0,
+    "explanation": "पठतु is an imperative form."
+  },
+  {
+    "id": "l4q27",
+    "question": "Which form is third-person singular optative?",
+    "options": [
+      "पठतु",
+      "पठेत्",
+      "अपठत्",
+      "पठति"
+    ],
+    "answer": 1,
+    "explanation": "पठेत् expresses should/may read."
+  },
+  {
+    "id": "l4q28",
+    "question": "What does उपसर्ग mean?",
+    "options": [
+      "Case ending",
+      "Prefix",
+      "Root",
+      "Verb tense"
+    ],
+    "answer": 1,
+    "explanation": "An upasarga is a prefix."
+  },
+  {
+    "id": "l4q29",
+    "question": "What does आगच्छति commonly mean?",
+    "options": [
+      "goes out",
+      "comes",
+      "reads",
+      "obtains"
+    ],
+    "answer": 1,
+    "explanation": "आ- with गम् gives आगच्छति, comes."
+  },
+  {
+    "id": "l4q30",
+    "question": "What does निर्गच्छति commonly mean?",
+    "options": [
+      "comes",
+      "writes",
+      "goes out",
+      "sleeps"
+    ],
+    "answer": 2,
+    "explanation": "निर्- with गम् gives निर्गच्छति, goes out."
+  },
+  {
+    "id": "l4q31",
+    "question": "Which analysis is correct for पठति?",
+    "options": [
+      "First-person plural present",
+      "Third-person singular present parasmaipada",
+      "Second-person dual past",
+      "Third-person plural future"
+    ],
+    "answer": 1,
+    "explanation": "पठति is third-person singular present parasmaipada."
+  },
+  {
+    "id": "l4q32",
+    "question": "Which form is first-person plural present of पठ्?",
+    "options": [
+      "पठामि",
+      "पठावः",
+      "पठामः",
+      "पठथ"
+    ],
+    "answer": 2,
+    "explanation": "पठामः means we (plural) read."
+  },
+  {
+    "id": "l4q33",
+    "question": "Which form is second-person plural present of पठ्?",
+    "options": [
+      "पठथ",
+      "पठथः",
+      "पठसि",
+      "पठन्ति"
+    ],
+    "answer": 0,
+    "explanation": "पठथ is second-person plural."
+  },
+  {
+    "id": "l4q34",
+    "question": "Which form is first-person dual present of पठ्?",
+    "options": [
+      "पठामि",
+      "पठावः",
+      "पठामः",
+      "पठतः"
+    ],
+    "answer": 1,
+    "explanation": "पठावः means we two read."
+  },
+  {
+    "id": "l4q35",
+    "question": "What does a finite verb ending commonly indicate?",
+    "options": [
+      "Only gender",
+      "Person and number, among other grammatical features",
+      "Only noun case",
+      "Only root meaning"
+    ],
+    "answer": 1,
+    "explanation": "Verb endings mark person and number as well as belonging to a particular conjugation system."
+  },
+  {
+    "id": "l4q36",
+    "question": "Does parasmaipada always translate as English active voice?",
+    "options": [
+      "Yes, without exception",
+      "No, English active/middle labels are only an approximation",
+      "It is always passive",
+      "It has no meaning"
+    ],
+    "answer": 1,
+    "explanation": "Pada is a Sanskrit grammatical category; simple English voice labels do not explain every use."
+  },
+  {
+    "id": "l4q37",
+    "question": "Which is a verbal root?",
+    "options": [
+      "पठति",
+      "पठ्",
+      "पठन्ति",
+      "पठामि"
+    ],
+    "answer": 1,
+    "explanation": "पठ् is the root; the others are finite forms."
+  },
+  {
+    "id": "l4q38",
+    "question": "Which is a past form?",
+    "options": [
+      "गच्छति",
+      "गमिष्यति",
+      "अगच्छत्",
+      "गच्छतु"
+    ],
+    "answer": 2,
+    "explanation": "अगच्छत् is imperfect past."
+  },
+  {
+    "id": "l4q39",
+    "question": "Which is a future form?",
+    "options": [
+      "भवति",
+      "भविष्यति",
+      "अभवत्",
+      "भवतु"
+    ],
+    "answer": 1,
+    "explanation": "भविष्यति is simple future."
+  },
+  {
+    "id": "l4q40",
+    "question": "Which question should you ask when analysing a finite verb?",
+    "options": [
+      "Only its English translation",
+      "Root, stem, pada, lakāra, person and number",
+      "Only the noun gender",
+      "Only word order"
+    ],
+    "answer": 1,
+    "explanation": "A complete beginner analysis identifies these core grammatical features."
+  },
+  {
+    "id": "l4-extra-q1",
+    "question": "भवति is which tense/mood form in this lesson?",
+    "options": [
+      "Present active (लट्)",
+      "Past passive",
+      "Future passive",
+      "Imperative"
+    ],
+    "answer": 0,
+    "explanation": "भवति is present active, third-person singular."
+  },
+  {
+    "id": "l4-extra-q2",
+    "question": "What does न गच्छति mean?",
+    "options": [
+      "Does not go",
+      "Will go",
+      "Went",
+      "Go!"
+    ],
+    "answer": 0,
+    "explanation": "न negates गच्छति."
+  },
+  {
+    "id": "l4-extra-q3",
+    "question": "पठ is addressed to whom?",
+    "options": [
+      "One person",
+      "Two people",
+      "Many people",
+      "First person"
+    ],
+    "answer": 0,
+    "explanation": "पठ is a singular imperative."
+  },
+  {
+    "id": "l4-extra-q4",
+    "question": "भवन्ति is which number?",
+    "options": [
+      "Plural",
+      "Singular",
+      "Dual",
+      "Infinitive"
+    ],
+    "answer": 0,
+    "explanation": "भवन्ति is third-person plural."
+  },
+  {
+    "id": "l4-extra-q5",
+    "question": "Which form means “I become / am”?",
+    "options": [
+      "भवामि",
+      "भवसि",
+      "भवति",
+      "भवतः"
+    ],
+    "answer": 0,
+    "explanation": "भवामि is first-person singular."
+  }
+]

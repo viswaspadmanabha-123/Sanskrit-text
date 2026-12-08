@@ -1,0 +1,377 @@
+[
+  {
+    "id": "g1",
+    "level": 2,
+    "topic": "word-types",
+    "prompt": "In बालकः पठति, which word is the finite verb?",
+    "options": [
+      "बालकः",
+      "पठति",
+      "Both",
+      "Neither"
+    ],
+    "answer": 1,
+    "explanation": "पठति is the finite verb: it expresses the action and is third-person singular, present tense.",
+    "lesson": "#level2"
+  },
+  {
+    "id": "g2",
+    "level": 2,
+    "topic": "gender",
+    "prompt": "What is the grammatical gender of फलम्?",
+    "options": [
+      "Masculine",
+      "Feminine",
+      "Neuter",
+      "Not identifiable"
+    ],
+    "answer": 2,
+    "explanation": "फलम् is a neuter अ-stem noun. Its nominative and accusative singular forms are identical.",
+    "lesson": "#level3"
+  },
+  {
+    "id": "g3",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In रामः फलम् खादति, what is the vibhakti of रामः?",
+    "options": [
+      "प्रथमा",
+      "द्वितीया",
+      "तृतीया",
+      "चतुर्थी"
+    ],
+    "answer": 0,
+    "explanation": "रामः is प्रथमा एकवचनम्, the nominative singular subject of खादति.",
+    "lesson": "#level3"
+  },
+  {
+    "id": "g4",
+    "level": 3,
+    "topic": "number",
+    "prompt": "Which form is dual (द्विवचनम्) in the राम declension?",
+    "options": [
+      "रामः",
+      "रामौ",
+      "रामाः",
+      "रामम्"
+    ],
+    "answer": 1,
+    "explanation": "रामौ is nominative dual: it refers to two Rāmas.",
+    "lesson": "#level3"
+  },
+  {
+    "id": "g5",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In गुरुः शिष्याय पुस्तकं ददाति, शिष्याय is which case?",
+    "options": [
+      "Genitive",
+      "Dative",
+      "Instrumental",
+      "Locative"
+    ],
+    "answer": 1,
+    "explanation": "शिष्याय is चतुर्थी एकवचनम्, marking the recipient: to/for the student.",
+    "lesson": "#level3"
+  },
+  {
+    "id": "g6",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "गच्छति is which person and number?",
+    "options": [
+      "First person singular",
+      "Second person singular",
+      "Third person singular",
+      "Third person plural"
+    ],
+    "answer": 2,
+    "explanation": "गच्छति is प्रथमपुरुष एकवचनम् in the traditional Sanskrit person labels (third person singular), लट् लकार.",
+    "lesson": "#level4"
+  },
+  {
+    "id": "g7",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "What is the verbal root (धातु) of गच्छति?",
+    "options": [
+      "स्था",
+      "गम्",
+      "भू",
+      "पठ्"
+    ],
+    "answer": 1,
+    "explanation": "गच्छति is the present form built from the root गम् (to go); the present stem shows the form गच्छ-.",
+    "lesson": "#level4"
+  },
+  {
+    "id": "g8",
+    "level": 5,
+    "topic": "sandhi",
+    "prompt": "देव + आलयः gives which familiar form?",
+    "options": [
+      "देवालयः",
+      "देवआलयः",
+      "देवालायः",
+      "देवालयम्"
+    ],
+    "answer": 0,
+    "explanation": "The vowel combination अ/आ yields आ: देव + आलयः → देवालयः.",
+    "lesson": "#level5"
+  },
+  {
+    "id": "g9",
+    "level": 5,
+    "topic": "samasa",
+    "prompt": "राजपुत्रः is most naturally analysed as which relation?",
+    "options": [
+      "A son who is a king",
+      "A king's son",
+      "A son and a king",
+      "A son in a kingdom"
+    ],
+    "answer": 1,
+    "explanation": "राजपुत्रः is commonly analysed as a षष्ठी-तत्पुरुष: राज्ञः पुत्रः, ‘the king's son’.",
+    "lesson": "#level5"
+  },
+  {
+    "id": "g10",
+    "level": 6,
+    "topic": "sentence-analysis",
+    "prompt": "In बालिका पत्रं लिखति, which word is the finite verb?",
+    "options": [
+      "बालिका",
+      "पत्रम्",
+      "लिखति",
+      "बालिका पत्रम्"
+    ],
+    "answer": 2,
+    "explanation": "लिखति is the finite verb. The other words are nominal forms or modifiers in this sentence frame.",
+    "lesson": "#level6"
+  },
+  {
+    "id": "g11",
+    "level": 7,
+    "topic": "participles",
+    "prompt": "What does पठित्वा typically express?",
+    "options": [
+      "While reading",
+      "Having read",
+      "Will read",
+      "The reader"
+    ],
+    "answer": 1,
+    "explanation": "पठित्वा is an absolutive (क्त्वान्त), typically ‘having read’ or ‘after reading’.",
+    "lesson": "#level7"
+  },
+  {
+    "id": "g12",
+    "level": 7,
+    "topic": "participles",
+    "prompt": "In गच्छन् बालकः, गच्छन् is what kind of form?",
+    "options": [
+      "Finite verb",
+      "Present active participle",
+      "Infinitive",
+      "Past passive participle"
+    ],
+    "answer": 1,
+    "explanation": "गच्छन् is a present active participle agreeing with the masculine nominative singular बालकः.",
+    "lesson": "#level7"
+  },
+  {
+    "id": "g13",
+    "level": 8,
+    "topic": "classical-reading",
+    "prompt": "When analysing a long Sanskrit compound, what is a sound first step?",
+    "options": [
+      "Guess the fluent translation",
+      "Identify possible members and their relations",
+      "Ignore case endings",
+      "Assume every compound is a bahuvrīhi"
+    ],
+    "answer": 1,
+    "explanation": "Split the compound into plausible members, identify their forms and test the semantic relation before translating.",
+    "lesson": "#level8"
+  },
+  {
+    "id": "g14",
+    "level": 9,
+    "topic": "classical-reading",
+    "prompt": "What should you do when an electronic edition and another edition differ?",
+    "options": [
+      "Silently combine them",
+      "Record the edition and variant",
+      "Discard the source",
+      "Assume one is always wrong"
+    ],
+    "answer": 1,
+    "explanation": "Record the source, edition and variant. Distinguish textual evidence from your grammatical interpretation.",
+    "lesson": "#level9"
+  },
+  {
+    "id": "g15",
+    "level": 10,
+    "topic": "translation",
+    "prompt": "What is the best practice before producing a fluent translation of a difficult passage?",
+    "options": [
+      "Translate from word order alone",
+      "Establish forms, clauses and anvaya first",
+      "Remove compounds",
+      "Skip uncertain forms"
+    ],
+    "answer": 1,
+    "explanation": "Establish morphology, clause structure and anvaya first; then produce a literal translation and refine it into fluent English while recording uncertainties.",
+    "lesson": "#level10"
+  },
+  {
+    "id": "g16",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In रामेण कार्यं कृतम्, रामेण is which case?",
+    "options": [
+      "प्रथमा",
+      "द्वितीया",
+      "तृतीया",
+      "पञ्चमी"
+    ],
+    "answer": 2,
+    "explanation": "रामेण is तृतीया एकवचनम्, instrumental singular: ‘by/with Rāma’. The exact interpretation depends on the construction.",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g17",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In वृक्षात् पत्रं पतति, वृक्षात् expresses which relation?",
+    "options": [
+      "From the tree",
+      "On the tree",
+      "To the tree",
+      "The tree's"
+    ],
+    "answer": 0,
+    "explanation": "वृक्षात् is पञ्चमी एकवचनम्, ablative singular, expressing separation or source: ‘from the tree’. ",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g18",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In गृहे बालकः अस्ति, गृहे is which case?",
+    "options": [
+      "चतुर्थी",
+      "पञ्चमी",
+      "षष्ठी",
+      "सप्तमी"
+    ],
+    "answer": 3,
+    "explanation": "गृहे is सप्तमी एकवचनम्, locative singular: ‘in the house’. ",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g19",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "In रामस्य पुस्तकम्, रामस्य marks which relation?",
+    "options": [
+      "Instrument",
+      "Possession / relation",
+      "Recipient",
+      "Location"
+    ],
+    "answer": 1,
+    "explanation": "रामस्य is षष्ठी एकवचनम्, genitive singular, commonly expressing possession or relation: ‘Rāma's’. ",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g20",
+    "level": 3,
+    "topic": "vibhakti",
+    "prompt": "Which form is the vocative singular of राम?",
+    "options": [
+      "रामः",
+      "रामम्",
+      "हे राम",
+      "रामेण"
+    ],
+    "answer": 2,
+    "explanation": "हे राम is the singular vocative form used to address Rāma.",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g21",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "अपठत् is an example of which lakāra?",
+    "options": [
+      "लट् · present",
+      "लङ् · imperfect",
+      "लोट् · imperative",
+      "लिट् · perfect"
+    ],
+    "answer": 1,
+    "explanation": "अपठत् is the third-person singular imperfect (लङ्) form of पठ्: ‘he/she/it read’. ",
+    "lesson": "#wordFormLab"
+  },
+  {
+    "id": "g22",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "What is the third-person plural imperative form of पठ् in the curated table?",
+    "options": [
+      "पठति",
+      "पठन्ति",
+      "पठन्तु",
+      "अपठन्"
+    ],
+    "answer": 2,
+    "explanation": "पठन्तु is प्रथमपुरुष बहुवचनम् in लोट्, the imperative: ‘let them read’. ",
+    "lesson": "#wordFormLab"
+  },
+  {
+    "id": "g23",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "In भवामः, what person and number are expressed?",
+    "options": [
+      "Third person plural",
+      "Second person plural",
+      "First person plural",
+      "First person dual"
+    ],
+    "answer": 2,
+    "explanation": "भवामः is उत्तमपुरुष बहुवचनम् (first person plural): ‘we are/become’. ",
+    "lesson": "#wordFormLab"
+  },
+  {
+    "id": "g24",
+    "level": 3,
+    "topic": "gender",
+    "prompt": "Which statement about grammatical gender is correct?",
+    "options": [
+      "Every noun's gender follows biological sex",
+      "Gender is a grammatical property of the noun and must be learned with its form",
+      "All words ending in अ are masculine",
+      "Neuter nouns have no case forms"
+    ],
+    "answer": 1,
+    "explanation": "Sanskrit grammatical gender is a lexical/grammatical property. Learn a noun with its gender and stem pattern; do not infer it from meaning alone.",
+    "lesson": "#grammarReference"
+  },
+  {
+    "id": "g25",
+    "level": 4,
+    "topic": "verb-forms",
+    "prompt": "Which form is the second-person singular imperative of गम् in the selected paradigm?",
+    "options": [
+      "गच्छतु",
+      "गच्छ",
+      "गच्छामि",
+      "अगच्छत्"
+    ],
+    "answer": 1,
+    "explanation": "गच्छ is मध्यमपुरुष एकवचनम् in लोट्: a direct command ‘go!’. ",
+    "lesson": "#wordFormLab"
+  }
+]

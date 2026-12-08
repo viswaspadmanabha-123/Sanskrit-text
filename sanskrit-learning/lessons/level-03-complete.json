@@ -1,0 +1,545 @@
+{
+  "id": "level-03-complete",
+  "title": "Subanta — nominal forms",
+  "level": 3,
+  "cases": [
+    {
+      "name": "प्रथमा",
+      "english": "Nominative",
+      "function": "Subject; the person or thing being spoken about."
+    },
+    {
+      "name": "द्वितीया",
+      "english": "Accusative",
+      "function": "Direct object; the person or thing directly affected by the action."
+    },
+    {
+      "name": "तृतीया",
+      "english": "Instrumental",
+      "function": "Means, instrument, accompaniment or agent in certain constructions."
+    },
+    {
+      "name": "चतुर्थी",
+      "english": "Dative",
+      "function": "Recipient, beneficiary or purpose; often 'to' or 'for'."
+    },
+    {
+      "name": "पञ्चमी",
+      "english": "Ablative",
+      "function": "Source, separation or cause; often 'from'."
+    },
+    {
+      "name": "षष्ठी",
+      "english": "Genitive",
+      "function": "Relation or possession; often 'of'."
+    },
+    {
+      "name": "सप्तमी",
+      "english": "Locative",
+      "function": "Location, time or setting; often 'in' or 'on'."
+    },
+    {
+      "name": "सम्बोधन",
+      "english": "Vocative",
+      "function": "Direct address; calling or speaking to someone/something."
+    }
+  ],
+  "patterns": {
+    "rama": {
+      "label": "राम · masculine a-stem",
+      "gender": "Masculine",
+      "stem": "राम",
+      "rows": [
+        [
+          "रामः",
+          "रामौ",
+          "रामाः"
+        ],
+        [
+          "रामम्",
+          "रामौ",
+          "रामान्"
+        ],
+        [
+          "रामेण",
+          "रामाभ्याम्",
+          "रामैः"
+        ],
+        [
+          "रामाय",
+          "रामाभ्याम्",
+          "रामेभ्यः"
+        ],
+        [
+          "रामात्",
+          "रामाभ्याम्",
+          "रामेभ्यः"
+        ],
+        [
+          "रामस्य",
+          "रामयोः",
+          "रामाणाम्"
+        ],
+        [
+          "रामे",
+          "रामयोः",
+          "रामेषु"
+        ],
+        [
+          "हे राम",
+          "हे रामौ",
+          "हे रामाः"
+        ]
+      ]
+    },
+    "phala": {
+      "label": "फल · neuter a-stem",
+      "gender": "Neuter",
+      "stem": "फल",
+      "rows": [
+        [
+          "फलम्",
+          "फले",
+          "फलानि"
+        ],
+        [
+          "फलम्",
+          "फले",
+          "फलानि"
+        ],
+        [
+          "फलेन",
+          "फलाभ्याम्",
+          "फलैः"
+        ],
+        [
+          "फलाय",
+          "फलाभ्याम्",
+          "फलेभ्यः"
+        ],
+        [
+          "फलात्",
+          "फलाभ्याम्",
+          "फलेभ्यः"
+        ],
+        [
+          "फलस्य",
+          "फलयोः",
+          "फलानाम्"
+        ],
+        [
+          "फले",
+          "फलयोः",
+          "फलेषु"
+        ],
+        [
+          "हे फल",
+          "हे फले",
+          "हे फलानि"
+        ]
+      ]
+    },
+    "lata": {
+      "label": "लता · feminine ā-stem",
+      "gender": "Feminine",
+      "stem": "लता",
+      "rows": [
+        [
+          "लता",
+          "लते",
+          "लताः"
+        ],
+        [
+          "लताम्",
+          "लते",
+          "लताः"
+        ],
+        [
+          "लतया",
+          "लताभ्याम्",
+          "लताभिः"
+        ],
+        [
+          "लतायै",
+          "लताभ्याम्",
+          "लताभ्यः"
+        ],
+        [
+          "लतायाः",
+          "लताभ्याम्",
+          "लताभ्यः"
+        ],
+        [
+          "लतायाः",
+          "लतयोः",
+          "लतानाम्"
+        ],
+        [
+          "लतायाम्",
+          "लतयोः",
+          "लतासु"
+        ],
+        [
+          "हे लते",
+          "हे लते",
+          "हे लताः"
+        ]
+      ]
+    },
+    "nadi": {
+      "label": "नदी · feminine ī-stem",
+      "gender": "Feminine",
+      "stem": "नदी",
+      "rows": [
+        [
+          "नदी",
+          "नद्यौ",
+          "नद्यः"
+        ],
+        [
+          "नदीम्",
+          "नद्यौ",
+          "नदीः"
+        ],
+        [
+          "नद्या",
+          "नदीभ्याम्",
+          "नदीभिः"
+        ],
+        [
+          "नद्यै",
+          "नदीभ्याम्",
+          "नदीभ्यः"
+        ],
+        [
+          "नद्याः",
+          "नदीभ्याम्",
+          "नदीभ्यः"
+        ],
+        [
+          "नद्याः",
+          "नद्योः",
+          "नदीनाम्"
+        ],
+        [
+          "नद्याम्",
+          "नद्योः",
+          "नदीषु"
+        ],
+        [
+          "हे नदि",
+          "हे नद्यौ",
+          "हे नद्यः"
+        ]
+      ]
+    },
+    "hari": {
+      "label": "हरि · masculine i-stem",
+      "gender": "Masculine",
+      "stem": "हरि",
+      "rows": [
+        [
+          "हरिः",
+          "हरी",
+          "हरयः"
+        ],
+        [
+          "हरिम्",
+          "हरी",
+          "हरीन्"
+        ],
+        [
+          "हरिणा",
+          "हरिभ्याम्",
+          "हरिभिः"
+        ],
+        [
+          "हरये",
+          "हरिभ्याम्",
+          "हरिभ्यः"
+        ],
+        [
+          "हरेः",
+          "हरिभ्याम्",
+          "हरिभ्यः"
+        ],
+        [
+          "हरेः",
+          "हर्योः",
+          "हरीणाम्"
+        ],
+        [
+          "हरौ",
+          "हर्योः",
+          "हरिषु"
+        ],
+        [
+          "हे हरे",
+          "हे हरी",
+          "हे हरयः"
+        ]
+      ]
+    },
+    "guru": {
+      "label": "गुरु · masculine u-stem",
+      "gender": "Masculine",
+      "stem": "गुरु",
+      "rows": [
+        [
+          "गुरुः",
+          "गुरू",
+          "गुरवः"
+        ],
+        [
+          "गुरुम्",
+          "गुरू",
+          "गुरून्"
+        ],
+        [
+          "गुरुणा",
+          "गुरुभ्याम्",
+          "गुरुभिः"
+        ],
+        [
+          "गुरवे",
+          "गुरुभ्याम्",
+          "गुरुभ्यः"
+        ],
+        [
+          "गुरोः",
+          "गुरुभ्याम्",
+          "गुरुभ्यः"
+        ],
+        [
+          "गुरोः",
+          "गुर्वोः",
+          "गुरूणाम्"
+        ],
+        [
+          "गुरौ",
+          "गुर्वोः",
+          "गुरुषु"
+        ],
+        [
+          "हे गुरो",
+          "हे गुरू",
+          "हे गुरवः"
+        ]
+      ]
+    }
+  },
+  "pronouns": [
+    {
+      "title": "अस्मद् · first person (I / we)",
+      "forms": [
+        [
+          "अहम्",
+          "आवाम्",
+          "वयम्"
+        ],
+        [
+          "माम् / मा",
+          "आवाम् / नौ",
+          "अस्मान् / नः"
+        ],
+        [
+          "मया",
+          "आवाभ्याम्",
+          "अस्माभिः"
+        ],
+        [
+          "मह्यम् / मे",
+          "आवाभ्याम् / नौ",
+          "अस्मभ्यम् / नः"
+        ],
+        [
+          "मत्",
+          "आवाभ्याम्",
+          "अस्मत्"
+        ],
+        [
+          "मम / मे",
+          "आवयोः / नौ",
+          "अस्माकम् / नः"
+        ],
+        [
+          "मयि",
+          "आवयोः",
+          "अस्मासु"
+        ]
+      ]
+    },
+    {
+      "title": "युष्मद् · second person (you)",
+      "forms": [
+        [
+          "त्वम्",
+          "युवाम्",
+          "यूयम्"
+        ],
+        [
+          "त्वाम् / त्वा",
+          "युवाम् / वाम्",
+          "युष्मान् / वः"
+        ],
+        [
+          "त्वया",
+          "युवाभ्याम्",
+          "युष्माभिः"
+        ],
+        [
+          "तुभ्यम् / ते",
+          "युवाभ्याम् / वाम्",
+          "युष्मभ्यम् / वः"
+        ],
+        [
+          "त्वत्",
+          "युवाभ्याम्",
+          "युष्मत्"
+        ],
+        [
+          "तव / ते",
+          "युवयोः / वाम्",
+          "युष्माकम् / वः"
+        ],
+        [
+          "त्वयि",
+          "युवयोः",
+          "युष्मासु"
+        ]
+      ]
+    },
+    {
+      "title": "तद् · that / he / she / it (selected full forms)",
+      "forms": [
+        [
+          "सः / सा / तत्",
+          "तौ / ते / ते",
+          "ते / ताः / तानि"
+        ],
+        [
+          "तम् / ताम् / तत्",
+          "तौ / ते / ते",
+          "तान् / ताः / तानि"
+        ],
+        [
+          "तेन / तया / तेन",
+          "ताभ्याम्",
+          "तैः / ताभिः / तैः"
+        ],
+        [
+          "तस्मै / तस्यै / तस्मै",
+          "ताभ्याम्",
+          "तेभ्यः / ताभ्यः / तेभ्यः"
+        ],
+        [
+          "तस्मात् / तस्याः / तस्मात्",
+          "ताभ्याम्",
+          "तेभ्यः / ताभ्यः / तेभ्यः"
+        ],
+        [
+          "तस्य / तस्याः / तस्य",
+          "तयोः",
+          "तेषाम् / तासाम् / तेषाम्"
+        ],
+        [
+          "तस्मिन् / तस्याम् / तस्मिन्",
+          "तयोः",
+          "तेषु / तासु / तेषु"
+        ]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l3-01",
+      "title": "What is a Subanta?",
+      "intro": "A noun form carries information about gender, number and case.",
+      "html": "\n<p>A <b>subanta</b> is a nominal form: a noun, pronoun or adjective with its case/number ending. The base word is often called a <i>prātipadika</i> (nominal stem). A stem is not always the form you see in a sentence.</p>\n<div class=\"l3-example\"><div class=\"dev\">रामः फलम् खादति।</div><div class=\"iast\">rāmaḥ phalam khādati.</div><b>Rāma eats a fruit.</b><div class=\"l3-word-pair\"><span class=\"dev\">रामः</span><span>masculine, singular, nominative — subject</span></div><div class=\"l3-word-pair\"><span class=\"dev\">फलम्</span><span>neuter, singular, accusative — object (same visible form as nominative)</span></div></div>\n<p>To understand a noun form, ask three questions: <b>Which gender?</b> <b>Which number?</b> <b>Which case?</b> The ending often helps answer these questions.</p>\n<div class=\"l3-callout\">Do not confuse a noun's gender with its natural meaning, or its stem with its inflected form. Learn a noun together with its gender and declension pattern.</div>\n"
+    },
+    {
+      "id": "l3-02",
+      "title": "The three numbers and eight cases",
+      "intro": "Learn what each case does before memorising its endings.",
+      "html": "\n<p>Sanskrit has three numbers: <b>singular</b> (one), <b>dual</b> (exactly two) and <b>plural</b> (more than two). Each case can have a distinct form in each number.</p>\n<div class=\"l3-callout\"><b>Important:</b> Sanskrit traditionally counts eight cases. The vocative is used for direct address and is often presented alongside the seven vibhaktis.</div>\n<p>Use the following meanings as a first guide. English prepositions are approximate; the actual case use depends on the construction.</p>\n"
+    },
+    {
+      "id": "l3-03",
+      "title": "प्रथमा and द्वितीया · subject and object",
+      "intro": "Recognise the nominative and accusative roles.",
+      "html": "\n<p><b>प्रथमा विभक्तिः (nominative)</b> commonly marks the subject. <b>द्वितीया विभक्तिः (accusative)</b> commonly marks the direct object and can also express direction or extent in certain constructions.</p>\n<div class=\"l3-example\"><div class=\"dev\">रामः बालकम् पश्यति।</div><div class=\"iast\">rāmaḥ bālakam paśyati.</div><b>Rāma sees the boy.</b><div class=\"l3-word-pair\"><span class=\"dev\">रामः</span><span>nominative singular — subject</span></div><div class=\"l3-word-pair\"><span class=\"dev\">बालकम्</span><span>accusative singular — direct object</span></div></div>\n<p>Notice the masculine a-stem pattern: रामः as subject, रामम् as object. In neuter a-stems, nominative and accusative are identical in all three numbers: फलम्, फले, फलानि.</p>\n"
+    },
+    {
+      "id": "l3-04",
+      "title": "तृतीया and चतुर्थी · instrument and recipient",
+      "intro": "Learn the instrumental and dative functions.",
+      "html": "\n<p><b>तृतीया (instrumental)</b> often expresses the means or instrument (“by/with”), accompaniment (“with”) or agent in certain constructions. <b>चतुर्थी (dative)</b> often expresses the recipient or beneficiary (“to/for”).</p>\n<div class=\"l3-example\"><div class=\"dev\">रामः लेखन्या लिखति।</div><div class=\"iast\">rāmaḥ lekhanyā likhati.</div><b>Rāma writes with a pen.</b><p>लेखन्या is an instrumental form: “with a pen”.</p></div>\n<div class=\"l3-example\"><div class=\"dev\">रामः बालकाय फलम् ददाति।</div><div class=\"iast\">rāmaḥ bālakāya phalam dadāti.</div><b>Rāma gives a fruit to the boy.</b><p>बालकाय is dative: “to the boy”.</p></div>\n"
+    },
+    {
+      "id": "l3-05",
+      "title": "पञ्चमी and षष्ठी · source and relation",
+      "intro": "Understand “from” and “of” as useful first meanings.",
+      "html": "\n<p><b>पञ्चमी (ablative)</b> commonly expresses source, separation or cause. <b>षष्ठी (genitive)</b> expresses relation or possession, often translated with “of”.</p>\n<div class=\"l3-example\"><div class=\"dev\">वृक्षात् पत्रं पतति।</div><div class=\"iast\">vṛkṣāt patraṃ patati.</div><b>A leaf falls from the tree.</b><p>वृक्षात् is ablative: “from the tree”.</p></div>\n<div class=\"l3-example\"><div class=\"dev\">रामस्य पुस्तकम्।</div><div class=\"iast\">rāmasya pustakam.</div><b>Rāma's book / the book of Rāma.</b><p>रामस्य is genitive: “of Rāma”.</p></div>\n"
+    },
+    {
+      "id": "l3-06",
+      "title": "सप्तमी and सम्बोधन · location and address",
+      "intro": "Finish the eight-case overview.",
+      "html": "\n<p><b>सप्तमी (locative)</b> often expresses location, time or setting (“in/on/at”). <b>सम्बोधन (vocative)</b> is used when directly addressing someone or something.</p>\n<div class=\"l3-example\"><div class=\"dev\">गृहे बालकः अस्ति।</div><div class=\"iast\">gṛhe bālakaḥ asti.</div><b>The boy is in the house.</b><p>गृहे is locative: “in the house”.</p></div>\n<div class=\"l3-example\"><div class=\"dev\">हे राम, आगच्छ।</div><div class=\"iast\">he rāma, āgaccha.</div><b>O Rāma, come!</b><p>हे राम is vocative address.</p></div>\n"
+    },
+    {
+      "id": "l3-07",
+      "title": "Learn the major noun patterns",
+      "intro": "Compare a-stems, ā-stems, ī-stems, i-stems and u-stems.",
+      "html": "\n<p>Noun endings depend on the stem and gender. This level teaches six common patterns as reference paradigms. These are models, not a rule that every noun with a similar-looking ending must follow without exception.</p>\n<ul><li>Masculine a-stem: राम</li><li>Neuter a-stem: फल</li><li>Feminine ā-stem: लता</li><li>Feminine ī-stem: नदी</li><li>Masculine i-stem: हरि</li><li>Masculine u-stem: गुरु</li></ul>\n<p>Use the interactive declension tables below this lesson to compare all eight cases and three numbers. Study one pattern at a time, then compare the endings.</p>\n<div class=\"l3-callout\">Some nouns have irregular or less common paradigms. The six patterns here are foundational examples, not an exhaustive catalogue of Sanskrit nouns.</div>\n"
+    },
+    {
+      "id": "l3-08",
+      "title": "Pronouns in the cases",
+      "intro": "Learn common first-, second- and third-person pronoun forms.",
+      "html": "\n<p>Pronouns have their own declension patterns and should not be formed by attaching ordinary noun endings to the pronoun stem. The pronouns for “I” and “you” are particularly irregular.</p>\n<p>Review the reference tables below for <span class=\"dev inline-dev\">अस्मद्</span> (I/we), <span class=\"dev inline-dev\">युष्मद्</span> (you) and <span class=\"dev inline-dev\">तद्</span> (that/he/she/it). The first two include common enclitic short forms such as मे, ते, नः and वः; their use depends on syntax and position.</p>\n<div class=\"l3-callout\">The pronoun tables are reference aids. In reading, learn to identify the case from the form and sentence context rather than translating each form mechanically.</div>\n"
+    },
+    {
+      "id": "l3-09",
+      "title": "Adjective–noun agreement",
+      "intro": "Make an adjective agree with the noun it describes.",
+      "html": "\n<p>An adjective normally agrees with its noun in <b>gender, number and case</b>. It does not simply keep one fixed form. A common adjective pattern is सुन्दर (beautiful).</p>\n<div class=\"l3-example\"><div class=\"dev\">सुन्दरः बालकः। सुन्दरी बालिका। सुन्दरं फलम्।</div><div class=\"iast\">sundaraḥ bālakaḥ. sundarī bālikā. sundaraṃ phalam.</div><b>A beautiful boy. A beautiful girl. A beautiful fruit.</b></div>\n<p>Compare masculine सुन्दरः, feminine सुन्दरी and neuter सुन्दरम्/सुन्दरं. The adjective's ending changes to agree with the noun. If the noun changes case or number, the adjective changes too.</p>\n<div class=\"l3-callout\">The forms shown here are nominative singular. Full adjective declension follows the corresponding noun pattern and will be practised with the paradigms.</div>\n"
+    },
+    {
+      "id": "l3-10",
+      "title": "Apply case forms in sentences",
+      "intro": "Bring together cases, numbers and noun patterns.",
+      "html": "\n<p>When you analyse a sentence, do not guess a case from an English preposition alone. Look at the form, the verb and the relationship between the words.</p>\n<div class=\"l3-example\"><div class=\"dev\">बालकः गुरवे पुस्तकम् ददाति।</div><div class=\"iast\">bālakaḥ gurave pustakam dadāti.</div><b>The boy gives a book to the teacher.</b><div class=\"l3-word-pair\"><span class=\"dev\">बालकः</span><span>nominative singular — giver / subject</span></div><div class=\"l3-word-pair\"><span class=\"dev\">गुरवे</span><span>dative singular — recipient</span></div><div class=\"l3-word-pair\"><span class=\"dev\">पुस्तकम्</span><span>accusative singular — thing given</span></div></div>\n<p>Try to identify gender, number and case for each noun. Then explain its function in the sentence. This is the foundation for later kāraka analysis and anvaya.</p>\n"
+    },
+    {
+      "id": "l3-extra-1",
+      "title": "Case endings in short contexts",
+      "intro": "See how a noun form changes with its role.",
+      "html": "<h4>Compare the forms · constructed examples</h4><div class=\"l3-example\"><div class=\"dev\">रामः फलम् खादति।</div><div class=\"iast\">rāmaḥ phalam khādati.</div><p>रामः — nominative, subject; फलम् — accusative, object.</p></div><div class=\"l3-example\"><div class=\"dev\">सीता रामेण सह गच्छति।</div><div class=\"iast\">sītā rāmeṇa saha gacchati.</div><p>रामेण — instrumental singular; सह means “with”.</p></div><div class=\"l3-example\"><div class=\"dev\">बालकाय पुस्तकम् ददाति।</div><div class=\"iast\">bālakāya pustakam dadāti.</div><p>बालकाय — dative singular, recipient.</p></div><p>Do not identify a case by English word order alone; inspect the Sanskrit ending and context.</p>"
+    },
+    {
+      "id": "l3-extra-2",
+      "title": "Pronouns in context",
+      "intro": "Practise अहम्, त्वम्, सः, सा and तत्.",
+      "html": "<h4>Pronoun examples · constructed practice</h4><ul><li><span class=\"dev\">अहं पठामि।</span> <span class=\"iast\">ahaṃ paṭhāmi.</span> — I read.</li><li><span class=\"dev\">त्वं लिखसि।</span> <span class=\"iast\">tvaṃ likhasi.</span> — You write.</li><li><span class=\"dev\">सः गच्छति।</span> <span class=\"iast\">saḥ gacchati.</span> — He goes.</li><li><span class=\"dev\">सा हसति।</span> <span class=\"iast\">sā hasati.</span> — She laughs.</li><li><span class=\"dev\">तत् फलम् अस्ति।</span> <span class=\"iast\">tat phalam asti.</span> — That is a fruit.</li></ul><p>Pronouns have their own forms; learn them as paradigms rather than assuming they follow अ-stem noun endings.</p>"
+    },
+    {
+      "id": "l3-grammar-reference",
+      "title": "Grammar reference: identify and analyse forms",
+      "intro": "A recurring reference lesson: distinguish nominal and finite verbal forms, identify gender, number and vibhakti, and check sentence roles.",
+      "html": "<h4>Grammar reference · quick identification</h4><p><b>Start with the finite verb (तिङन्तम्).</b> A finite verb shows person and number; a nominal form (सुबन्तम्) changes by case, number and gender; an indeclinable (अव्ययम्) does not decline.</p><div class=\"l2-example\"><p class=\"dev\">बालकः फलम् खादति।</p><p><b>बालकः</b> — masculine, nominative singular, subject. <b>फलम्</b> — neuter, accusative singular, object. <b>खादति</b> — finite verb, third-person singular present.</p></div><h4>Gender clues (learn the dictionary gender)</h4><ul><li>पुल्लिङ्गम्: देवः, बालकः, गुरुः</li><li>स्त्रीलिङ्गम्: लता, बालिका, नदी</li><li>नपुंसकलिङ्गम्: फलम्, वनम्, मित्रम्</li></ul><h4>Eight vibhaktis · quick function</h4><ol><li>प्रथमा — subject</li><li>द्वितीया — direct object / goal in common motion constructions</li><li>तृतीया — instrument / means / accompaniment</li><li>चतुर्थी — recipient / beneficiary</li><li>पञ्चमी — source / separation</li><li>षष्ठी — possession / relation</li><li>सप्तमी — location / time</li><li>सम्बोधन — direct address</li></ol><p><b>Remember:</b> an infinitive (पठितुम्), absolutive (गत्वा) or participle (गच्छन्) is not a finite tiṅanta. Check form and sentence function together; endings can be ambiguous.</p><p><a href=\"#grammarReference\">Open the full Grammar Reference</a> for declension patterns, verb tables and alternative sentence frames.</p>"
+    },
+    {
+      "id": "l3-conversation",
+      "title": "Conversational Sanskrit · प्रश्नाः उत्तराणि च",
+      "intro": "Ask who, what, where and how; answer with noun forms in context.",
+      "html": "<h4>संवादः · Asking about people and things</h4><div class=\"l2-example\"><p class=\"dev\">एषः कः?</p><p class=\"iast\">eṣaḥ kaḥ?</p><b>Who is this? (masculine)</b><p class=\"dev\">एषः गुरुः।</p><b>This is the teacher.</b></div><div class=\"l2-example\"><p class=\"dev\">एषा का?</p><p class=\"iast\">eṣā kā?</p><b>Who is this? (feminine)</b><p class=\"dev\">एषा शिक्षिका।</p><b>This is the teacher (woman).</b></div><div class=\"l2-example\"><p class=\"dev\">पुस्तकं कुत्र अस्ति?</p><p class=\"iast\">pustakaṃ kutra asti?</p><b>Where is the book?</b><p class=\"dev\">पुस्तकं मेजस्य उपरि अस्ति।</p><b>The book is on the table.</b></div><p><b>Grammar link:</b> कः/का/किम् agree with grammatical gender in these forms. कुत्र is indeclinable. मेजस्य is genitive in this constructed example; उपरि is an indeclinable postposition/adverbial.</p><h4>Same idea, different focus</h4><p class=\"dev\">गुरुः छात्रं पृच्छति। · छात्रं गुरुः पृच्छति।</p><p>Both can mean “The teacher asks the student”; the accusative छात्रम् marks the object. The second order foregrounds the student.</p>"
+    },
+    {
+      "id": "l3-reading-expansion",
+      "title": "A short description with three genders",
+      "intro": "लिङ्गपरिचयः · gender in context",
+      "html": "<p><b>Constructed practice:</b></p><p class=\"dev\">सुन्दरः बालकः। सुन्दरी बालिका। सुन्दरं पुष्पम्।</p><p class=\"iast\">sundaraḥ bālakaḥ. sundarī bālikā. sundaraṃ puṣpam.</p><p><b>Meaning:</b> A handsome boy. A beautiful girl. A beautiful flower.</p><p>The adjective changes to agree with the noun: masculine सुन्दरः, feminine सुन्दरी, neuter सुन्दरम्. Gender belongs to the noun and controls agreement; it is not determined only by the biological sex of the referent.</p>"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "title": "Stage 16 · Sanskrit Phonetics and Pronunciation — शिक्षा",
+  "description": "A practical introduction to Sanskrit sound systems: vowel length, articulation places, stop-consonant contrasts, semivowels, sibilants, anusvāra and visarga. Use this as a text-based study guide; it does not replace listening to a qualified teacher or a reliable pronunciation model.",
+  "principles": [
+    {
+      "title": "Short and long vowels",
+      "body": "Sanskrit distinguishes vowel quantity. In basic teaching, ह्रस्व (short) vowels are typically one mātrā and दीर्घ (long) vowels two mātrās. Do not treat length as optional decoration: it can distinguish forms and affect metre. Pluta (protracted) vowels occur in specialised contexts and are not simply ordinary long vowels."
+    },
+    {
+      "title": "Place of articulation — स्थानम्",
+      "body": "Traditional descriptions classify sounds by their principal place of articulation: kaṇṭhya (throat/velar region), tālavya (palatal), mūrdhanya (retroflex/cerebral), dantya (dental) and oṣṭhya (labial). Some vowels and consonants are described as having combined places."
+    },
+    {
+      "title": "Effort and consonant contrasts — प्रयत्नः",
+      "body": "The five stop rows each contrast unvoiced unaspirated, unvoiced aspirated, voiced unaspirated, voiced aspirated and nasal sounds. For example: क ख ग घ ङ. Aspiration is an audible breath release, not merely speaking more loudly."
+    },
+    {
+      "title": "Dental and retroflex distinction",
+      "body": "For dental त थ द ध न, the tongue approaches the teeth. For retroflex ट ठ ड ढ ण, the tongue tip is curled or retracted towards the postalveolar/retroflex region. Avoid replacing this contrast with the English alveolar t/d distinction."
+    },
+    {
+      "title": "Semivowels and sibilants",
+      "body": "The traditional group य र ल व contains semivowels. The sibilants श ष स are distinct: palatal ś, retroflex ṣ and dental s. Their articulation should be learned by listening and guided repetition, not by relying on English spelling alone."
+    },
+    {
+      "title": "Anusvāra and visarga",
+      "body": "ं (anusvāra) and ः (visarga) are not interchangeable punctuation marks. Their realised sounds can depend on phonetic context and recitation convention. Study them in the relevant word and sandhi context; do not impose one universal pronunciation rule on every text tradition."
+    },
+    {
+      "title": "IAST is a transliteration aid",
+      "body": "IAST helps represent Sanskrit contrasts consistently, for example ā, ī, ū, ṛ, ṅ, ñ, ṭ, ḍ, ṇ, ś and ṣ. It is not an audio transcription and does not by itself teach accent, timing or recitation melody."
+    },
+    {
+      "title": "Vedic recitation is a separate discipline",
+      "body": "Vedic svara, pāṭha methods, tonal contours and lineage-specific practice require an edition-specific notation key and a qualified recitation source. This stage teaches general phonetic awareness; it does not certify Vedic pronunciation."
+    }
+  ],
+  "vowels": [
+    {
+      "group": "ह्रस्व — short vowels",
+      "items": [
+        [
+          "अ",
+          "a",
+          "kaṇṭhya",
+          "short a"
+        ],
+        [
+          "इ",
+          "i",
+          "tālavya",
+          "short i"
+        ],
+        [
+          "उ",
+          "u",
+          "oṣṭhya",
+          "short u"
+        ],
+        [
+          "ऋ",
+          "ṛ",
+          "mūrdhanya",
+          "vocalic r"
+        ],
+        [
+          "ऌ",
+          "ḷ",
+          "dantya",
+          "vocalic l; uncommon"
+        ]
+      ]
+    },
+    {
+      "group": "दीर्घ — long vowels",
+      "items": [
+        [
+          "आ",
+          "ā",
+          "kaṇṭhya",
+          "long ā"
+        ],
+        [
+          "ई",
+          "ī",
+          "tālavya",
+          "long ī"
+        ],
+        [
+          "ऊ",
+          "ū",
+          "oṣṭhya",
+          "long ū"
+        ],
+        [
+          "ॠ",
+          "ṝ",
+          "mūrdhanya",
+          "long vocalic r; uncommon"
+        ]
+      ]
+    },
+    {
+      "group": "संयुक्तस्थान — combined articulation",
+      "items": [
+        [
+          "ए",
+          "e",
+          "kaṇṭhatālavya",
+          "throat–palate"
+        ],
+        [
+          "ऐ",
+          "ai",
+          "kaṇṭhatālavya",
+          "throat–palate"
+        ],
+        [
+          "ओ",
+          "o",
+          "kaṇṭhoṣṭhya",
+          "throat–lips"
+        ],
+        [
+          "औ",
+          "au",
+          "kaṇṭhoṣṭhya",
+          "throat–lips"
+        ]
+      ]
+    }
+  ],
+  "consonantRows": [
+    {
+      "place": "कण्ठ्य · kaṇṭhya",
+      "row": "क ख ग घ ङ",
+      "labels": "ka kha ga gha ṅa",
+      "detail": "Velar / throat-region stops"
+    },
+    {
+      "place": "तालव्य · tālavya",
+      "row": "च छ ज झ ञ",
+      "labels": "ca cha ja jha ña",
+      "detail": "Palatal stops"
+    },
+    {
+      "place": "मूर्धन्य · mūrdhanya",
+      "row": "ट ठ ड ढ ण",
+      "labels": "ṭa ṭha ḍa ḍha ṇa",
+      "detail": "Retroflex stops"
+    },
+    {
+      "place": "दन्त्य · dantya",
+      "row": "त थ द ध न",
+      "labels": "ta tha da dha na",
+      "detail": "Dental stops"
+    },
+    {
+      "place": "ओष्ठ्य · oṣṭhya",
+      "row": "प फ ब भ म",
+      "labels": "pa pha ba bha ma",
+      "detail": "Labial stops"
+    }
+  ],
+  "otherSounds": [
+    {
+      "category": "अन्तःस्थाः — semivowels",
+      "forms": "य र ल व",
+      "iast": "ya ra la va",
+      "notes": "Traditionally associated with palate, retroflex region, teeth and teeth/lips respectively."
+    },
+    {
+      "category": "ऊष्माणः — sibilants and breath sound",
+      "forms": "श ष स ह",
+      "iast": "śa ṣa sa ha",
+      "notes": "Palatal ś, retroflex ṣ, dental s and throat h."
+    },
+    {
+      "category": "अयोगवाहाः — additional signs",
+      "forms": "ं ः",
+      "iast": "ṃ ḥ",
+      "notes": "Anusvāra and visarga. Their phonetic realisation is context- and tradition-sensitive."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which feature distinguishes त from ट in the traditional articulation scheme?",
+      "options": [
+        "त is dental; ट is retroflex",
+        "त is labial; ट is palatal",
+        "त is voiced; ट is nasal",
+        "There is no distinction"
+      ],
+      "answer": 0,
+      "why": "त is dental (dantya); ट is retroflex (mūrdhanya)."
+    },
+    {
+      "q": "Which sequence gives the five stop classes in the traditional order?",
+      "options": [
+        "क ख ग घ ङ",
+        "क ग ख ङ घ",
+        "च छ ट ठ प",
+        "य र ल व ह"
+      ],
+      "answer": 0,
+      "why": "Each varga follows unvoiced, aspirated unvoiced, voiced, aspirated voiced and nasal."
+    },
+    {
+      "q": "What does aspiration distinguish in ख compared with क?",
+      "options": [
+        "A stronger breath release",
+        "A longer vowel",
+        "A different grammatical case",
+        "A Vedic accent mark"
+      ],
+      "answer": 0,
+      "why": "ख is the aspirated counterpart of क; aspiration involves a breath release."
+    },
+    {
+      "q": "Which pair represents short and long i?",
+      "options": [
+        "इ and ई",
+        "अ and आ",
+        "उ and ऊ",
+        "ऋ and ॠ"
+      ],
+      "answer": 0,
+      "why": "इ is short i and ई is long ī."
+    },
+    {
+      "q": "Which is the dental sibilant?",
+      "options": [
+        "स",
+        "श",
+        "ष",
+        "ह"
+      ],
+      "answer": 0,
+      "why": "स is dental; श is palatal and ष is retroflex."
+    },
+    {
+      "q": "What does IAST provide?",
+      "options": [
+        "A consistent transliteration system",
+        "A recording of pronunciation",
+        "A complete Vedic recitation method",
+        "An automatic grammatical analysis"
+      ],
+      "answer": 0,
+      "why": "IAST represents Sanskrit characters and distinctions in Latin script; it is not audio."
+    },
+    {
+      "q": "What is the safest approach to anusvāra and visarga pronunciation?",
+      "options": [
+        "Consider phonetic context and the text's recitation convention",
+        "Always pronounce both as m",
+        "Always omit them",
+        "Treat them as punctuation only"
+      ],
+      "answer": 0,
+      "why": "Their realisation can vary with context and tradition."
+    },
+    {
+      "q": "Does this stage certify Vedic svara recitation?",
+      "options": [
+        "No; that requires appropriate tradition-specific instruction",
+        "Yes, after the quiz",
+        "Yes, if IAST is known",
+        "Yes, if the text is in Devanāgarī"
+      ],
+      "answer": 0,
+      "why": "General phonetics and Vedic recitation are related but distinct learning tasks."
+    }
+  ]
+}

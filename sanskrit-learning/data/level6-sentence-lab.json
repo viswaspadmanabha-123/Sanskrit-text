@@ -1,0 +1,52 @@
+{
+  "ramafalam": {
+    "sentence": "रामः फलम् खादति।",
+    "iast": "rāmaḥ phalam khādati.",
+    "translation": "Rāma eats a fruit.",
+    "verb": "खादति — finite verb, 3rd person singular, present",
+    "subject": "रामः — nominative singular; kartā (agent)",
+    "object": "फलम् — accusative singular; karma (object)",
+    "other": "No additional complement in this simple example.",
+    "anvaya": "रामः फलम् खादति।"
+  },
+  "penletter": {
+    "sentence": "बालकः लेखन्या पत्रं लिखति।",
+    "iast": "bālakaḥ lekhanyā patraṃ likhati.",
+    "translation": "The boy writes a letter with a pen.",
+    "verb": "लिखति — finite verb, 3rd person singular, present",
+    "subject": "बालकः — nominative singular; kartā (agent)",
+    "object": "पत्रम् — accusative singular; karma (object)",
+    "other": "लेखन्या — instrumental singular; karaṇa (means).",
+    "anvaya": "बालकः लेखन्या पत्रं लिखति।"
+  },
+  "childfruit": {
+    "sentence": "गुरुः बालकाय फलम् ददाति।",
+    "iast": "guruḥ bālakāya phalam dadāti.",
+    "translation": "The teacher gives fruit to the boy.",
+    "verb": "ददाति — finite verb, 3rd person singular, present",
+    "subject": "गुरुः — nominative singular; kartā (agent)",
+    "object": "फलम् — accusative singular; karma (object)",
+    "other": "बालकाय — dative singular; sampradāna (recipient).",
+    "anvaya": "गुरुः बालकाय फलम् ददाति।"
+  },
+  "village": {
+    "sentence": "कृषकः ग्रामात् क्षेत्रं गच्छति।",
+    "iast": "kṛṣakaḥ grāmāt kṣetraṃ gacchati.",
+    "translation": "The farmer goes from the village to the field.",
+    "verb": "गच्छति — finite verb, 3rd person singular, present",
+    "subject": "कृषकः — nominative singular; kartā (agent)",
+    "object": "No direct object; क्षेत्रम् is the goal/destination of motion.",
+    "other": "ग्रामात् — ablative singular; apādāna/source. क्षेत्रम् — accusative goal.",
+    "anvaya": "कृषकः ग्रामात् क्षेत्रं गच्छति।"
+  },
+  "forest": {
+    "sentence": "रामः वने सीतया सह वसति।",
+    "iast": "rāmaḥ vane sītayā saha vasati.",
+    "translation": "Rāma lives in the forest with Sītā.",
+    "verb": "वसति — finite verb, 3rd person singular, present",
+    "subject": "रामः — nominative singular; kartā (agent)",
+    "object": "No direct object.",
+    "other": "वने — locative singular; adhikaraṇa (location). सीतया सह — with Sītā; instrumental with सह.",
+    "anvaya": "रामः सीतया सह वने वसति।"
+  }
+}

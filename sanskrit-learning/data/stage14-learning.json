@@ -1,0 +1,75 @@
+{
+  "title": "Stage 14 · Independent Reading Capstone — स्वतन्त्रपठनसमापनम्",
+  "description": "A cumulative project using a small selection of entries from one source text. Build a transparent reading record: text, vocabulary, structure, translation, comparison and reflection.",
+  "criteria": [
+    "I recorded the exact source title and references used.",
+    "I distinguished source-provided word meanings from my own grammatical analysis.",
+    "I used the supplied anvaya only where it exists and noted any missing data.",
+    "I drafted my own translation before revealing the source translation.",
+    "I recorded uncertainties and did not silently fill gaps.",
+    "I revised the English for clarity without adding unsupported meaning."
+  ],
+  "quiz": [
+    {
+      "q": "What makes an independent reading record reliable?",
+      "options": [
+        "It separates source evidence, learner analysis and uncertainty",
+        "It removes all uncertainty from the final notes",
+        "It copies a translation without recording its source"
+      ],
+      "answer": 0,
+      "why": "A reliable record distinguishes the source, the learner's reasoning and unresolved questions."
+    },
+    {
+      "q": "If a selected entry has no padapāṭha field, what should you do?",
+      "options": [
+        "Generate a padapāṭha and label it as source data",
+        "Record that it is not supplied and use other evidence carefully",
+        "Assume the Sanskrit text is incorrect"
+      ],
+      "answer": 1,
+      "why": "The capstone must preserve the boundary between supplied data and learner inference."
+    },
+    {
+      "q": "Why record the reference for each entry?",
+      "options": [
+        "So the reading can be checked and revisited",
+        "To make the translation longer",
+        "Because references determine every word's meaning"
+      ],
+      "answer": 0,
+      "why": "References make the reading traceable and allow the source context to be revisited."
+    },
+    {
+      "q": "What is a good way to handle an ambiguous form?",
+      "options": [
+        "Choose one parse without comment",
+        "List plausible candidates and explain what context would decide",
+        "Remove the word from the translation"
+      ],
+      "answer": 1,
+      "why": "Ambiguity should be represented explicitly, with evidence and the remaining question."
+    },
+    {
+      "q": "What should happen before comparing your translation with the source translation?",
+      "options": [
+        "Write your own draft",
+        "Skip the Sanskrit text",
+        "Read only the English source translation"
+      ],
+      "answer": 0,
+      "why": "The independent draft demonstrates what you can understand before using the supplied interpretation."
+    },
+    {
+      "q": "What is the purpose of the final reflection?",
+      "options": [
+        "Claim perfect mastery",
+        "Identify strengths, recurring difficulties and next study questions",
+        "Replace grammatical analysis"
+      ],
+      "answer": 1,
+      "why": "Reflection turns the reading into a plan for continued study and identifies areas needing verification."
+    }
+  ],
+  "note": "The capstone is a guided portfolio, not a claim of formal certification. It saves progress and draft notes in this browser only. It does not automatically assess the correctness of free-form Sanskrit or English writing."
+}
