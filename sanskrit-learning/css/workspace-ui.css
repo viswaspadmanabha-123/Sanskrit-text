@@ -418,3 +418,209 @@ body,button,input,select,textarea { font-family:var(--ui) !important; }
 }
 :root.dark #declensionReference a,
 :root.dark .declension-reference a { color:#f0a46b !important; }
+
+/* =========================================================
+   SOURCE-BASED LEARNING — compact, responsive reading studio
+   ========================================================= */
+#upanishadLearning.workspace-stage {
+  width:100%; max-width:none; margin:0; padding:clamp(10px,1.5vw,22px);
+  border:1px solid var(--line); border-radius:20px;
+  background:var(--bg); color:var(--fg); box-sizing:border-box;
+}
+#upanishadLearning > .source-learning-hero {
+  display:flex; align-items:center; justify-content:space-between; gap:22px;
+  margin:0 0 14px; padding:clamp(16px,2vw,26px);
+  border:1px solid var(--line); border-radius:16px;
+  background:var(--surface); color:var(--fg);
+}
+#upanishadLearning .source-learning-hero h2 { margin:5px 0 8px; max-width:850px; font-size:clamp(1.35rem,2vw,2rem); line-height:1.2; color:var(--fg); }
+#upanishadLearning .source-learning-hero p { max-width:900px; margin:0; color:var(--mut); line-height:1.5; font-size:.92rem; }
+#upanishadLearning .source-learning-meta { display:flex; flex-wrap:wrap; gap:7px; margin-top:12px; }
+#upanishadLearning .source-learning-meta span { padding:5px 9px; border-radius:999px; background:var(--surface2); border:1px solid var(--line); color:var(--mut); font-size:.75rem; }
+#upanishadLearning .source-learning-symbol { flex:0 0 130px; min-height:100px; display:grid; place-content:center; text-align:center; border-radius:14px; background:var(--acc-soft); color:var(--acc); }
+#upanishadLearning .source-learning-symbol span { font-family:var(--dev); font-size:1.8rem; }
+#upanishadLearning .workspace-tabs { width:100%; display:flex; gap:6px; margin:0 0 14px; padding:5px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
+#upanishadLearning .workspace-tab { flex:0 1 190px; min-width:0; padding:10px 14px; border-radius:9px; color:var(--mut); }
+#upanishadLearning .workspace-tab.active { background:var(--acc-soft); color:var(--acc); }
+#upanishadLearning .workspace-tabs-label { display:none; }
+#upanishadLearning .workspace-tab-panel { min-width:0; }
+#upanishadLearning .source-learning-controls {
+  display:grid; grid-template-columns:minmax(190px,1.2fr) minmax(170px,1fr) minmax(180px,1fr) minmax(210px,1.2fr);
+  gap:10px; align-items:end; margin:0 0 10px; padding:14px;
+  border:1px solid var(--line); border-radius:14px; background:var(--surface);
+}
+#upanishadLearning .source-learning-controls label { display:grid; gap:5px; min-width:0; color:var(--mut); font-size:.78rem; font-weight:700; }
+#upanishadLearning .source-learning-controls select,
+#upanishadLearning .source-learning-controls input {
+  width:100%; min-width:0; min-height:42px; box-sizing:border-box; padding:9px 11px;
+  border:1px solid var(--line); border-radius:9px; background:var(--surface2); color:var(--fg); font:inherit;
+}
+#upanishadLearning .source-status,#upanishadLearning .source-search-results { margin:7px 2px; color:var(--mut); font-size:.8rem; line-height:1.45; }
+#upanishadLearning .source-mantra-card {
+  display:grid; grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);
+  grid-template-areas:"heading heading" "speaker speaker" "sanskrit sanskrit" "iast iast" "actions actions" "anvaya translation" "grammar grammar" "padapatha wheels" "notice notice" "attribution attribution";
+  gap:10px; margin:10px 0 0; padding:clamp(14px,1.8vw,22px);
+  border:1px solid var(--line); border-radius:16px; background:var(--surface); color:var(--fg);
+}
+#upanishadLearning .source-mantra-heading { grid-area:heading; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+#upanishadLearning #sourceSpeaker { grid-area:speaker; margin:0; }
+#upanishadLearning #sourceSanskrit { grid-area:sanskrit; padding:10px 8px; margin:0; border-radius:12px; background:var(--surface2); color:var(--fg); font-size:clamp(1.35rem,2.4vw,2rem); line-height:1.8; }
+#upanishadLearning #sourceIAST { grid-area:iast; margin:0; color:var(--mut); }
+#upanishadLearning .source-study-actions { grid-area:actions; display:flex; flex-wrap:wrap; gap:7px; padding:9px 0; }
+#upanishadLearning .source-study-actions button { min-height:38px; padding:8px 12px; border:1px solid var(--line); border-radius:9px; background:var(--surface2); color:var(--fg); font:inherit; font-size:.8rem; }
+#upanishadLearning #sourceAnvayaPanel { grid-area:anvaya; }
+#upanishadLearning #sourceTranslationPanel { grid-area:translation; }
+#upanishadLearning #sourceGrammarNotesPanel { grid-area:grammar; }
+#upanishadLearning .source-reveal-panel { min-width:0; margin:0; padding:12px 14px; border:1px solid var(--line); background:var(--surface2); color:var(--fg); }
+#upanishadLearning .source-reveal-panel h4 { color:var(--acc); }
+#upanishadLearning .source-padapatha { grid-area:padapatha; min-width:0; padding:12px; border:1px solid var(--line); border-radius:12px; }
+#upanishadLearning .source-word-grid { max-height:145px; overflow:auto; align-content:start; padding:2px; scrollbar-width:thin; }
+#upanishadLearning .source-word { padding:6px 9px; background:var(--surface2); color:var(--fg); border-color:var(--line); }
+#upanishadLearning .source-word-meaning { min-height:40px; margin-top:8px; padding:9px; background:var(--acc-soft); color:var(--fg); }
+#upanishadLearning .source-grammar-panel { background:var(--surface2); border-color:var(--line); }
+#upanishadLearning .source-grammar-candidate { background:var(--surface); color:var(--fg); }
+#upanishadLearning .source-wheels-section { grid-area:wheels; min-width:0; padding:12px; border:1px solid var(--line); border-radius:12px; }
+#upanishadLearning .source-wheel-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#upanishadLearning .source-field-notice { grid-area:notice; margin:0; }
+#upanishadLearning #sourceAttribution { grid-area:attribution; margin:0; padding-top:8px; border-top:1px solid var(--line); }
+#upanishadLearning .source-pathway { margin:0; padding:clamp(14px,2vw,22px); border:1px solid var(--line); border-radius:15px; background:var(--surface); }
+#upanishadLearning .source-pathway-controls { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:end; }
+#upanishadLearning .source-stage-activity { max-height:58vh; overflow:auto; overscroll-behavior:contain; background:var(--surface2); color:var(--fg); border:1px solid var(--line); }
+#upanishadLearning .source-stage-activity textarea,
+#upanishadLearning .source-stage-activity select { background:var(--surface); color:var(--fg); border-color:var(--line); }
+#upanishadLearning .source-quiz { margin:0; padding:clamp(14px,2vw,22px); border:1px solid var(--line); background:var(--surface); color:var(--fg); }
+#upanishadLearning .source-quiz-card { background:var(--surface2); color:var(--fg); }
+#upanishadLearning .source-quiz-option { background:var(--surface); color:var(--fg); border-color:var(--line); }
+#upanishadLearning .source-quiz-option.correct { background:color-mix(in srgb,#39845d 14%,var(--surface)); }
+#upanishadLearning .source-quiz-option.incorrect { background:color-mix(in srgb,#b65d52 14%,var(--surface)); }
+@media(max-width:1050px) {
+  #upanishadLearning .source-learning-controls { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #upanishadLearning .source-mantra-card { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+}
+@media(max-width:700px) {
+  #upanishadLearning.workspace-stage { padding:9px; border-radius:13px; }
+  #upanishadLearning > .source-learning-hero { padding:14px; margin-bottom:10px; }
+  #upanishadLearning .source-learning-symbol { display:none; }
+  #upanishadLearning .source-learning-hero h2 { font-size:1.25rem; }
+  #upanishadLearning .source-learning-hero p { font-size:.82rem; }
+  #upanishadLearning .source-learning-meta { gap:5px; }
+  #upanishadLearning .source-learning-meta span { font-size:.68rem; }
+  #upanishadLearning .workspace-tabs { position:sticky; top:58px; z-index:8; gap:3px; padding:4px; }
+  #upanishadLearning .workspace-tab { flex:1 1 0; padding:9px 5px; font-size:.76rem; }
+  #upanishadLearning .source-learning-controls { grid-template-columns:1fr 1fr; gap:8px; padding:10px; }
+  #upanishadLearning .source-learning-controls label { font-size:.7rem; }
+  #upanishadLearning .source-learning-controls select,#upanishadLearning .source-learning-controls input { min-height:40px; padding:7px; font-size:.78rem; }
+  #upanishadLearning .source-mantra-card { grid-template-columns:1fr; grid-template-areas:"heading" "speaker" "sanskrit" "iast" "actions" "anvaya" "translation" "grammar" "padapatha" "wheels" "notice" "attribution"; gap:8px; padding:11px; }
+  #upanishadLearning .source-mantra-heading { align-items:flex-start; flex-direction:column; gap:5px; }
+  #upanishadLearning #sourceSanskrit { font-size:1.28rem; line-height:1.8; padding:9px 5px; }
+  #upanishadLearning .source-study-actions button { flex:1 1 calc(50% - 7px); font-size:.74rem; padding:8px 6px; }
+  #upanishadLearning .source-word-grid { max-height:125px; }
+  #upanishadLearning .source-pathway-controls { grid-template-columns:1fr; }
+  #upanishadLearning .source-pathway-controls button { width:100%; }
+  #upanishadLearning .source-stage-activity { max-height:none; }
+  #upanishadLearning .source-wheel-row { grid-template-columns:1fr 1fr; }
+}
+
+/* =========================================================
+   PHASE 13 — COMPLETE DARK THEME NORMALISATION
+   Override legacy fixed light surfaces and fixed dark text.
+   Light mode is intentionally untouched.
+   ========================================================= */
+:root.dark {
+  color-scheme: dark !important;
+  --paper:#111113; --bg:#111113;
+  --surface:#1b1b1e; --surface2:#252529;
+  --ink:#f2f2f4; --fg:#f2f2f4; --fg2:#d1d1d6;
+  --muted:#b0b0b7; --mut:#b0b0b7;
+  --accent:#f0a46b; --acc:#f0a46b;
+  --accent-soft:rgba(240,164,107,.14); --acc-soft:rgba(240,164,107,.14);
+  --line:rgba(255,255,255,.13);
+  --green:#f0a46b; --green2:rgba(240,164,107,.14);
+  --gold:#f0a46b; --white:#1b1b1e;
+}
+@media(prefers-color-scheme:dark) {
+  :root:not(.light) {
+    color-scheme:dark !important;
+    --paper:#111113; --bg:#111113;
+    --surface:#1b1b1e; --surface2:#252529;
+    --ink:#f2f2f4; --fg:#f2f2f4; --fg2:#d1d1d6;
+    --muted:#b0b0b7; --mut:#b0b0b7;
+    --accent:#f0a46b; --acc:#f0a46b;
+    --accent-soft:rgba(240,164,107,.14); --acc-soft:rgba(240,164,107,.14);
+    --line:rgba(255,255,255,.13);
+    --green:#f0a46b; --green2:rgba(240,164,107,.14);
+    --gold:#f0a46b; --white:#1b1b1e;
+  }
+}
+:root.dark html, :root.dark body,
+:root.dark .study-shell, :root.dark .study-workspace,
+:root.dark .workspace-panel-host, :root.dark .workspace-stage,
+:root.dark .workspace-tab-panel {
+  background:#111113 !important; color:#f2f2f4 !important;
+}
+:root.dark .study-workspace :is(h1,h2,h3,h4,h5,h6,p,li,dt,dd,label,small,strong,b,em,th,td,legend,figcaption),
+:root.dark .study-sidebar :is(h1,h2,h3,h4,h5,h6,p,li,label,small,strong,b,span),
+:root.dark .workspace-tab-panel :is(.hero-lede,.section-heading p,.lesson-content>p,.progress-meta,.progress-number span) {
+  color:#e5e5e8 !important;
+  -webkit-text-fill-color:#e5e5e8 !important;
+  opacity:1 !important; text-shadow:none !important;
+}
+:root.dark .study-workspace :is(h1,h2,h3,h4,h5,h6,.workspace-heading h1,.workspace-heading p),
+:root.dark .workspace-tab-panel :is(.hero h1,.lesson-content h3,.section-heading h2,.practice-heading h2,.lab-intro h2) {
+  color:#f5f5f7 !important; -webkit-text-fill-color:#f5f5f7 !important;
+}
+:root.dark .study-workspace :is(.eyebrow,.section-kicker,.workspace-crumb,.level-index,.sidebar-label,.progress-meta,.progress-number span,.source-status,.source-attribution,.source-help,.source-learning-hero p,.source-learning-meta span,.paradigm-meta,.paradigm-notes) {
+  color:#b9b9c0 !important; -webkit-text-fill-color:#b9b9c0 !important;
+}
+:root.dark .study-workspace :is(a,.text-link,.source-deep-link,.grammar-reference-section a),
+:root.dark .study-workspace :is(.hero h1 em,.big-akshara,.source-learning-hero .section-kicker) {
+  color:#ffb77f !important; -webkit-text-fill-color:#ffb77f !important;
+}
+/* Every recurring lesson, card, panel, example and table surface */
+:root.dark .study-workspace :is(
+  .topbar,.hero,.progress-section,.curriculum-section,.lesson-section,
+  .lesson-sidebar,.lesson-content,.level-card,.lab-card,.quiz-card,
+  .practice-section,.method-section,.info-strip,.sound-tile,
+  .consonant-row,.practice-chip,.reveal-box,.completion-section,
+  .level2-hero,.level3-hero,.level4-hero,.level5-hero,.level6-hero,.level7-hero,
+  .level2-progress-card,.level3-progress-card,.level4-progress-card,.level5-progress-card,.level6-progress-card,.level7-progress-card,
+  .l2-lesson-card,.l3-lesson-card,.l4-lesson-card,.l5-lesson-card,.l6-lesson-card,.l7-lesson-card,
+  .declension-reference,.pronoun-reference,.word-formation-lab,.declension-focus,.declension-full,
+  .pronoun-card,.verb-paradigm,.grammar-ref-card,.classical-grammar-card,.paradigm-table-wrap,
+  .grammar-reference-section,.exercise-card,.quiz-card,.lesson-content,
+  .source-learning-hero,.source-pathway,.source-mantra-card,.source-reveal-panel,
+  .source-padapatha,.source-wheels-section,.source-stage-activity,.source-quiz,
+  .source-quiz-card,.source-quiz-option,.source-grammar-panel,.source-grammar-candidate,
+  .passage-reader,.graded-reader,.l7-passage-card,.reading-card,.vocab-card
+) {
+  background:#1b1b1e !important; color:#e5e5e8 !important;
+  border-color:rgba(255,255,255,.13) !important; box-shadow:none !important;
+}
+:root.dark .study-workspace :is(.hero,.source-learning-hero,.level2-hero,.level3-hero,.level4-hero,.level5-hero,.level6-hero,.level7-hero) {
+  background:#19191c !important;
+}
+:root.dark .study-workspace :is(.script-card,.source-learning-symbol,.sound-tile,.consonant-row,.info-strip,.practice-chip,.reveal-box,.source-sanskrit,.source-word,.source-word-meaning,.source-grammar-candidate,.source-stage-activity,.source-quiz-card,.source-quiz-option,.focus-forms>div,.grammar-ref-card .l2-example,.classical-grammar-card span,.declension-reference .table-wrap) {
+  background:#28282d !important; color:#e7e7eb !important; border-color:rgba(255,255,255,.14) !important;
+}
+:root.dark .study-workspace :is(button,input,select,textarea) {
+  background:#252529 !important; color:#f2f2f4 !important;
+  border-color:rgba(255,255,255,.2) !important; color-scheme:dark;
+}
+:root.dark .study-workspace button:is(.primary-btn,.quiz-next,.active),
+:root.dark .study-sidebar .sidebar-stage.active {
+  background:#a94f1c !important; color:#fff !important; -webkit-text-fill-color:#fff !important;
+}
+:root.dark .study-workspace :is(table,thead,tbody,tr,th,td) { background-color:transparent !important; color:#e5e5e8 !important; border-color:rgba(255,255,255,.14) !important; }
+:root.dark .study-workspace :is(.dev,.big-akshara,.lab-sentence,.source-sanskrit,.source-word,.source-word-meaning,.matra-table td.dev,.consonant-row span) {
+  color:#ffb77f !important; -webkit-text-fill-color:#ffb77f !important;
+}
+:root.dark .study-workspace :is(.lesson-status,.difficulty,.level-pill,.source-learning-meta span) {
+  background:rgba(240,164,107,.15) !important; color:#ffc18e !important; border-color:rgba(240,164,107,.25) !important;
+}
+:root.dark .study-workspace :is(.progress-track,.top-view-switch,.workspace-tabs) { background:#303035 !important; }
+:root.dark .study-workspace :is(.progress-track div) { background:#f0a46b !important; }
+:root.dark .study-topbar,.dark .study-sidebar { background:#17171a !important; color:#f2f2f4 !important; border-color:rgba(255,255,255,.13) !important; }
+:root.dark .study-sidebar .sidebar-stage { color:#e5e5e8 !important; }
+:root.dark .study-sidebar .sidebar-stage small { color:#b0b0b7 !important; }
+:root.dark .study-workspace :is(.script-card,.script-card *) { color:#e5e5e8 !important; }
+:root.dark .study-workspace :is(.script-card .big-akshara) { color:#ffb77f !important; }

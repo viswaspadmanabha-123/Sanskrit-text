@@ -117,12 +117,15 @@
   // but separate the study pathway, reading/analysis and quiz into tabs.
   if (sourceRoot) {
     const sourceStage = createStage('source','Source-based Sanskrit learning','Study actual entries from the embedded Upanishads and companion-text library.',[
-      {key:'pathway',label:'Learning pathway'}, {key:'reading',label:'Read & analyse'}, {key:'quiz',label:'Vocabulary quiz'}
+      {key:'reading',label:'Read & analyse'}, {key:'pathway',label:'Learning pathway'}, {key:'quiz',label:'Vocabulary quiz'}
     ], sourceRoot);
-    appendNodes(sourceStage._tabs[0].panel,take(sourceRoot,['.source-learning-hero','.source-pathway']));
-    appendNodes(sourceStage._tabs[1].panel,take(sourceRoot,['.source-learning-controls','#sourceSearchResults','#sourceStatus','#sourceMantraCard']));
-    appendNodes(sourceStage._tabs[2].panel,take(sourceRoot,['.source-quiz','.source-attribution']));
-    stages.set('source',sourceStage); addTabBar(sourceStage); activateTab(sourceStage,'pathway');
+    // Keep the source identity and controls in one compact workspace header.
+    const sourceHero = take(sourceRoot,['.source-learning-hero']);
+    appendNodes(sourceStage._tabs[0].panel,take(sourceRoot,['.source-learning-controls','#sourceSearchResults','#sourceStatus','#sourceMantraCard']));
+    appendNodes(sourceStage._tabs[1].panel,take(sourceRoot,['.source-pathway']));
+    appendNodes(sourceStage._tabs[2].panel,take(sourceRoot,['.source-quiz',':scope > p.source-attribution']));
+    sourceHero.forEach(node=>sourceStage.insertBefore(node,sourceStage.firstChild));
+    stages.set('source',sourceStage); addTabBar(sourceStage); activateTab(sourceStage,'reading');
   }
 
   // Embed the exact companion reading application as a separate workspace view.
